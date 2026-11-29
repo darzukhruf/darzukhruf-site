@@ -1,7 +1,7 @@
-2026-11-29T10:10:28.415423+03:00
+2026-11-29T11:53:19.708824+03:00
 plan 200 63 rows 2026-11-30 21:30
-skip 2026-11-29 13:00 in 2:51:12.038194 done
-skip 2026-11-29 21:30 in 11:21:12.038194 done
-skip 2026-11-30 13:00 in 1 day, 2:51:12.038194 done
-QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the top edge of the mirror's LED light strip", "fix the slightly irregular pattern in the window", "correct the reflection of the window in the mirror, as it appears distorted/bent at the bottom", "slightly soften the glow around the bottom of the vanity to make it less harsh"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.5], "reason": "overall good, but minor issues with lighting and reflections"}
-OK 2026-11-30_2130_guest-powder-room-mo 3 images 
+skip 2026-11-29 13:00 in 1:06:41.048186 done
+skip 2026-11-29 21:30 in 9:36:41.048186 done
+skip 2026-11-30 13:00 in 1 day, 1:06:41.048186 done
+skip 2026-11-30 21:30 in 1 day, 9:36:41.048186 done
+buffer full or no specs
