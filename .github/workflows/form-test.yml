@@ -1,0 +1,24 @@
+# يملكه الـ CEO: اختبار يدوي لاستقبال فورم الطلب في Netlify (لا يعمل تلقائياً).
+# الإرسال موسوم «اختبار نظام» ولا يُحسب طلباً (بند 1: الطلبات التجريبية لا تُحسب).
+name: form-test
+on:
+  workflow_dispatch:
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: إرسال تجريبي لفورم request
+        run: |
+          code=$(curl -s -o body.txt -w '%{http_code}' -X POST 'https://darzukhruf.netlify.app/' \
+            -H 'Content-Type: application/x-www-form-urlencoded' \
+            --data-urlencode 'form-name=request' \
+            --data-urlencode 'bot-field=' \
+            --data-urlencode 'source=ceo-form-test' \
+            --data-urlencode 'name=اختبار نظام CEO - تجاهل' \
+            --data-urlencode 'phone=0500000000' \
+            --data-urlencode 'space=مجلس' \
+            --data-urlencode 'notes=اختبار آلي لاستقبال الفورم - ليس عميلاً' \
+            --data-urlencode 'consent=yes')
+          echo "HTTP $code"
+          head -c 300 body.txt; echo
+          case "$code" in 200|201|302|303) echo "FORM OK";; *) echo "FORM FAIL"; exit 1;; esac
