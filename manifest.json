@@ -6659,7 +6659,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-24_1300_apartment-entrance-s_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-23 08:19"
+  "created_riyadh": "2026-11-23 08:19",
+  "pruned": true
  },
  {
   "id": "2026-11-24_1800_shared-kids-room-jap",
@@ -6751,7 +6752,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-24_1800_shared-kids-room-jap_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-23 08:20"
+  "created_riyadh": "2026-11-23 08:20",
+  "pruned": true
  },
  {
   "id": "2026-11-24_2130_perfume-showroom-qui",
@@ -8242,5 +8244,96 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-11-29 10:10"
+ },
+ {
+  "id": "2026-12-01_1300_studio-apartment-35s",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-01 13:00",
+  "title_ar": "استوديو 35 م² بهدوء ياباندي",
+  "space_ar": "استوديو 35 م² (5×7)",
+  "style_ar": "ياباندي",
+  "palette_ar": "أزرق رمادي باهت، عاجي، خشب رماد فاتح، رملي",
+  "reel_hook_ar": "البداية السريعة 149 ريال لاستوديو 35 م²",
+  "room": {
+   "w": 5.0,
+   "l": 7.0,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Skylight",
+    "code": "1624",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#E3E1DF"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Clapton White",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "أرض الفخامة، جدة وأونلاين",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#C0B8B6"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN curtains",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#EBEDE7"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV pendant lamp",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#97948F"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the top left corner of the wardrobe",
+     "fix the slight distortion in the top right window frame",
+     "correct the light source inconsistencies on the far wall above the bed",
+     "adjust the shadow direction on the desk chair to match the room lighting",
+     "clarify the texture of the plant leaves near the desk, some are blurry",
+     "remove slight HDR halo around the window curtains",
+     "straighten the left edge of the wall art frame"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "raw": "https://v3b.fal.media/files/b/0ab480b5/Tmjg8XTbHfwK5O6elTV9O_TLCFVhgK.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-11-30 08:20"
  }
 ]

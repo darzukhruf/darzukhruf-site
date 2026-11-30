@@ -1,5 +1,7 @@
-2026-11-30T05:59:41.000543+03:00
-plan 200 63 rows 2026-11-30 21:30
-skip 2026-11-30 13:00 in 7:00:19.634636 done
-skip 2026-11-30 21:30 in 15:30:19.634636 done
-buffer full or no specs
+2026-11-30T08:20:03.265367+03:00
+plan 200 65 rows 2026-12-01 21:30
+skip 2026-11-30 13:00 in 4:41:44.699466 done
+skip 2026-11-30 21:30 in 13:11:44.699466 done
+skip 2026-12-01 21:30 in 1 day, 13:11:44.699466 
+QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the top left corner of the wardrobe", "fix the slight distortion in the top right window frame", "correct the light source inconsistencies on the far wall above the bed", "adjust the shadow direction on the desk chair to match the room lighting", "clarify the texture of the plant leaves near the desk, some are blurry", "remove slight HDR halo around the window curtains", "straighten the left edge of the wall art frame"], "inappropriate": false, "item_visible": true}
+OK 2026-12-01_1300_studio-apartment-35s 3 images 
