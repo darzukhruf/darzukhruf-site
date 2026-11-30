@@ -1,7 +1,7 @@
-2026-11-30T10:37:12.759786+03:00
+2026-11-30T12:31:18.140256+03:00
 plan 200 65 rows 2026-12-01 21:30
-skip 2026-11-30 13:00 in 2:24:38.017038 done
-skip 2026-11-30 21:30 in 10:54:38.017038 done
-skip 2026-12-01 13:00 in 1 day, 2:24:38.017038 done
-QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the right ceiling edge line", "straighten the right door frame", "fix the wavy baseboard next to the lamp", "align the wall tiles on the floor", "correct the texture of the plant leaves, they look a bit CGI"], "inappropriate": false, "item_visible": true, "point": [0.38, 0.44], "reason": "central feature wall with arch and shelves"}
-OK 2026-12-01_2130_derma-clinic-recepti 3 images 
+skip 2026-11-30 13:00 in 0:28:42.856679 done
+skip 2026-11-30 21:30 in 8:58:42.856679 done
+skip 2026-12-01 13:00 in 1 day, 0:28:42.856679 done
+skip 2026-12-01 21:30 in 1 day, 8:58:42.856679 done
+buffer full or no specs
