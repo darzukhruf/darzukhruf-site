@@ -4,7 +4,7 @@
 
 ## الصفحات
 - [الباقات والعروض](https://darzukhruf.github.io/darzukhruf-site/packages.html)
-- [الجمعة البيضاء: صمّم قبل لا تشتري](https://darzukhruf.github.io/darzukhruf-site/white-friday.html)
+- [قبل لا تشتري أثاث: اعرف المقاس أول](https://darzukhruf.github.io/darzukhruf-site/white-friday.html)
 - [تصميم مجلس رجال ونساء في الرياض](https://darzukhruf.github.io/darzukhruf-site/majlis.html)
 - [تصميم غرفة أطفال ومراهقين](https://darzukhruf.github.io/darzukhruf-site/kids-room.html)
 - [تصميم غرفة نوم](https://darzukhruf.github.io/darzukhruf-site/bedroom.html)
