@@ -6851,7 +6851,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-24_2130_perfume-showroom-qui_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-23 10:34"
+  "created_riyadh": "2026-11-23 10:34",
+  "pruned": true
  },
  {
   "id": "2026-11-25_1300_master-bedroom-soft-",
@@ -8335,5 +8336,99 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-11-30 08:20"
+ },
+ {
+  "id": "2026-12-01_2130_derma-clinic-recepti",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-01 21:30",
+  "title_ar": "استقبال عيادة جلدية بدفء هادئ",
+  "space_ar": "استقبال وانتظار عيادة جلدية 4×5",
+  "style_ar": "مينيمال دافئ",
+  "palette_ar": "كاشو دافئ، أبيض بيضي، أبيض حجري، لمسة مشمشية",
+  "reel_hook_ar": "كم كرسي انتظار تكفي عيادة 4×5؟",
+  "room": {
+   "w": 4.0,
+   "l": 5.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Cashew",
+    "code": "1931",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "feature wall",
+    "sample_color": true,
+    "hex": "#CCB294"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island White",
+    "code": "A12GRDIL-WHE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#DED4D1"
+   },
+   {
+    "type_ar": "سطح الكاونتر",
+    "name": "Maximus Uni White",
+    "code": "A83GMAXI-HWH.X0C2P",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "counter top",
+    "sample_color": true,
+    "hex": "#F4F0EB"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Matin floor lamp",
+    "code": "AB970-A570-AB77",
+    "brand": "HAY",
+    "where_ar": "ذا بويري كومباني، الرياض",
+    "locate_en": "floor lamp",
+    "sample_color": true,
+    "hex": "#B19967"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the right ceiling edge line",
+     "straighten the right door frame",
+     "fix the wavy baseboard next to the lamp",
+     "align the wall tiles on the floor",
+     "correct the texture of the plant leaves, they look a bit CGI"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.38,
+     0.44
+    ],
+    "reason": "central feature wall with arch and shelves",
+    "raw": "https://v3b.fal.media/files/b/0ab483ed/pcjjD61waDHDLzG8oOCtX_icxXpjD3.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-11-30 10:37"
  }
 ]
