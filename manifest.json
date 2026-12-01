@@ -8430,5 +8430,99 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-11-30 10:37"
+ },
+ {
+  "id": "2026-12-02_1300_winter-family-living",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-02 13:00",
+  "title_ar": "صالة شتوية برومانسية هادئة",
+  "space_ar": "صالة عائلية 4×5",
+  "style_ar": "رومانتيك مينيمال",
+  "palette_ar": "كريمي كتاني، جوزي، بيج، لمسة برقوقية",
+  "reel_hook_ar": "صالة 4×5 كم شخص تريّح؟",
+  "room": {
+   "w": 4.0,
+   "l": 5.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Washed Linen",
+    "code": "10679",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#D9D3C8"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#826C57"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA sofa",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "sofa",
+    "sample_color": true,
+    "hex": "#DBD0C2"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STOCKHOLM 2025 table lamp",
+    "code": "905.859.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "table lamp",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the left door frame and door",
+     "correct the warped perspective of the ceiling light trough",
+     "fix the slight bending in the right wall near the floor lamp",
+     "improve the texture of the white vase on the coffee table as it looks slightly plastic",
+     "straighten the bottom edge of the artwork on the back wall"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.11,
+     0.5
+    ],
+    "reason": "left door frame and door",
+    "raw": "https://v3b.fal.media/files/b/0ab4a3d1/6Uyj1ocOXv5agjRzTqyrF_cGNlby3E.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-01 09:18"
  }
 ]
