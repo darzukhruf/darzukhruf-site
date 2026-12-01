@@ -6944,7 +6944,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-25_1300_master-bedroom-soft-_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-24 10:16"
+  "created_riyadh": "2026-11-24 10:16",
+  "pruned": true
  },
  {
   "id": "2026-11-25_2130_small-office-recepti",
@@ -7037,7 +7038,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-25_2130_small-office-recepti_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-24 10:17"
+  "created_riyadh": "2026-11-24 10:17",
+  "pruned": true
  },
  {
   "id": "2026-11-26_1300_womens-majlis-modern",
@@ -8524,5 +8526,96 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-01 09:18"
+ },
+ {
+  "id": "2026-12-02_2130_home-entrance-contem",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-02 21:30",
+  "title_ar": "مدخل 2×3 بأناقة إيطالية",
+  "space_ar": "مدخل بيت 2×3",
+  "style_ar": "إيطالي معاصر",
+  "palette_ar": "رمادي حجري، ترافرتين، أسود مطفي، لمسة زيتونية",
+  "reel_hook_ar": "البداية السريعة 149 ريال لمدخل 2×3",
+  "room": {
+   "w": 2.0,
+   "l": 3.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sable Stone",
+    "code": "10342",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#ADA8A0"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Surface Grey",
+    "code": "A12GZSUR-AS0.M0S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#7F7061"
+   },
+   {
+    "type_ar": "سطح الكونسول",
+    "name": "Travertine Crosscut Osso",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "console top",
+    "sample_color": true,
+    "hex": "#CCC3B5"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Collect Socket Pendant",
+    "code": "100297693",
+    "brand": "Ferm Living",
+    "where_ar": "ذا بويري كومباني",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#C4B9A2"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the top left ceiling corner",
+     "adjust the reflection in the mirror to match the room geometry"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "overall good, minor perspective and reflection issues",
+    "raw": "https://v3b.fal.media/files/b/0ab4a9fe/oUK2jnM5qg1tUZKKp-vS8_qSbEDSxN.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-01 13:41"
  }
 ]

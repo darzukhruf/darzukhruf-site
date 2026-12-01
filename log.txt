@@ -1,7 +1,6 @@
-2026-12-01T09:18:06.695709+03:00
+2026-12-01T13:41:18.409112+03:00
 plan 200 67 rows 2026-12-02 21:30
-skip 2026-12-01 13:00 in 3:43:48.780723 done
-skip 2026-12-01 21:30 in 12:13:48.780723 done
-skip 2026-12-02 21:30 in 1 day, 12:13:48.780723 
-QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the left door frame and door", "correct the warped perspective of the ceiling light trough", "fix the slight bending in the right wall near the floor lamp", "improve the texture of the white vase on the coffee table as it looks slightly plastic", "straighten the bottom edge of the artwork on the back wall"], "inappropriate": false, "item_visible": true, "point": [0.11, 0.5], "reason": "left door frame and door"}
-OK 2026-12-02_1300_winter-family-living 3 images 
+skip 2026-12-01 21:30 in 7:50:21.469541 done
+skip 2026-12-02 13:00 in 23:20:21.469541 done
+QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the top left ceiling corner", "adjust the reflection in the mirror to match the room geometry"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.5], "reason": "overall good, minor perspective and reflection issues"}
+OK 2026-12-02_2130_home-entrance-contem 3 images 
