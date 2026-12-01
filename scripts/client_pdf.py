@@ -79,7 +79,8 @@ def build_pdf(page, spec, out_dir, files, views, mats, pdf_path):
             body += (f"<tr><td>{e(it.get('item_ar'))}</td><td class='c'>{e(it.get('size'))}</td><td>{e(it.get('qty', 1))}</td>"
                      f"<td>{e(it.get('supplier_ar'))}</td><td>{('{:,.0f}'.format(line)) if line else 'عند المورد'}</td><td>{e(it.get('alt_ar', ''))}</td></tr>")
         budget = spec.get("budget_ar", "")
-        body += f"<tr class='tot'><td colspan='4'>الإجمالي التقريبي للبنود المسعّرة</td><td>{tot:,.0f} ريال</td><td>{('ميزانيتك: ' + e(budget)) if budget else ''}</td></tr>"
+        tot_cell = f"{tot:,.0f} ريال" if tot > 0 else "حسب عرض المورد"
+        body += f"<tr class='tot'><td colspan='4'>الإجمالي التقريبي للبنود المسعّرة</td><td>{tot_cell}</td><td>{('ميزانيتك: ' + e(budget)) if budget else ''}</td></tr>"
         chunks.append(body); hdr = "<tr><th>القطعة</th><th>المقاس</th><th>الكمية</th><th>المورد المقترح</th><th>السعر التقريبي</th><th>بديل أوفر</th></tr>"
         for k, ch in enumerate(chunks[:-1]):
             add(f"<h2>قائمة المشتريات ({k + 1}/{len(chunks)})</h2><table>{hdr}{ch}</table><div class='note'>يتبع في الصفحة التالية.</div>")
