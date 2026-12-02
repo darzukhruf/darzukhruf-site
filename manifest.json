@@ -7131,7 +7131,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-26_1300_womens-majlis-modern_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-25 08:10"
+  "created_riyadh": "2026-11-25 08:10",
+  "pruned": true
  },
  {
   "id": "2026-11-26_2130_dining-room-six-warm",
@@ -7224,7 +7225,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-26_2130_dining-room-six-warm_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-25 10:21"
+  "created_riyadh": "2026-11-25 10:21",
+  "pruned": true
  },
  {
   "id": "2026-11-26_2300_small-guest-bedroom-",
