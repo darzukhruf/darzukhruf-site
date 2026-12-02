@@ -52,6 +52,7 @@ VISION = ([("openrouter/router/vision", {"model": m}) for m in _VM] +
            ("openrouter/router/vision", {"model": "openai/gpt-4o-mini"}),
            ("fal-ai/any-llm/vision", {"model": "google/gemini-flash-1.5"})])
 DEAD_V = set()
+FAILED = []  # idents whose hero failed this run -> status.json (incident 20 prevention)
 def vcall(prompt, urls):
     for ep, extra in VISION:
         k = (ep, extra.get("model"))
@@ -382,7 +383,7 @@ def build_single(spec, browser, ident, slot=None):
     prompt = ("Photorealistic photograph of " + spec["scene_en"].strip() + lay + " View: " + spec.get("view_en", "wide shot from the entrance") + "." + STYLE)
     locate = (mats[0].get("locate_en") if mats else "the main element")
     url, q = gen_image(prompt, locate=locate, t2i=HERO_T2I)
-    if not url: log("hero failed", ident); return None
+    if not url: log("hero failed", ident); FAILED.append(ident); return None
     if client:
         url, chk = accuracy_fix(url, spec, lay, locate)
         if chk and chk.get("ok") is False:  # one fresh hero, keep the better one
@@ -595,7 +596,8 @@ finally:
         f.write(dt.datetime.now(RIY).isoformat() + "\n" + "\n".join(LOG) + "\n")
     # status.json on the media branch: read by the publishing/control agents (incident 14: fal balance hidden behind "success")
     st = {"checked_riyadh": dt.datetime.now(RIY).strftime("%Y-%m-%d %H:%M"), "fal": "blocked" if BLOCK else "ok",
-          "detail": BLOCK[0] if BLOCK else ""}
+          "detail": BLOCK[0] if BLOCK else "", "failed": FAILED,
+          "vision": "dead" if len(DEAD_V) >= len(VISION) else "ok"}
     json.dump(st, open(os.path.join(OUT, "status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 if BLOCK:
     print("::error::fal account blocked (balance) - no designs generated"); sys.exit(1)
