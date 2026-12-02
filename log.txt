@@ -1,7 +1,6 @@
-2026-12-02T11:39:44.600232+03:00
+2026-12-02T15:38:13.206595+03:00
 plan 200 70 rows 2026-12-03 21:30
-skip 2026-12-02 13:00 in 1:36:48.119485 done
-skip 2026-12-02 21:30 in 10:06:48.119485 done
+skip 2026-12-02 21:30 in 6:08:00.012359 done
 fal openrouter/router/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
 fal openrouter/router/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
 fal fal-ai/any-llm/vision 422 {"detail":[{"type":"value_error","loc":["body"],"msg":"Value error, Both image_url and image_urls are provided","input":{"model":"google/gemini-2.5-flash","prompt":"You are a senior QA inspector for AI-generated interior photos of a Saudi design studio. You know the typical failures of image models.

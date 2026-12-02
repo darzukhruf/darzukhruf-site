@@ -7317,7 +7317,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-26_2300_small-guest-bedroom-_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-25 12:09"
+  "created_riyadh": "2026-11-25 12:09",
+  "pruned": true
  },
  {
   "id": "2026-11-27_1300_sweets-bakery-shop-p",
