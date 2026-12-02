@@ -41,18 +41,32 @@ def fal(model, payload, timeout=300):
 def fetch(url):
     r = requests.get(url, timeout=120); r.raise_for_status(); return r.content
 
-VISION = [("openrouter/router/vision", {"model": "google/gemini-2.5-flash"}),
-          ("fal-ai/any-llm/vision", {"model": "google/gemini-2.5-flash"}),
-          ("fal-ai/any-llm/vision", {"model": "google/gemini-flash-1.5"})]
-def vision(prompt, url):
+# CEO 02-12 (incident 20): google/gemini-2.5-flash retired on OpenRouter and any-llm rejected image_url+image_urls together
+# -> every hero failed QA silently. Send image_urls only, try several current models, skip dead ones for the rest of the run.
+_VM = [m for m in [os.environ.get("VISION_MODEL", "").strip()] if m]
+VISION = ([("openrouter/router/vision", {"model": m}) for m in _VM] +
+          [("fal-ai/any-llm/vision", {"model": "google/gemini-2.5-flash"}),
+           ("openrouter/router/vision", {"model": "google/gemini-2.5-flash-lite"}),
+           ("openrouter/router/vision", {"model": "google/gemini-3-flash-preview"}),
+           ("openrouter/router/vision", {"model": "openai/gpt-4.1-mini"}),
+           ("openrouter/router/vision", {"model": "openai/gpt-4o-mini"}),
+           ("fal-ai/any-llm/vision", {"model": "google/gemini-flash-1.5"})])
+DEAD_V = set()
+def vcall(prompt, urls):
     for ep, extra in VISION:
-        j = fal(ep, {**extra, "prompt": prompt, "image_url": url, "image_urls": [url]}, timeout=120)
+        k = (ep, extra.get("model"))
+        if k in DEAD_V: continue
+        j = fal(ep, {**extra, "prompt": prompt, "image_urls": urls}, timeout=120)
         txt = (j or {}).get("output") or ""
         m = re.search(r"\{.*\}", txt, re.S)
         if m:
-            try: return json.loads(m.group(0)), ep
+            try:
+                log("vision ok", ep, extra.get("model")); return json.loads(m.group(0)), ep
             except Exception: pass
+        if j is None: DEAD_V.add(k)
     return None, None
+def vision(prompt, url):
+    return vcall(prompt, [url])
 
 QA = ("You are a senior QA inspector for AI-generated interior photos of a Saudi design studio. You know the typical failures of "
   "image models. Inspect the image very carefully and reply ONLY JSON: "
@@ -138,13 +152,7 @@ DIFF = ("Compare IMAGE 1 (reference) and IMAGE 2 of an interior. Reply ONLY JSON
         "or furniture that is not in the layout appears (e.g. an extra sofa). Layout: ")
 
 def different_view(ref_url, url, layout=""):
-    j = None
-    for ep, extra in VISION:
-        r = fal(ep, {**extra, "prompt": DIFF + (layout or "not given"), "image_urls": [ref_url, url], "image_url": ref_url}, timeout=120)
-        txt = (r or {}).get("output") or ""; m = re.search(r"\{.*\}", txt, re.S)
-        if m:
-            try: j = json.loads(m.group(0)); break
-            except Exception: pass
+    j, _ = vcall(DIFF + (layout or "not given"), [ref_url, url])
     if j is None: return True, {"diff": "unchecked"}
     log("DIFF", json.dumps(j, ensure_ascii=False))
     return (j.get("same_room", True) and not j.get("same_viewpoint")), j
