@@ -8620,5 +8620,275 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-01 13:41"
+ },
+ {
+  "id": "2026-12-03_1300_girls-bedroom-3x4-so",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-03 13:00",
+  "title_ar": "غرفة بنت 3×4 بلمسة ريترو",
+  "space_ar": "غرفة بنت 3×4",
+  "style_ar": "ريترو ناعم",
+  "palette_ar": "أصفر زبدي، بتولا فاتح، كريمي ثانوي، لمسة طماطمي",
+  "reel_hook_ar": "سرير ومكتب ودولاب في 3×4؟",
+  "room": {
+   "w": 3.0,
+   "l": 4.0,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Cashew",
+    "code": "1931",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#FFFFFE"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Clapton White",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "أرض الفخامة جدة",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#CBB7A5"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN sheer",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "window curtains",
+    "sample_color": true,
+    "hex": "#E3E1CF"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV pendant",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": true,
+    "hex": "#CF8D44"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "the rug pattern is slightly misaligned at the center",
+     "the shadow cast by the bedside lamp is inconsistent with the main light source"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "Minor alignment and lighting inconsistencies are present, but the overall image is high quality.",
+    "raw": "https://v3b.fal.media/files/b/0ab4d56c/8zSjv059JDDXWoPADVfdi_zegcwnVF.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-02 20:34"
+ },
+ {
+  "id": "2026-12-03_1800_guest-powder-room-1-",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-03 18:00",
+  "title_ar": "دورة ضيوف 1.6×2.2 تبان أوسع",
+  "space_ar": "دورة مياه ضيوف 1.6×2.2",
+  "style_ar": "متوسطي حديث",
+  "palette_ar": "ليلكي مغبر، أبيض جيري، ترافرتين فاتح، أسود مطفي",
+  "reel_hook_ar": "دورة ضيوف 1.6×2.2 كيف تبان أوسع؟",
+  "room": {
+   "w": 1.6,
+   "l": 2.2,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Smoke",
+    "code": "CT-2109",
+    "brand": "Jazeera Paints",
+    "where_ar": "معارض الجزيرة للدهانات",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Navona Greige",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "أرض الفخامة جدة",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "سطح المغسلة",
+    "name": "Travertine Crosscut Osso",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "vanity top",
+    "sample_color": true
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "VRIGSTAD mirror 63",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "round mirror",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "the lighting on the wall behind the mirror is inconsistent",
+     "the texture on the wall appears slightly oversaturated"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "The image is high quality with good detail and lighting. However, there are minor inconsistencies in the lighting and wall texture that detract slightly from photorealism.",
+    "raw": "https://v3b.fal.media/files/b/0ab4d577/EIvt71F-THj8IhhcjeZ-5_cRuzep8a.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-02 20:36"
+ },
+ {
+  "id": "2026-12-03_2130_abaya-showroom-6x8-s",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-03 21:30",
+  "title_ar": "معرض عبايات 6×8 بإضاءة هادئة",
+  "space_ar": "معرض عبايات 6×8",
+  "style_ar": "مودرن منحوت",
+  "palette_ar": "موكا شوكولاتة، ترافرتين فاتح، أسود مطفي، رمادي طيني",
+  "reel_hook_ar": "كم علّاقة تتسع في محل 6×8؟",
+  "room": {
+   "w": 6.0,
+   "l": 8.0,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Brun Jord",
+    "code": "10254",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#9F8269"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Navona Greige",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "أرض الفخامة جدة",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#D7D7D7"
+   },
+   {
+    "type_ar": "سطح الكاونتر",
+    "name": "Travertine Crosscut Osso",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "counter front",
+    "sample_color": true,
+    "hex": "#E1D8CC"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND pendant",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#3A3A3A"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "adjust lighting on the far right shelf to match overall lighting",
+     "straighten the bottom edge of the right display shelf",
+     "minor texture inconsistencies on the round coffee table legs"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "Overall good quality, but minor issues with lighting, shelf alignment, and table texture. No major artifacts or inappropriate content.",
+    "raw": "https://v3b.fal.media/files/b/0ab4d581/I93bPqgc9LbTBQKmnp8dr_zq0RIcIZ.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-02 20:37"
  }
 ]
