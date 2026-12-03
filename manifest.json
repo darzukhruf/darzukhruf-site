@@ -7412,7 +7412,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-27_1300_sweets-bakery-shop-p_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-26 08:09"
+  "created_riyadh": "2026-11-26 08:09",
+  "pruned": true
  },
  {
   "id": "2026-11-27_2130_winter-annex-courtya",
@@ -8890,5 +8891,95 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-02 20:37"
+ },
+ {
+  "id": "2026-12-04_1300_bedroom-3-5x4-warm-t",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-04 13:00",
+  "title_ar": "غرفة نوم 3.5×4 بدفء التراكوتا",
+  "space_ar": "غرفة نوم 3.5×4",
+  "style_ar": "انتقالي دافئ",
+  "palette_ar": "تراكوتا ناعم، رمادي دافئ، خشب جوزي",
+  "reel_hook_ar": "غرفة 3.5×4 بـ149 ريال: وش تكفي؟",
+  "room": {
+   "w": 3.5,
+   "l": 4.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Rustic Terracotta",
+    "code": "2771",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "headboard wall",
+    "sample_color": true,
+    "hex": "#E5865A"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#6B5039"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "Blackout curtain Brown",
+    "code": "CBL702-12-C",
+    "brand": "Sedar Global",
+    "where_ar": "معارض سدر جلوبال",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#533B2E"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "BRÖNDEN wool rug",
+    "code": "705.329.72",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rug",
+    "sample_color": true,
+    "hex": "#C7B9A0"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the horizontal line of the bedside table on the right"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.51,
+     0.63
+    ],
+    "reason": "Minor issues detected with straight lines and lighting consistency.",
+    "raw": "https://v3b.fal.media/files/b/0ab4e776/9FJdKC2DkEJHozvUrxMCo_CvdWRIwC.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-03 09:22"
  }
 ]

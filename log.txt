@@ -1,6 +1,14 @@
-2026-12-03T05:17:20.566885+03:00
-plan 200 70 rows 2026-12-03 21:30
-skip 2026-12-03 13:00 in 7:42:40.050827 done
-skip 2026-12-03 18:00 in 12:42:40.050827 done
-skip 2026-12-03 21:30 in 16:12:40.050827 done
-buffer full or no specs
+2026-12-03T09:22:56.608472+03:00
+plan 200 72 rows 2026-12-04 21:30
+skip 2026-12-03 13:00 in 3:39:12.894836 done
+skip 2026-12-03 18:00 in 8:39:12.894836 done
+skip 2026-12-03 21:30 in 12:09:12.894836 done
+skip 2026-12-04 21:30 in 1 day, 12:09:12.894836 
+fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
+fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
+vision ok openrouter/router/vision google/gemini-2.5-flash-lite
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": true, "issues": ["the ceiling lights appear to be in inconsistent positions and sizes", "the artwork on the wall has distorted lines and colors", "the shadows from the ceiling lights are not consistent with the light source", "the bedside table lamp has a slightly distorted base", "the wood grain on the wardrobe doors is inconsistent"], "inappropriate": false, "item_visible": true, "point": [0.52, 0.45], "reason": "Several issues with lighting, geometry, and textures are present. The ceiling lights are inconsistent in size and placement, and the shadows do not align with the light sources. The artwork on the wall shows distorted lines and colors. The bedside lamp base is slightly warped, and the wood grain on the wardrobe doors is not uniform. These issues detract from the photorealism."}
+vision ok openrouter/router/vision google/gemini-2.5-flash-lite
+REPAIR 1 the ceiling lights appear to be in inconsistent positions and sizes; the artwork on the wall has distorted lines and colors; the shadows from the ceiling lights are not consistent with the light source; the bedside table lamp has a slightly distorted base; the wood grain on the wardrobe doors is inconsistent -> {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the horizontal line of the bedside table on the right"], "inappropriate": false, "item_visible": true, "point": [0.51, 0.63], "reason": "Minor issues detected with straight lines and lighting consistency."}
+vision ok openrouter/router/vision google/gemini-2.5-flash-lite
+OK 2026-12-04_1300_bedroom-3-5x4-warm-t 3 images 
