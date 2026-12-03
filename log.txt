@@ -1,13 +1,7 @@
-2026-12-03T13:45:31.025800+03:00
+2026-12-03T17:10:48.841200+03:00
 plan 200 72 rows 2026-12-04 21:30
-skip 2026-12-03 18:00 in 4:16:36.656392 done
-skip 2026-12-03 21:30 in 7:46:36.656392 done
-skip 2026-12-04 13:00 in 23:16:36.656392 done
-fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
-fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
-vision ok openrouter/router/vision google/gemini-2.5-flash-lite
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["the shadow on the floor from the bookshelf is not consistent with the light source above", "the reflection on the desk is slightly warped near the chairs"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.5], "reason": "The image is well-composed and the items are recognizable. However, there are minor inconsistencies in the lighting and reflections. The furniture and architectural elements appear correctly rendered, and there are no egregious errors."}
-vision ok openrouter/router/vision google/gemini-2.5-flash-lite
-REPAIR 1 the shadow on the floor from the bookshelf is not consistent with the light source above; the reflection on the desk is slightly warped near the chairs -> {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the edge of the desk", "adjust the shadow on the floor to align with the light source"], "inappropriate": false, "item_visible": true, "point": [0.49, 0.73], "reason": "The desk edge has a slight wave and the shadows on the floor are not perfectly aligned with the light source. These are minor imperfections typical of AI generation."}
-vision ok openrouter/router/vision google/gemini-2.5-flash-lite
-OK 2026-12-04_2130_home-office-2x2-5-wa 3 images 
+skip 2026-12-03 18:00 in 0:49:12.032250 done
+skip 2026-12-03 21:30 in 4:19:12.032250 done
+skip 2026-12-04 13:00 in 19:49:12.032250 done
+skip 2026-12-04 21:30 in 1 day, 4:19:12.032250 done
+buffer full or no specs
