@@ -20,3 +20,10 @@
   to = "https://darzukhruf.github.io/darzukhruf-site/sample.html?utm_source=tiktok&utm_content=short149#start149"
   status = 302
   force = true
+
+# رابط قصير لواتساب من تيك توك: darzukhruf.netlify.app/wa ← wa.html (يعدّ النقرة) ← واتساب برسالة «149» موسومة [مصدر: tiktok-wa] (الـ CEO 03-12) — لا يُحذف
+[[redirects]]
+  from = "/wa"
+  to = "https://darzukhruf.github.io/darzukhruf-site/wa.html?utm_source=tiktok"
+  status = 302
+  force = true
