@@ -13,3 +13,10 @@
   for = "/assets/*"
   [headers.values]
     Access-Control-Allow-Origin = "*"
+
+# رابط قصير يُكتب في تيك توك (لا روابط قابلة للضغط هناك): darzukhruf.netlify.app/149 ← نموذج «ابدأ بـ 149» مع وسم المصدر (مبادرة الـ CEO 03-12)
+[[redirects]]
+  from = "/149"
+  to = "https://darzukhruf.github.io/darzukhruf-site/sample.html?utm_source=tiktok&utm_content=short149#start149"
+  status = 302
+  force = true
