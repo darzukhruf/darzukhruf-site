@@ -7693,7 +7693,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-28_1300_newlyweds-bedroom-wa_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-27 08:09"
+  "created_riyadh": "2026-11-27 08:09",
+  "pruned": true
  },
  {
   "id": "2026-11-28_2130_specialty-cafe-moder",
