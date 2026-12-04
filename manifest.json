@@ -9066,5 +9066,188 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-03 13:45"
+ },
+ {
+  "id": "2026-12-05_1300_women-majlis-4x5-lig",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-05 13:00",
+  "title_ar": "مجلس نساء 4×5 يريّح عشر",
+  "space_ar": "مجلس نساء 4×5",
+  "style_ar": "نيوكلاسيك فاتح",
+  "palette_ar": "بيج وردي دافئ، عاجي، جوز، لمسة أخضر غابة",
+  "reel_hook_ar": "مجلس 4×5 كم ضيفة يريّح؟",
+  "room": {
+   "w": 4.0,
+   "l": 5.0,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Loving Beige",
+    "code": "12293",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#E7D2C5"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Royal Beige",
+    "code": "A99GRYAL#OWL.MVX5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#DCCEC3"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "UGGLERUM walnut table",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "coffee table",
+    "sample_color": true,
+    "hex": "#815A3F"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Matin Floor Lamp",
+    "code": "AB970-A570-AB77",
+    "brand": "HAY",
+    "where_ar": "ذا بويري كومباني",
+    "locate_en": "floor lamp",
+    "sample_color": true,
+    "hex": "#E8E6D5"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy molding on the left wall",
+     "fix the floating decorative items on the coffee table",
+     "correct the perspective of the side table legs",
+     "adjust the clipping of the throw blanket on the left sofa"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.7,
+     0.3
+    ],
+    "reason": "Visible wall section with molding between window and right door frame.",
+    "raw": "https://v3b.fal.media/files/b/0ab50c4d/0NJpKCF5jZ9LqhIBN0fIc_MsIFrqII.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-04 11:36"
+ },
+ {
+  "id": "2026-12-05_2130_small-office-4x5-sof",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-05 21:30",
+  "title_ar": "مكتب 4×5 يكفي موظفين وضيوف",
+  "space_ar": "مكتب صغير 4×5",
+  "style_ar": "إندستريال ناعم",
+  "palette_ar": "كحلي حبري، كراميل، رمادي خرساني، أسود مطفي",
+  "reel_hook_ar": "مكتب 4×5 كم موظف يكفي؟",
+  "room": {
+   "w": 4.0,
+   "l": 5.0,
+   "h": 3.1
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Midnight Blue",
+    "code": "4403",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "back wall",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Neutra Concrete Grey",
+    "code": "A12GNTRC-LIG.A6X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "القماش",
+    "name": "Blackout curtain Copper",
+    "code": "HNTB10-13",
+    "brand": "Sedar Global",
+    "where_ar": "معارض سدر جلوبال",
+    "locate_en": "curtains",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STRANDAD floor lamp",
+    "code": "705.948.37",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "floor lamp",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy horizontal track light rail",
+     "fix the floating legs on the right office chair",
+     "correct the perspective of the small coffee table legs",
+     "align the desk surfaces where they meet the wall",
+     "remove the merged decorative objects on the right shelving"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.48,
+     0.35
+    ],
+    "reason": "Central dark navy feature wall section.",
+    "raw": "https://v3b.fal.media/files/b/0ab50c5a/HlNmLf1BhRSgjucYtIxfe_CoO5c7nG.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-04 11:38"
  }
 ]

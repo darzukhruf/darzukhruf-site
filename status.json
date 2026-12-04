@@ -1,10 +1,7 @@
 {
- "checked_riyadh": "2026-12-04 10:30",
+ "checked_riyadh": "2026-12-04 11:38",
  "fal": "ok",
  "detail": "",
- "failed": [
-  "2026-12-05_1300_women-majlis-4x5-lig",
-  "2026-12-05_2130_small-office-4x5-sof"
- ],
+ "failed": [],
  "vision": "ok"
 }
