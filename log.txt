@@ -1,17 +1,7 @@
-2026-12-04T11:38:12.542368+03:00
+2026-12-04T12:09:00.741192+03:00
 plan 200 74 rows 2026-12-05 21:30
-skip 2026-12-04 13:00 in 1:25:41.985862 done
-skip 2026-12-04 21:30 in 9:55:41.985862 done
-fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
-fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
-fal openrouter/router/vision 422 {"detail":[{"loc":["body"],"msg":"Provider returned error This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.
-fal openrouter/router/vision 422 {"detail":[{"loc":["body"],"msg":"Provider returned error This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy molding on the left wall", "fix the floating decorative items on the coffee table", "correct the perspective of the side table legs", "adjust the clipping of the throw blanket on the left sofa"], "inappropriate": false, "item_visible": true, "point": [0.7, 0.3], "reason": "Visible wall section with molding between window and right door frame."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-05_1300_women-majlis-4x5-lig 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy horizontal track light rail", "fix the floating legs on the right office chair", "correct the perspective of the small coffee table legs", "align the desk surfaces where they meet the wall", "remove the merged decorative objects on the right shelving"], "inappropriate": false, "item_visible": true, "point": [0.48, 0.35], "reason": "Central dark navy feature wall section."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch sampling failed Coordinate 'right' is less than 'left'
-OK 2026-12-05_2130_small-office-4x5-sof 3 images 
+skip 2026-12-04 13:00 in 0:50:59.959654 done
+skip 2026-12-04 21:30 in 9:20:59.959654 done
+skip 2026-12-05 13:00 in 1 day, 0:50:59.959654 done
+skip 2026-12-05 21:30 in 1 day, 9:20:59.959654 done
+buffer full or no specs
