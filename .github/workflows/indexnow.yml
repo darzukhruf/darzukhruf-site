@@ -33,3 +33,21 @@ jobs:
           code=$(curl -s -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @body.json)
           echo "IndexNow HTTP $code"; cat resp.txt || true
           test "$code" = 200 -o "$code" = 202
+      - name: submit netlify host (only once the key file is live there)
+        # مبادرة الـ CEO 04-12 (T-20261204-02): توحيد الفهرسة على darzukhruf.netlify.app بعد نشر T-20261130-06. يتخطى بصمت لو الملف غير حي.
+        run: |
+          if curl -sf "https://darzukhruf.netlify.app/c1fac2ea8dc87d5a146ad57a6ba15aa4.txt" | grep -q "c1fac2ea8dc87d5a146ad57a6ba15aa4"; then
+            python3 - <<'PY'
+          import json, re
+          locs = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          urls = ["https://darzukhruf.netlify.app/"] + [u.strip().replace("https://darzukhruf.github.io/darzukhruf-site/", "https://darzukhruf.netlify.app/") for u in locs if u.strip().startswith("https://darzukhruf.github.io/darzukhruf-site/")]
+          json.dump({"host": "darzukhruf.netlify.app", "key": "c1fac2ea8dc87d5a146ad57a6ba15aa4",
+                     "keyLocation": "https://darzukhruf.netlify.app/c1fac2ea8dc87d5a146ad57a6ba15aa4.txt",
+                     "urlList": sorted(set(urls))}, open("body2.json", "w"))
+          print(len(urls), "netlify urls")
+          PY
+            code=$(curl -s -o resp2.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @body2.json)
+            echo "IndexNow netlify HTTP $code"; cat resp2.txt || true
+          else
+            echo "netlify key file not live yet — skipped"
+          fi
