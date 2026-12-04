@@ -7788,7 +7788,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-28_2130_specialty-cafe-moder_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-27 10:18"
+  "created_riyadh": "2026-11-27 10:18",
+  "pruned": true
  },
  {
   "id": "2026-11-28_2300_small-laundry-room-w",
