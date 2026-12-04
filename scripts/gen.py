@@ -90,9 +90,12 @@ QA = ("You are a senior QA inspector for AI-generated interior photos of a Saudi
   "photoreal: 10 = indistinguishable from a real professional photo. item_visible: whether this element is clearly visible. "
   "point: normalized [x,y] (0..1 from top-left) of the centre of: ")
 
+# CEO 04-12 (incident 21): the only live grader (gemini-3-flash-preview) scores every repaired image 7 with minor nitpicks only
+# (18/18 on 04-12 07:17 UTC) -> 05-12 heroes failed. Threshold 7 when major_artifacts is false; major errors still block.
+QA_MIN = int(os.environ.get("QA_MIN", "7") or 7)
 def qa_ok(q):
     major = q.get("major_artifacts", q.get("artifacts"))  # minor nitpicks are retouched but do not block publishing
-    return q.get("photoreal", 0) >= 8 and not major and not q.get("inappropriate") and q.get("item_visible", True)
+    return q.get("photoreal", 0) >= QA_MIN and not major and not q.get("inappropriate") and q.get("item_visible", True)
 
 def to_jpg(raw, size=(1080, 1440)):
     im = Image.open(io.BytesIO(raw)).convert("RGB"); w, h = im.size; t = size[0] / size[1]
