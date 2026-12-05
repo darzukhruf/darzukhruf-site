@@ -45,9 +45,9 @@ def fetch(url):
 # -> every hero failed QA silently. Send image_urls only, try several current models, skip dead ones for the rest of the run.
 _VM = [m for m in [os.environ.get("VISION_MODEL", "").strip()] if m]
 VISION = ([("openrouter/router/vision", {"model": m}) for m in _VM] +
-          [("fal-ai/any-llm/vision", {"model": "google/gemini-2.5-flash"}),
+          [("openrouter/router/vision", {"model": "google/gemini-3-flash-preview"}),  # calibrated for QA_MIN=7 (incident 21/22)
+           ("fal-ai/any-llm/vision", {"model": "google/gemini-2.5-flash"}),
            ("openrouter/router/vision", {"model": "google/gemini-2.5-flash-lite"}),
-           ("openrouter/router/vision", {"model": "google/gemini-3-flash-preview"}),
            ("openrouter/router/vision", {"model": "openai/gpt-4.1-mini"}),
            ("openrouter/router/vision", {"model": "openai/gpt-4o-mini"}),
            ("fal-ai/any-llm/vision", {"model": "google/gemini-flash-1.5"})])
