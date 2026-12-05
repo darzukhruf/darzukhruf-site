@@ -1,11 +1,11 @@
-2026-12-05T08:04:05.091136+03:00
+2026-12-05T10:12:48.036355+03:00
 plan 200 76 rows 2026-12-06 21:30
-skip 2026-12-05 13:00 in 4:57:43.227762 done
-skip 2026-12-05 21:30 in 13:27:43.227762 done
-skip 2026-12-06 21:30 in 1 day, 13:27:43.227762 
+skip 2026-12-05 13:00 in 2:50:10.816305 done
+skip 2026-12-05 21:30 in 11:20:10.816305 done
+skip 2026-12-06 13:00 in 1 day, 2:50:10.816305 done
 fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
 fal fal-ai/any-llm/vision 422 {"detail":[{"loc":["body"],"msg":"google/gemini-2.5-flash is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","type":"input_value_error","url":"https://docs.fal.ai/errors#input_value_error","input":{"prompt":"You are a se
 vision ok openrouter/router/vision google/gemini-2.5-flash-lite
-QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["the floor tiles near the bottom right are not aligned", "the vase on the sideboard is slightly distorted", "the shadows from the chairs are inconsistent"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.5], "reason": "The image is generally high quality with good lighting and composition. However, there are some minor issues with floor tile alignment and shadow consistency, which are common in AI-generated images. The vase also has a slight distortion. Despite these minor flaws, the image is still very realistic and suitable for use."}
+QA {"photoreal": 8, "artifacts": true, "major_artifacts": false, "issues": ["straighten the right lantern stand", "align the shadows of the candles in the left lanterns", "smooth the texture on the large vase on the right shelf", "correct the slight warping on the wall texture near the top left lantern"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.5], "reason": "The image is generally photorealistic with good lighting and composition. However, there are minor artifacts such as slight warping on the wall texture, inconsistent shadows from the candles, and a slightly plastic appearance on one of the vases. These are not major flaws and are common in AI-generated images."}
 vision ok openrouter/router/vision google/gemini-2.5-flash-lite
-OK 2026-12-06_1300_dining-room-3-5x4-mi 3 images 
+OK 2026-12-06_2130_covered-courtyard-4x 3 images 

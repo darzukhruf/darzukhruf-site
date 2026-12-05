@@ -8070,7 +8070,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-29_2130_womens-salon-soft-ne_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-28 10:12"
+  "created_riyadh": "2026-11-28 10:12",
+  "pruned": true
  },
  {
   "id": "2026-11-30_1300_teen-boy-bedroom-pla",
@@ -9343,5 +9344,88 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-05 08:04"
+ },
+ {
+  "id": "2026-12-06_2130_covered-courtyard-4x",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-06 21:30",
+  "title_ar": "حوش 4×5 يكفي ثمانية",
+  "space_ar": "حوش مغطى 4×5",
+  "style_ar": "صحراوي حديث",
+  "palette_ar": "رملي حجري، أبيض جيري، أسود مطفي، لمسة خردلية",
+  "reel_hook_ar": "حوش 4×5 كم شخص يجلس فيه؟",
+  "room": {
+   "w": 4.0,
+   "l": 5.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sandbeige",
+    "code": "1939",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#D8C5B2"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Navona Greige",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "متجر أرض الفخامة",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#D7D2CA"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "EKGULDMAL cushion cover",
+    "code": "605.654.11",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "cushions",
+    "sample_color": true,
+    "hex": "#E2DBD0"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the right lantern stand",
+     "align the shadows of the candles in the left lanterns",
+     "smooth the texture on the large vase on the right shelf",
+     "correct the slight warping on the wall texture near the top left lantern"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "The image is generally photorealistic with good lighting and composition. However, there are minor artifacts such as slight warping on the wall texture, inconsistent shadows from the candles, and a slightly plastic appearance on one of the vases. These are not major flaws and are common in AI-generated images.",
+    "raw": "https://v3b.fal.media/files/b/0ab52c13/pSeCiDDn95w3DY_GJbmkU_ike9rtxY.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-05 10:12"
  }
 ]
