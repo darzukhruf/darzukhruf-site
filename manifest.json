@@ -7883,7 +7883,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-28_2300_small-laundry-room-w_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-27 12:06"
+  "created_riyadh": "2026-11-27 12:06",
+  "pruned": true
  },
  {
   "id": "2026-11-29_1300_mens-majlis-organic-",
@@ -7975,7 +7976,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-29_1300_mens-majlis-organic-_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-28 08:01"
+  "created_riyadh": "2026-11-28 08:01",
+  "pruned": true
  },
  {
   "id": "2026-11-29_2130_womens-salon-soft-ne",
@@ -9249,5 +9251,97 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-04 11:38"
+ },
+ {
+  "id": "2026-12-06_1300_dining-room-3-5x4-mi",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-06 13:00",
+  "title_ar": "طعام 3.5×4 يكفي ستة",
+  "space_ar": "غرفة طعام 3.5×4",
+  "style_ar": "ميد سنشري",
+  "palette_ar": "أخضر مسائي عميق، كريمي، خشب بني دافئ، لمسة زعفرانية",
+  "reel_hook_ar": "طاولة لستة تتسع في 3.5×4؟",
+  "room": {
+   "w": 3.5,
+   "l": 4.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Evening Green",
+    "code": "6352",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "back wall",
+    "sample_color": true,
+    "hex": "#7D8154"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#997F6A"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN sheer beige",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#D3D3C2"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Collect pendant Cashmere",
+    "code": "100297693",
+    "brand": "Ferm Living",
+    "where_ar": "موزعو فيرم ليفنق",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#A8917B"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 8,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "the floor tiles near the bottom right are not aligned",
+     "the vase on the sideboard is slightly distorted",
+     "the shadows from the chairs are inconsistent"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.5
+    ],
+    "reason": "The image is generally high quality with good lighting and composition. However, there are some minor issues with floor tile alignment and shadow consistency, which are common in AI-generated images. The vase also has a slight distortion. Despite these minor flaws, the image is still very realistic and suitable for use.",
+    "raw": "https://v3b.fal.media/files/b/0ab52916/lE-oTCyg9aDrXLJ32agVu_Y1RWn1JD.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-05 08:04"
  }
 ]
