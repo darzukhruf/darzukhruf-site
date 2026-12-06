@@ -1,14 +1,6 @@
-2026-12-06T10:17:26.739061+03:00
+2026-12-06T19:58:49.219341+03:00
 plan 200 78 rows 2026-12-07 21:30
-skip 2026-12-06 13:00 in 2:46:02.900834 done
-skip 2026-12-06 21:30 in 11:16:02.900834 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped lines on the central wall carving", "correct the perspective of the left window frame", "fix the floating coffee cup on the central table", "resolve the clipping fabric on the right sofa section"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.35], "reason": "The walls show minor line distortion and texture issues but remain structurally sound."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch sampling failed Coordinate 'right' is less than 'left'
-OK 2026-12-07_1300_winter-mens-majlis-5 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped lines on the central marble table edge", "fix the floating perfume bottles on the right shelves", "correct the inconsistent reflections in the rear mirror", "resolve the clipping of the hanging lamp cable into the ceiling"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.45], "reason": "The walls show architectural arches with integrated shelving and backlighting."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch sampling failed Coordinate 'right' is less than 'left'
-OK 2026-12-07_2130_perfume-shop-3x5-sof 3 images 
+skip 2026-12-06 21:30 in 1:31:11.441012 done
+skip 2026-12-07 13:00 in 17:01:11.441012 done
+skip 2026-12-07 21:30 in 1 day, 1:31:11.441012 done
+buffer full or no specs
