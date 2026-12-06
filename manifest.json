@@ -8164,7 +8164,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-30_1300_teen-boy-bedroom-pla_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-29 08:08"
+  "created_riyadh": "2026-11-29 08:08",
+  "pruned": true
  },
  {
   "id": "2026-11-30_2130_guest-powder-room-mo",
@@ -8257,7 +8258,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-11-30_2130_guest-powder-room-mo_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-29 10:10"
+  "created_riyadh": "2026-11-29 10:10",
+  "pruned": true
  },
  {
   "id": "2026-12-01_1300_studio-apartment-35s",
@@ -9427,5 +9429,183 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-05 10:12"
+ },
+ {
+  "id": "2026-12-07_1300_winter-mens-majlis-5",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-07 13:00",
+  "title_ar": "مجلس شتوي 5×6 بركن قهوة",
+  "space_ar": "مجلس رجال 5×6",
+  "style_ar": "نجدي معاصر",
+  "palette_ar": "جملي دافئ، فحمي، خشب طبيعي، أحمر سدو مكتوم",
+  "reel_hook_ar": "مجلس 5×6 يكفي جلسة شتوية وركن قهوة؟",
+  "room": {
+   "w": 5.0,
+   "l": 6.0,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Ginger Brown",
+    "code": "1445",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Amalfi Ravello Naturale",
+    "code": "",
+    "brand": "Baldocer",
+    "where_ar": "موزعو بالدوسر بالسعودية",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "السجادة",
+    "name": "BRÖNDEN rug",
+    "code": "705.329.72",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "rug",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "SANDKORN pendant",
+    "code": "596.127.86",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": false
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped lines on the central wall carving",
+     "correct the perspective of the left window frame",
+     "fix the floating coffee cup on the central table",
+     "resolve the clipping fabric on the right sofa section"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.35
+    ],
+    "reason": "The walls show minor line distortion and texture issues but remain structurally sound.",
+    "raw": "https://v3b.fal.media/files/b/0ab54deb/5_Oj3mS4gK7z0WMcU9nhi_1qrDVFup.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-06 10:15"
+ },
+ {
+  "id": "2026-12-07_2130_perfume-shop-3x5-sof",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-07 21:30",
+  "title_ar": "محل عطور 3×5 بأقواس مضيئة",
+  "space_ar": "محل عطور 3×5",
+  "style_ar": "أرت ديكو ناعم",
+  "palette_ar": "ليلكي دخاني، رخام أبيض، أسود مطفي، لمسة وردية",
+  "reel_hook_ar": "محل عطور 3×5 كم رف وكم زبون؟",
+  "room": {
+   "w": 3.0,
+   "l": 5.0,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Smoke",
+    "code": "CT-2109",
+    "brand": "الجزيرة",
+    "where_ar": "معارض دهانات الجزيرة",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Soft Lux White",
+    "code": "A22GSFLX-CCB.O0X5P",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "سطح العمل",
+    "name": "Calacatta Imperiale",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "counter top",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Collect pendant",
+    "code": "100297693",
+    "brand": "Ferm Living",
+    "where_ar": "وكلاء فيرم ليفينغ",
+    "locate_en": "pendant lamp",
+    "sample_color": false
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped lines on the central marble table edge",
+     "fix the floating perfume bottles on the right shelves",
+     "correct the inconsistent reflections in the rear mirror",
+     "resolve the clipping of the hanging lamp cable into the ceiling"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.15,
+     0.45
+    ],
+    "reason": "The walls show architectural arches with integrated shelving and backlighting.",
+    "raw": "https://v3b.fal.media/files/b/0ab54df5/VLUi_L43azjRdxvZEqO3I_HrgH0uPl.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-06 10:17"
  }
 ]
