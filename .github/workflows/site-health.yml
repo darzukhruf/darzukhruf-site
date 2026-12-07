@@ -25,6 +25,16 @@ jobs:
           check "https://darzukhruf.netlify.app/" "request-form"
           check "https://darzukhruf.netlify.app/brief.html" "<form"
           check "https://darzukhruf.github.io/darzukhruf-site/sample.html" "زخرف"
+          # الروابط القصيرة لتيك توك (مبادرة الـ CEO 07-12: التحقق الآلي بدل «افتحها من جوال» — شرط تحويل سطر الدعوة من 10-12)
+          redir () { # path  must-contain-in-location
+            loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://darzukhruf.netlify.app$1" || echo "000")
+            case "$loc" in 30[1278]*"$2"*) r="OK";; *) r="FAIL"; fail=1;; esac
+            echo "| $1 → | $loc | $r |" >> "$GITHUB_STEP_SUMMARY"; echo "$r REDIRECT $1 $loc"
+          }
+          redir "/149" "sample.html"
+          redir "/wa" "wa.html"
+          # الرئيسية الحية لازم ما تعرض عرضاً منتهياً
+          if curl -sL --max-time 30 https://darzukhruf.netlify.app/ | grep -q "عرض الافتتاح حتى 30"; then echo "FAIL stale-offer" ; echo "| الرئيسية | عرض منتهٍ ظاهر | FAIL |" >> "$GITHUB_STEP_SUMMARY"; fail=1; else echo "OK no-stale-offer"; fi
           exit $fail
       - name: visit counters
         if: always()
