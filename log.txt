@@ -1,13 +1,5 @@
-2026-12-07T10:56:18.543819+03:00
+2026-12-08T00:43:48.426773+03:00
 plan 200 80 rows 2026-12-08 21:30
-skip 2026-12-07 13:00 in 2:07:16.612753 done
-skip 2026-12-07 21:30 in 10:37:16.612753 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical line on the left wardrobe door", "correct the warped edge of the window frame", "fix the light leak at the top of the curtain rod", "resolve the clipping between the bag and the wall hook"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.4], "reason": "Vertical surfaces with minor line distortions."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch sampling failed Coordinate 'right' is less than 'left'
-OK 2026-12-08_1300_apartment-entrance-2 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the slightly wavy shelf lines on the left wall", "fix the merging of the pendant lamp cables near the ceiling", "correct the distorted geometry of the glass display case edges", "refine the blurred textures of the items on the far back counter"], "inappropriate": false, "item_visible": true, "point": [0.62, 0.35], "reason": "The green lime-wash textured walls are clearly visible in the background and side."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-08_2130_sweets-bakery-shop-3 3 images 
+skip 2026-12-08 13:00 in 12:16:12.337996 done
+skip 2026-12-08 21:30 in 20:46:12.337996 done
+buffer full or no specs
