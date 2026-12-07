@@ -8350,7 +8350,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_1300_studio-apartment-35s_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-30 08:20"
+  "created_riyadh": "2026-11-30 08:20",
+  "pruned": true
  },
  {
   "id": "2026-12-01_2130_derma-clinic-recepti",
@@ -8444,7 +8445,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-01_2130_derma-clinic-recepti_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-11-30 10:37"
+  "created_riyadh": "2026-11-30 10:37",
+  "pruned": true
  },
  {
   "id": "2026-12-02_1300_winter-family-living",
@@ -9607,5 +9609,187 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-06 10:17"
+ },
+ {
+  "id": "2026-12-08_1300_apartment-entrance-2",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-08 13:00",
+  "title_ar": "مدخل شقة 2×3 سكندنافي دافئ",
+  "space_ar": "مدخل شقة 2×3",
+  "style_ar": "سكندنافي دافئ",
+  "palette_ar": "أبيض ثلجي، رمادي فاتح، خشب بتولا، لمسة أخضر مريمية",
+  "reel_hook_ar": "استلمت شقتك الجديدة؟ لا تشتري قبل هذا",
+  "room": {
+   "w": 2.0,
+   "l": 3.0,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Classic White",
+    "code": "9918",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "VRIGSTAD sedge mirror",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "round mirror above the bench",
+    "sample_color": false
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV rattan pendant",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "pendant lamp",
+    "sample_color": false
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy vertical line on the left wardrobe door",
+     "correct the warped edge of the window frame",
+     "fix the light leak at the top of the curtain rod",
+     "resolve the clipping between the bag and the wall hook"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.4
+    ],
+    "reason": "Vertical surfaces with minor line distortions.",
+    "raw": "https://v3b.fal.media/files/b/0ab57094/VaQFkxQ1kuC_-mC7-k5JQ_EaBHlmmA.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_1300_apartment-entrance-2_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-07 10:54"
+ },
+ {
+  "id": "2026-12-08_2130_sweets-bakery-shop-3",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-08 21:30",
+  "title_ar": "محل حلويات 3×5 بلمسة متوسطية",
+  "space_ar": "محل حلويات 3×5",
+  "style_ar": "متوسطي حديث بجص ناعم",
+  "palette_ar": "فستقي مغبر، كريمي، خشب فاتح، لمسة عسلية",
+  "reel_hook_ar": "محل حلويات 3×5.. وين تحط الكاونتر؟",
+  "room": {
+   "w": 3.0,
+   "l": 5.0,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Matcha",
+    "code": "CT-2131",
+    "brand": "Jazeera Paints",
+    "where_ar": "معارض الجزيرة للدهانات",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#9B7352"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#E1BD8E"
+   },
+   {
+    "type_ar": "سطح العمل",
+    "name": "Calacatta Imperiale",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "display counter marble top",
+    "sample_color": false,
+    "hex": "#F8F3F1"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "pendant lamps above the counter",
+    "sample_color": false,
+    "hex": "#D9C7AF"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the slightly wavy shelf lines on the left wall",
+     "fix the merging of the pendant lamp cables near the ceiling",
+     "correct the distorted geometry of the glass display case edges",
+     "refine the blurred textures of the items on the far back counter"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.62,
+     0.35
+    ],
+    "reason": "The green lime-wash textured walls are clearly visible in the background and side.",
+    "raw": "https://v3b.fal.media/files/b/0ab5709f/gSwmisDlSjcRg6Hpk322T_ECysrGrM.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-08_2130_sweets-bakery-shop-3_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-07 10:56"
  }
 ]
