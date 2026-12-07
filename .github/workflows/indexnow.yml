@@ -40,7 +40,7 @@ jobs:
             python3 - <<'PY'
           import json, re
           locs = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
-          urls = ["https://darzukhruf.netlify.app/"] + [u.strip().replace("https://darzukhruf.github.io/darzukhruf-site/", "https://darzukhruf.netlify.app/") for u in locs if u.strip().startswith("https://darzukhruf.github.io/darzukhruf-site/")]
+          urls = ["https://darzukhruf.netlify.app/"] + [u.strip().replace("https://darzukhruf.github.io/darzukhruf-site/", "https://darzukhruf.netlify.app/") for u in locs if u.strip().startswith(("https://darzukhruf.github.io/darzukhruf-site/", "https://darzukhruf.netlify.app/"))]
           json.dump({"host": "darzukhruf.netlify.app", "key": "c1fac2ea8dc87d5a146ad57a6ba15aa4",
                      "keyLocation": "https://darzukhruf.netlify.app/c1fac2ea8dc87d5a146ad57a6ba15aa4.txt",
                      "urlList": sorted(set(urls))}, open("body2.json", "w"))
