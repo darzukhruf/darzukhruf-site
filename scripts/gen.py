@@ -403,11 +403,15 @@ def build_single(spec, browser, ident, slot=None):
         for m, it in zip(mats, items):
             if m.get("hex") or not isinstance(it, dict): continue
             vh, pt, samp = _rgb(it.get("hex")), it.get("point"), None
-            if pt and len(pt) == 2 and pt[0] is not None:
-                x, y = int(pt[0] * 1080), int(pt[1] * 1440)
-                patch = im.crop((max(0, x - 30), max(0, y - 30), min(1080, x + 30), min(1440, y + 30)))
-                px = sorted(patch.getdata(), key=lambda c: sum(c)); mid = px[len(px) // 4: 3 * len(px) // 4] or px
-                samp = tuple(sum(c[i] for c in mid) / len(mid) for i in range(3))
+            try:  # point may come as 0-1, 0-1000 (gemini-3) or pixels; normalise + clamp so one bad item never blanks the board
+                if pt and len(pt) == 2 and pt[0] is not None and pt[1] is not None:
+                    fx, fy = float(pt[0]), float(pt[1])
+                    if max(fx, fy) > 1.5: sc = 1000.0 if max(fx, fy) <= 1000 else None; fx, fy = (fx / sc, fy / sc) if sc else (fx / 1080, fy / 1440)
+                    x, y = int(min(max(fx, 0), 1) * 1079), int(min(max(fy, 0), 1) * 1439)
+                    patch = im.crop((max(0, x - 30), max(0, y - 30), min(1080, x + 30), min(1440, y + 30)))
+                    px = sorted(patch.getdata(), key=lambda c: sum(c)); mid = px[len(px) // 4: 3 * len(px) // 4] or px
+                    samp = tuple(sum(c[i] for c in mid) / len(mid) for i in range(3))
+            except Exception as ex: log("swatch point bad", pt, ex); samp = None
             if samp and vh and sum((a - b) ** 2 for a, b in zip(samp, vh)) ** 0.5 > 70: m["hex"] = _hex(vh)  # sample hit the wrong thing
             elif samp: m["hex"] = _hex(samp)
             elif vh: m["hex"] = _hex(vh)
