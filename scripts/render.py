@@ -206,7 +206,7 @@ def hero_html(photo_bytes):
 
 
 def end_card_html():
-    """Last reel frame (E-22): a clear call to action with the WhatsApp number — TikTok viewers rarely read captions."""
+    """Last reel frame (E-22): one call to action = the short link /149 (same as the caption, measurable; CEO 08-12) — TikTok viewers rarely read captions."""
     return f"""<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>{FONT_CSS}<style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1920px;overflow:hidden;background:{D};font-family:'Tajawal',sans-serif}}
 .w{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center;padding:0 80px}}
@@ -214,5 +214,5 @@ def end_card_html():
 .n{{color:{D};background:{G};font-size:92px;font-weight:700;padding:28px 64px;border-radius:40px;direction:ltr;letter-spacing:2px}}
 .b{{display:flex;align-items:center;gap:16px;color:{G};font-size:44px;font-weight:700}}
 </style></head><body><div class='w'><div class='q'>تبي تصميم مثل هذا لمساحتك؟</div>
-<div class='s'>أرسل مقاسات مساحتك على واتساب</div><div class='n'>0578771717</div>
+<div class='s'>ابدأ بـ 149 ريال — اكتب في المتصفح:</div><div class='n' style='font-size:58px;padding:30px 48px;letter-spacing:0'>darzukhruf.netlify.app/149</div>
 <div class='b'>{STAR.format(s=44, c=G)}<span>دار زخرف · تصميم مقترح</span></div></div></body></html>"""
