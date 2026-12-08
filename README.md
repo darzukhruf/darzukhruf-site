@@ -12,7 +12,7 @@
 - [تصميم غرفة نوم 4×4](https://darzukhruf.github.io/darzukhruf-site/bedroom-4x4.html)
 - [تصميم داخلي أونلاين](https://darzukhruf.github.io/darzukhruf-site/online-interior-design.html)
 - [تصميم كافيه وصالون](https://darzukhruf.github.io/darzukhruf-site/cafe-salon.html)
-- [ألوان جوتن 2027 (رحلات) وكيف تستخدمها](https://darzukhruf.github.io/darzukhruf-site/jotun-2027.html)
+- [ألوان جوتن 2027 (ألوان نعيشها) وكيف تستخدمها](https://darzukhruf.github.io/darzukhruf-site/jotun-2027.html)
 - [تجهيز المجلس لرمضان 2027: توزيع الجلسات والإضاءة بالمقاسات](https://darzukhruf.github.io/darzukhruf-site/ramadan-majlis.html)
 - [كم شخص يتسع مجلسك؟ حاسبة سعة المجلس بالمقاسات](https://darzukhruf.github.io/darzukhruf-site/majlis-capacity.html)
 - [جلسة شتوية في الحوش أو الملحق: التوزيع والإضاءة بالمقاسات](https://darzukhruf.github.io/darzukhruf-site/winter-seating.html)
