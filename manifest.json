@@ -8540,7 +8540,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_1300_winter-family-living_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-01 09:18"
+  "created_riyadh": "2026-12-01 09:18",
+  "pruned": true
  },
  {
   "id": "2026-12-02_2130_home-entrance-contem",
@@ -9791,5 +9792,183 @@
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-07 10:56"
+ },
+ {
+  "id": "2026-12-09_1300_newlywed-bedroom-4x4",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-09 13:00",
+  "title_ar": "غرفة عرسان بلمسة باريسية",
+  "space_ar": "غرفة عرسان 4×4.5",
+  "style_ar": "كلاسيك باريسي ناعم",
+  "palette_ar": "وردي بودرة مغبر، عاجي لؤلؤي، خشب فاتح، لمسة برقوقية",
+  "reel_hook_ar": "وين تحط الدولاب في غرفة 4×4.5؟",
+  "room": {
+   "w": 4,
+   "l": 4.5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Loving Beige",
+    "code": "12293",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "القماش",
+    "name": "ستارة تعتيم بيج",
+    "code": "A8BL03",
+    "brand": "Sedar Global",
+    "where_ar": "معارض سدار",
+    "locate_en": "curtains",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STOCKHOLM 2025",
+    "code": "905.859.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "table lamp",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy molding on the left wall panels",
+     "fix the distorted drawer handles on the left nightstand",
+     "correct the perspective of the wardrobe doors on the far left",
+     "adjust the clipping of the throw blanket on the armchair"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "The walls show minor molding irregularities and slight perspective warping on the left side.",
+    "raw": "https://v3b.fal.media/files/b/0ab591e3/3jTjE_tD9yW0G-4vaLkGG_LzVPZ04v.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-08 10:35"
+ },
+ {
+  "id": "2026-12-09_2130_dressing-room-2-5x3-",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-09 21:30",
+  "title_ar": "غرفة ملابس داكنة وهادئة",
+  "space_ar": "غرفة ملابس 2.5×3",
+  "style_ar": "مودرن داكن ناعم",
+  "palette_ar": "رمادي حجري دافئ، فحمي مطفي، رمادي إسمنتي، لمسة عنابية",
+  "reel_hook_ar": "تحط جزيرة في غرفة ملابس 2.5×3؟",
+  "room": {
+   "w": 2.5,
+   "l": 3,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sable Stone",
+    "code": "10342",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Surface Grey",
+    "code": "A12GZSUR-AS0.M0S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": true
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "سجادة STOENSE",
+    "code": "806.076.84",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "rug",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the vertical lines on the glass cabinets",
+     "fix the reflection of the pendant light in the mirror",
+     "resolve the clipping of the hanger bars",
+     "align the drawer handles on the right unit"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.4
+    ],
+    "reason": "Slightly wavy vertical lines and inconsistent mirror reflection.",
+    "raw": "https://v3b.fal.media/files/b/0ab591ed/A-KSr_kmssL70ByUMhpXp_6ojdKbCo.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "reveal",
+  "created_riyadh": "2026-12-08 10:37"
  }
 ]

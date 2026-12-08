@@ -1,5 +1,14 @@
-2026-12-08T00:43:48.426773+03:00
-plan 200 80 rows 2026-12-08 21:30
-skip 2026-12-08 13:00 in 12:16:12.337996 done
-skip 2026-12-08 21:30 in 20:46:12.337996 done
-buffer full or no specs
+2026-12-08T10:37:21.916342+03:00
+plan 200 82 rows 2026-12-09 21:30
+skip 2026-12-08 13:00 in 2:26:07.747501 done
+skip 2026-12-08 21:30 in 10:56:07.747501 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy molding on the left wall panels", "fix the distorted drawer handles on the left nightstand", "correct the perspective of the wardrobe doors on the far left", "adjust the clipping of the throw blanket on the armchair"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "The walls show minor molding irregularities and slight perspective warping on the left side."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch sampling failed Coordinate 'right' is less than 'left'
+OK 2026-12-09_1300_newlywed-bedroom-4x4 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the vertical lines on the glass cabinets", "fix the reflection of the pendant light in the mirror", "resolve the clipping of the hanger bars", "align the drawer handles on the right unit"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.4], "reason": "Slightly wavy vertical lines and inconsistent mirror reflection."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch sampling failed Coordinate 'right' is less than 'left'
+OK 2026-12-09_2130_dressing-room-2-5x3- 3 images 
