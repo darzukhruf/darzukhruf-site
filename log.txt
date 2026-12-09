@@ -1,19 +1,5 @@
-2026-12-09T09:43:01.776089+03:00
+2026-12-10T02:21:21.377844+03:00
 plan 200 84 rows 2026-12-10 21:30
-skip 2026-12-09 13:00 in 3:22:29.908211 done
-skip 2026-12-09 21:30 in 11:52:29.908211 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the slightly wavy vertical line of the left door frame", "correct the perspective of the TV unit's top surface", "fix the blurred texture on the circular coffee table legs", "align the light source shadows of the floor lamp base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Main structural wall surface behind the window and decorations."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-10_1300_apartment-living-roo 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 6, "artifacts": true, "major_artifacts": true, "issues": ["fix the melting chair legs on the right", "align the wavy lines in the ceiling cove", "fix the floating light pendant on the far right", "correct the distorted window frame behind curtains", "adjust the inconsistent reflections in the arched mirrors"], "inappropriate": false, "item_visible": true, "point": [0.3, 0.35], "reason": "The green and pink dual-tone walls are the main structural background."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-REPAIR 1 fix the melting chair legs on the right; align the wavy lines in the ceiling cove; fix the floating light pendant on the far right; correct the distorted window frame behind curtains; adjust the inconsistent reflections in the arched mirrors -> {"photoreal": 6, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy ceiling light lines", "correct the distorted legs on the salon chairs", "fix the clipping on the small side table base", "resolve the perspective mismatch on the right wall mirrors", "smooth the texture transitions on the green wall"], "inappropriate": false, "item_visible": true, "point": [0.25, 0.35], "reason": "The green and pink wall surfaces are central to the composition but show minor texture smoothing."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-REPAIR 2 straighten the wavy ceiling light lines; correct the distorted legs on the salon chairs; fix the clipping on the small side table base; resolve the perspective mismatch on the right wall mirrors; smooth the texture transitions on the green wall -> {"photoreal": 6, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy ceiling light strips", "correct the floating legs on the right salon chairs", "fix the distorted perspective on the floor tile grout lines", "remove the merged decorative objects on the wall shelves", "adjust lighting on the left wall to match the ceiling source"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.45], "reason": "The walls are visible and serve as the primary background; they exhibit minor texture smoothing and light artifacts."}
-rejected after repairs: The walls are visible and serve as the primary background; they exhibit minor texture smoothing and light artifacts.
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["correct floating shelf alignment in mirror reflections", "fix wavy ceiling lines above the desk area", "resolve inconsistent lighting on the back wall plants", "adjust texture on the foreground curved counter"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.4], "reason": "evaluation of vertical surfaces and wall transitions"}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-10_2130_womens-salon-4x6-org 3 images 
+skip 2026-12-10 13:00 in 10:38:39.786161 done
+skip 2026-12-10 21:30 in 19:08:39.786161 done
+buffer full or no specs
