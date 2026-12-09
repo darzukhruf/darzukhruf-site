@@ -8632,7 +8632,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-02_2130_home-entrance-contem_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-01 13:41"
+  "created_riyadh": "2026-12-01 13:41",
+  "pruned": true
  },
  {
   "id": "2026-12-03_1300_girls-bedroom-3x4-so",
@@ -9970,5 +9971,191 @@
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
   "created_riyadh": "2026-12-08 10:37"
+ },
+ {
+  "id": "2026-12-10_1300_apartment-living-roo",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-10 13:00",
+  "title_ar": "معيشة شقة 4×5 ياباندي هادئ",
+  "space_ar": "معيشة شقة 4×5",
+  "style_ar": "ياباندي",
+  "palette_ar": "أبيض طبيعي دافئ، خشب سنديان فاتح، بيج كتاني، لمسة زيتونية",
+  "reel_hook_ar": "معيشة شقتك 4×5: وش تحط فيها؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Natural White",
+    "code": "12303",
+    "brand": "Jotun",
+    "hex": "#EFEBE2",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "hex": "#CDB899",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "القماش",
+    "name": "EKHOLMA كنبة 3 مقاعد بيج",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "hex": "#CBBFAE",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "sofa",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV ثريا راتان",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "hex": "#B99C70",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the slightly wavy vertical line of the left door frame",
+     "correct the perspective of the TV unit's top surface",
+     "fix the blurred texture on the circular coffee table legs",
+     "align the light source shadows of the floor lamp base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Main structural wall surface behind the window and decorations.",
+    "raw": "https://v3b.fal.media/files/b/0ab5b251/Tmx2QB3IpPhMzZwiXj68E_AHIUqBWf.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-09 09:39"
+ },
+ {
+  "id": "2026-12-10_2130_womens-salon-4x6-org",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-10 21:30",
+  "title_ar": "صالون نسائي 4×6 بخصوصية كاملة",
+  "space_ar": "صالون نسائي 4×6",
+  "style_ar": "أورقانيك مودرن",
+  "palette_ar": "أخضر زيتوني مغبّر، أبيض رخامي، كريمي، لمسة وردي فاتح",
+  "reel_hook_ar": "صالون نسائي 4×6 يكفي كم كرسي؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Dusty Green",
+    "code": "7543",
+    "brand": "Jotun",
+    "hex": "#8E9A86",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Soft Lux White",
+    "code": "A22GSFLX-CCB.O0X5P",
+    "brand": "RAK Ceramics",
+    "hex": "#EEEBE6",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Collect Socket Pendant",
+    "code": "100297693",
+    "brand": "Ferm Living",
+    "hex": "#CFC3B1",
+    "where_ar": "ذا بويري كومباني",
+    "locate_en": "pendant lamps",
+    "sample_color": true
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN ستارة شفافة بيج",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "hex": "#D9CDB8",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "window curtains",
+    "sample_color": true
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "correct floating shelf alignment in mirror reflections",
+     "fix wavy ceiling lines above the desk area",
+     "resolve inconsistent lighting on the back wall plants",
+     "adjust texture on the foreground curved counter"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.4
+    ],
+    "reason": "evaluation of vertical surfaces and wall transitions",
+    "raw": "https://v3b.fal.media/files/b/0ab5b268/hp10AY46uT6dHgzF2m7YC_frUXLFPj.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-09 09:43"
  }
 ]
