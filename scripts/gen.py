@@ -292,8 +292,10 @@ def reel_sec(ident):
 
 def reel_reveal(ident):
     """E-35 (CEO 16-11): from slots dated 2026-11-23 (after E-29 ends) the reel opens on the 2D plan with the hook,
-    then reveals the photo (circle-open transition), then board and end card. Earlier slots keep the old order."""
-    try: return ident[:10] >= "2026-11-23"
+    then reveals the photo (circle-open transition), then board and end card. Earlier slots keep the old order.
+    E-61 (CEO 09-12): from slots dated 2026-12-10 the reel opens on the PHOTO with the hook again (TikTok is video-only
+    since 06-12 and video median fell 144 -> 106 while the plan-first opening became the first frame)."""
+    try: return "2026-11-23" <= ident[:10] < "2026-12-10"
     except Exception: return False
 
 def reel_from(frames, out, kb=True, d=3.4, first_tr="fade"):
