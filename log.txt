@@ -1,5 +1,11 @@
-2026-12-10T02:21:21.377844+03:00
-plan 200 84 rows 2026-12-10 21:30
-skip 2026-12-10 13:00 in 10:38:39.786161 done
-skip 2026-12-10 21:30 in 19:08:39.786161 done
-buffer full or no specs
+2026-12-10T17:19:44.360844+03:00
+plan 200 86 rows 2026-12-11 21:30
+skip 2026-12-10 21:30 in 4:13:40.578783 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix the warped shelf edges on the storage unit", "correct the misaligned window frame vertical bar", "adjust the floating lamp base on the right nightstand", "repair the distorted toy shapes on the shelf"], "inappropriate": false, "item_visible": true, "point": [0.3, 0.35], "reason": "Visible architectural surfaces with slight texture smoothing and minor line deviations."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+OK 2026-12-11_1300_shared-kids-room-4x4 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten vertical lines on the reception desk paneling", "fix the floating legs on the right armchair", "correct the shadow perspective under the coffee table", "adjust the lighting source for the desk lamp"], "inappropriate": false, "item_visible": true, "point": [0.45, 0.3], "reason": "minor geometry and shadow issues found in wall and furniture details"}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+OK 2026-12-11_2130_company-reception-5x 3 images 

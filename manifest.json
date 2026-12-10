@@ -8724,7 +8724,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1300_girls-bedroom-3x4-so_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-02 20:34"
+  "created_riyadh": "2026-12-02 20:34",
+  "pruned": true
  },
  {
   "id": "2026-12-03_1800_guest-powder-room-1-",
@@ -8811,7 +8812,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_1800_guest-powder-room-1-_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-02 20:36"
+  "created_riyadh": "2026-12-02 20:36",
+  "pruned": true
  },
  {
   "id": "2026-12-03_2130_abaya-showroom-6x8-s",
@@ -8903,7 +8905,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-03_2130_abaya-showroom-6x8-s_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-02 20:37"
+  "created_riyadh": "2026-12-02 20:37",
+  "pruned": true
  },
  {
   "id": "2026-12-04_1300_bedroom-3-5x4-warm-t",
@@ -8993,7 +8996,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_1300_bedroom-3-5x4-warm-t_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-03 09:22"
+  "created_riyadh": "2026-12-03 09:22",
+  "pruned": true
  },
  {
   "id": "2026-12-04_2130_home-office-2x2-5-wa",
@@ -9074,7 +9078,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-04_2130_home-office-2x2-5-wa_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-03 13:45"
+  "created_riyadh": "2026-12-03 13:45",
+  "pruned": true
  },
  {
   "id": "2026-12-05_1300_women-majlis-4x5-lig",
@@ -10157,5 +10162,191 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-09 09:43"
+ },
+ {
+  "id": "2026-12-11_1300_shared-kids-room-4x4",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-11 13:00",
+  "title_ar": "غرفة طفلين 4×4 سكندنافي",
+  "space_ar": "غرفة أطفال مشتركة 4×4",
+  "style_ar": "سكندنافي",
+  "palette_ar": "أصفر قشي هادئ، بتولا، أبيض، لمسة أحمر طماطم خافت",
+  "reel_hook_ar": "غرفة طفلين 4×4: وش يكفيها؟",
+  "room": {
+   "w": 4,
+   "l": 4,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Cashew",
+    "code": "1931",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#B39465"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#EEECE8"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "GURLI غطاء وسادة",
+    "code": "805.987.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "cushions on the beds",
+    "sample_color": true,
+    "hex": "#C3B29F"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "linen pendant lamp",
+    "sample_color": true,
+    "hex": "#E3D3B5"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "fix the warped shelf edges on the storage unit",
+     "correct the misaligned window frame vertical bar",
+     "adjust the floating lamp base on the right nightstand",
+     "repair the distorted toy shapes on the shelf"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.3,
+     0.35
+    ],
+    "reason": "Visible architectural surfaces with slight texture smoothing and minor line deviations.",
+    "raw": "https://v3b.fal.media/files/b/0ab5ded2/4okhpIOF-o4l9_yA27Q1K_RKmp6kop.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-10 17:18"
+ },
+ {
+  "id": "2026-12-11_2130_company-reception-5x",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-11 21:30",
+  "title_ar": "استقبال شركة 5×6 إندستريال ناعم",
+  "space_ar": "استقبال شركة 5×6",
+  "style_ar": "إندستريال ناعم",
+  "palette_ar": "رمادي فحمي، بلوط، أبيض، لمسة برونزية مطفية",
+  "reel_hook_ar": "استقبال شركة 5×6: كم ضيف يكفي؟",
+  "room": {
+   "w": 5,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Smoke",
+    "code": "CT-2109",
+    "brand": "Jazeera Paints",
+    "where_ar": "معارض الجزيرة للدهانات",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#5C4427"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Neutra Concrete Grey",
+    "code": "A12GNTRC-LIG.A6X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#574737"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND معلّقة أسود/راتان",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp above the counter",
+    "sample_color": true,
+    "hex": "#3C362F"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA كنبة 3 مقاعد بيج",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "waiting sofa",
+    "sample_color": true,
+    "hex": "#775D43"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten vertical lines on the reception desk paneling",
+     "fix the floating legs on the right armchair",
+     "correct the shadow perspective under the coffee table",
+     "adjust the lighting source for the desk lamp"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.45,
+     0.3
+    ],
+    "reason": "minor geometry and shadow issues found in wall and furniture details",
+    "raw": "https://v3b.fal.media/files/b/0ab5dedc/J32lVyRw7cU6-dvL5oQ9H_Jew7YNaM.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-10 17:19"
  }
 ]
