@@ -33,6 +33,9 @@ jobs:
           }
           redir "/149" "sample.html"
           redir "/wa" "wa.html"
+          # صفحة «شقتك الجديدة» (E-60، الـ CEO 10-12): التحويل + الصفحة فيها نموذج 149 بمصدر 149-shaqa
+          redir "/shaqa" "shaqa.html"
+          check "https://darzukhruf.netlify.app/shaqa.html" "149-shaqa"
           # الرئيسية الحية لازم ما تعرض عرضاً منتهياً
           if curl -sL --max-time 30 https://darzukhruf.netlify.app/ | grep -q "عرض الافتتاح حتى 30"; then echo "FAIL stale-offer" ; echo "| الرئيسية | عرض منتهٍ ظاهر | FAIL |" >> "$GITHUB_STEP_SUMMARY"; fail=1; else echo "OK no-stale-offer"; fi
           exit $fail
