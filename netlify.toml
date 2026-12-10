@@ -27,3 +27,10 @@
   to = "https://darzukhruf.github.io/darzukhruf-site/wa.html?utm_source=tiktok"
   status = 302
   force = true
+
+# صفحة «شقتك الجديدة» (E-60، T-20261209-05): darzukhruf.netlify.app/shaqa ← shaqa.html (302) — لا تُحذف
+[[redirects]]
+  from = "/shaqa"
+  to = "/shaqa.html"
+  status = 302
+  force = true
