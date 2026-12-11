@@ -10348,5 +10348,191 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-10 17:19"
+ },
+ {
+  "id": "2026-12-12_1300_living-room-4x5-wabi",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-12 13:00",
+  "title_ar": "صالة قبل رمضان تكفي كل ضيوفك",
+  "space_ar": "صالة 4×5",
+  "style_ar": "وابي سابي",
+  "palette_ar": "رمادي دافئ، قطني خام، جوز، لمسة تراكوتا مكتومة",
+  "reel_hook_ar": "كم ضيف تكفي صالتك قبل رمضان؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Silky Greige",
+    "code": "12307",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#B6A588"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#C7B08F"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "UGGLERUM coffee table walnut",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "coffee table",
+    "sample_color": true,
+    "hex": "#8A6A48"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "SANDKORN rattan pendant",
+    "code": "596.127.86",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "large pendant lamp",
+    "sample_color": false,
+    "hex": "#A87C52"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the far window frame",
+     "fix the pendant lamp cable which is misaligned with the ceiling mount",
+     "correct the floating edge of the rug near the sofa base",
+     "adjust the shadow direction under the coffee table to match ambient light"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.18,
+     0.35
+    ],
+    "reason": "The walls show a textured finish and accommodate several decor elements.",
+    "raw": "https://v3b.fal.media/files/b/0ab5f7c5/-yHQbjfzR1Fsj7oZwvtf4_x0Pb7THI.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-11 11:03"
+ },
+ {
+  "id": "2026-12-12_2130_apartment-master-bed",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-12 21:30",
+  "title_ar": "غرفة نومك الرئيسية بتخزين مخفي",
+  "space_ar": "غرفة نوم رئيسية شقة 4×5",
+  "style_ar": "مودرن ريفي",
+  "palette_ar": "أزرق غباري، أبيض، خشب رماد، لمسة طوبي",
+  "reel_hook_ar": "استلمت شقتك؟ لا تشتري قبل ما تشوف هذا",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Deco Blue",
+    "code": "4477",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "headboard wall",
+    "sample_color": true,
+    "hex": "#7E786D"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "wood-look floor",
+    "sample_color": true,
+    "hex": "#C7B49B"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "Blackout curtain beige",
+    "code": "A8BL03",
+    "brand": "Sedar",
+    "where_ar": "معارض سدر جلوبال",
+    "locate_en": "window curtains",
+    "sample_color": true,
+    "hex": "#B6A18D"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ARSTID wall lamp brass",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "wall lamps above bedside tables",
+    "sample_color": false,
+    "hex": "#A98967"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy vertical lines on the left wardrobe",
+     "fix the floating legs on the end-of-bed bench",
+     "correct the perspective of the left nightstand drawer",
+     "realign the window frame mullions"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.45,
+     0.35
+    ],
+    "reason": "The blue textured wall behind the bed serves as the focal headboard wall.",
+    "raw": "https://v3b.fal.media/files/b/0ab5f7d2/e2vkSOvBTq8m9r6t4me8B_YiA2ff6A.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-11 11:05"
  }
 ]
