@@ -258,6 +258,14 @@ textarea{min-height:96px;resize:vertical}
 </defs></svg>
 
 <header class="top">
+  <div id="ig-bar" hidden style="background:#C2A06B;color:#14332E;padding:8px 12px;text-align:center;font-size:13px;line-height:1.5">
+    <div>استلمت شقتك أو غرفتك؟ ابدأ بـ 149 ريال: لوحة ألوان + توزيع خلال 48 ساعة، بضمان استرجاع المبلغ.</div>
+    <div style="display:flex;gap:8px;justify-content:center;margin-top:6px">
+      <a href="sample.html?utm_source=ig&amp;utm_medium=bio&amp;utm_content=link_in_bio#start149" style="background:#14332E;color:#fff;border-radius:999px;padding:5px 16px;font-weight:700;text-decoration:none">ابدأ الآن</a>
+      <a href="shaqa.html?utm_source=ig&amp;utm_medium=bio" style="border:1px solid #14332E;color:#14332E;border-radius:999px;padding:5px 16px;font-weight:700;text-decoration:none">شقة جديدة؟</a>
+    </div>
+  </div>
+  <script>try{if((function(){var q=new URLSearchParams(location.search),u=(q.get('utm_source')||'').toLowerCase();return u==='ig'||u==='instagram'||q.get('utm_content')==='link_in_bio'})())document.getElementById('ig-bar').hidden=false}catch(e){}</script>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="دار زخرف">
       <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mark" style="color:var(--gold)"/><use href="#zay" x="38" y="30" width="26" height="40" style="fill:var(--band-ink)"/></svg>
@@ -595,7 +603,7 @@ textarea{min-height:96px;resize:vertical}
   var yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
 
   var form = document.getElementById('request-form');
-  try { var q = new URLSearchParams(location.search), src = q.get('utm_source') || q.get('ref') || (document.referrer ? new URL(document.referrer).hostname : '') || 'direct'; document.getElementById('f-source').value = (src + (q.get('utm_campaign') ? '/' + q.get('utm_campaign') : '')).slice(0, 60); } catch (e) {}
+  try { var q = new URLSearchParams(location.search), src = q.get('utm_source') || q.get('ref') || (document.referrer ? new URL(document.referrer).hostname : '') || 'direct'; document.getElementById('f-source').value = (src + (q.get('utm_campaign') ? '/' + q.get('utm_campaign') : '')).slice(0, 60); if ((function(){var q=new URLSearchParams(location.search),u=(q.get('utm_source')||'').toLowerCase();return u==='ig'||u==='instagram'||q.get('utm_content')==='link_in_bio'})()) document.getElementById('f-source').value = '149-ig'; } catch (e) {}
   var btn = document.getElementById('f-submit');
   var err = document.getElementById('f-err');
   var done = document.getElementById('f-done');

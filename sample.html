@@ -62,7 +62,7 @@ main{padding-bottom:70px}footer{padding:0 0 32px;font-size:13px;color:var(--mute
 </section>
 <script>
 (function(){var f=document.getElementById('q149');if(!f)return;var s=document.getElementById('q149-src'),e=document.getElementById('q149-err'),b=document.getElementById('q149-btn');
-try{var q=new URLSearchParams(location.search),u=q.get('utm_source')||'';if(u)s.value=(s.value+'/'+u+(q.get('utm_content')?'/'+q.get('utm_content'):'')).slice(0,60);}catch(x){}
+try{var q=new URLSearchParams(location.search),u=q.get('utm_source')||'';if(u)s.value=(s.value+'/'+u+(q.get('utm_content')?'/'+q.get('utm_content'):'')).slice(0,60);var l=u.toLowerCase();if(l==='ig'||l==='instagram'||q.get('utm_content')==='link_in_bio')s.value='149-ig';}catch(x){}
 f.addEventListener('submit',function(ev){ev.preventDefault();e.hidden=true;if(!f.checkValidity()){var bad=f.querySelector(':invalid');e.textContent=bad&&bad.name==='consent'?'فعّل الموافقة على التواصل عبر واتساب عشان نقدر نرد عليك.':'كمّل الاسم ورقم الجوال ونوع المساحة.';e.hidden=false;if(bad)bad.focus();return;}
 b.disabled=true;b.textContent='جارٍ الإرسال…';var fd=new FormData(f),done=function(){var m='السلام عليكم، طلبت البداية السريعة 149 من موقع دار زخرف:\nالاسم: '+(fd.get('name')||'')+'\nالمساحة: '+(fd.get('space')||'')+(fd.get('notes')?'\nالمقاس/ملاحظة: '+fd.get('notes'):'');document.getElementById('q149-wa').href='https://wa.me/966578771717?text='+encodeURIComponent(m);f.hidden=true;var d=document.getElementById('q149-done');d.hidden=false;d.focus();};
 var gh=/\.github\.io$/.test(location.hostname),live=gh||/netlify\.app$|darzukhruf\.com$/.test(location.hostname);if(!live){done();return;}
@@ -72,5 +72,7 @@ fetch(gh?'https://darzukhruf.netlify.app/':'/',{method:'POST',mode:gh?'no-cors':
 <div class="sticky"><a class="btn" href="https://wa.me/966578771717?text=%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D9%84%20%D9%88%D8%A3%D8%A8%D9%8A%20%D9%85%D9%84%D9%81%20%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%AA%D9%8A">شفت المثال وأبي ملف لمساحتي</a></div>
 <footer><div class="wrap">دار زخرف — تصميم داخلي أونلاين فقط، بدون تنفيذ. الصور تصاميم مقترحة. <a href="privacy.html">سياسة الخصوصية</a> مسجّل في منصة العمل الحر — رمز الوثيقة FL-271313510.</div></footer>
 <script>try{if((new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()==='pinterest')document.getElementById('pin-bar').hidden=false}catch(e){}</script>
+<script>/* زيارات /149 على netlify.app: نفس العدّاد المجهول المستخدم في github.io (بلا كوكيز ولا بيانات شخصية) */
+try{if(/netlify\.app$/.test(location.hostname)&&new URLSearchParams(location.search).get('utm_content')==='short149'&&!sessionStorage.getItem('dz_149')){sessionStorage.setItem('dz_149','1');['pg-sample','src-tiktok','all-views'].forEach(function(k){fetch('https://abacus.jasoncameron.dev/hit/darzukhruf/'+k,{mode:'no-cors',keepalive:true})})}}catch(e){}</script>
 <script src="assets/wa-src.js" defer></script>
 </body></html>
