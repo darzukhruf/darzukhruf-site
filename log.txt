@@ -1,12 +1,5 @@
-2026-12-11T11:05:09.444317+03:00
+2026-12-12T04:24:58.500372+03:00
 plan 200 88 rows 2026-12-12 21:30
-skip 2026-12-11 13:00 in 1:59:08.777363 done
-skip 2026-12-11 21:30 in 10:29:08.777363 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the far window frame", "fix the pendant lamp cable which is misaligned with the ceiling mount", "correct the floating edge of the rug near the sofa base", "adjust the shadow direction under the coffee table to match ambient light"], "inappropriate": false, "item_visible": true, "point": [0.18, 0.35], "reason": "The walls show a textured finish and accommodate several decor elements."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-12_1300_living-room-4x5-wabi 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical lines on the left wardrobe", "fix the floating legs on the end-of-bed bench", "correct the perspective of the left nightstand drawer", "realign the window frame mullions"], "inappropriate": false, "item_visible": true, "point": [0.45, 0.35], "reason": "The blue textured wall behind the bed serves as the focal headboard wall."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-12_2130_apartment-master-bed 3 images 
+skip 2026-12-12 13:00 in 8:35:02.401120 done
+skip 2026-12-12 21:30 in 17:05:02.401120 done
+buffer full or no specs
