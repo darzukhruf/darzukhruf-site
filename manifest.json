@@ -9172,7 +9172,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_1300_women-majlis-4x5-lig_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-04 11:36"
+  "created_riyadh": "2026-12-04 11:36",
+  "pruned": true
  },
  {
   "id": "2026-12-05_2130_small-office-4x5-sof",
@@ -9262,7 +9263,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-05_2130_small-office-4x5-sof_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-04 11:38"
+  "created_riyadh": "2026-12-04 11:38",
+  "pruned": true
  },
  {
   "id": "2026-12-06_1300_dining-room-3-5x4-mi",
@@ -9354,7 +9356,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_1300_dining-room-3-5x4-mi_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-05 08:04"
+  "created_riyadh": "2026-12-05 08:04",
+  "pruned": true
  },
  {
   "id": "2026-12-06_2130_covered-courtyard-4x",
@@ -9437,7 +9440,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-06_2130_covered-courtyard-4x_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-05 10:12"
+  "created_riyadh": "2026-12-05 10:12",
+  "pruned": true
  },
  {
   "id": "2026-12-07_1300_winter-mens-majlis-5",
@@ -10534,5 +10538,191 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-11 11:05"
+ },
+ {
+  "id": "2026-12-13_1300_studio-apartment-28s",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-13 13:00",
+  "title_ar": "استوديو 28م²: تنام وتستقبل براحة؟",
+  "space_ar": "استوديو 28 م²",
+  "style_ar": "ميد سنشري",
+  "palette_ar": "أوف وايت، جوز، لمسة أخضر بترولي",
+  "reel_hook_ar": "استوديو 28 متر، وين تنام وتستقبل؟",
+  "room": {
+   "w": 4,
+   "l": 7,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Egg White",
+    "code": "1001",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F3EBDD"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض سيراميك رأس الخيمة",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#60412D"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "كنبة Blob ثلاثية",
+    "code": "",
+    "brand": "Homebox",
+    "where_ar": "فروع هوم بوكس",
+    "locate_en": "sofa",
+    "sample_color": true,
+    "hex": "#E6DCCF"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "طاولة UGGLERUM جوز",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "coffee table",
+    "sample_color": true,
+    "hex": "#634C35"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the floor lamp pole",
+     "fix the floating chair leg on the left",
+     "align window frame perspective",
+     "refine the wall art texture"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.72,
+     0.24
+    ],
+    "reason": "Visible wall section with art and lighting.",
+    "raw": "https://v3b.fal.media/files/b/0ab625e4/gl6rcP_r134Kcp-6uNjf4_a8CYRb1Z.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-12 19:50"
+ },
+ {
+  "id": "2026-12-13_2130_apartment-entrance-2",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-13 21:30",
+  "title_ar": "مدخل شقتك 2×3: وش يكفيه؟",
+  "space_ar": "مدخل شقة 2×3",
+  "style_ar": "متوسطي حديث",
+  "palette_ar": "موكا فاتح، بيج حجري، لمسة زعفراني مكتوم",
+  "reel_hook_ar": "استلمت شقتك الجديدة؟ ابدأ من المدخل",
+  "room": {
+   "w": 2,
+   "l": 3,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Latte",
+    "code": "1393",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#B4A998"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Navona Greige",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "موزعو البورسلان المحليون",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#997954"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV روطان",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#AA804F"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "مرآة STOCKHOLM 80",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "round mirror",
+    "sample_color": true,
+    "hex": "#64472A"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "correct perspective of the mirror reflection to match hallway",
+     "fix wavy door frame edges in the background",
+     "refine lighting transition on the arched wall",
+     "adjust plant pot texture for realism"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.55
+    ],
+    "reason": "Central structural element defining the hallway space.",
+    "raw": "https://v3b.fal.media/files/b/0ab625ef/itXGUKoT6HFXFPpdmi-4q_3XX4izgM.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-12 19:52"
  }
 ]
