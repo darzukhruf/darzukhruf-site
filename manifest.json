@@ -9530,7 +9530,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_1300_winter-mens-majlis-5_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-06 10:15"
+  "created_riyadh": "2026-12-06 10:15",
+  "pruned": true
  },
  {
   "id": "2026-12-07_2130_perfume-shop-3x5-sof",
@@ -9619,7 +9620,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-07_2130_perfume-shop-3x5-sof_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-06 10:17"
+  "created_riyadh": "2026-12-06 10:17",
+  "pruned": true
  },
  {
   "id": "2026-12-08_1300_apartment-entrance-2",
@@ -10724,5 +10726,191 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-12 19:52"
+ },
+ {
+  "id": "2026-12-14_1300_indoor-annex-4x6-con",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-14 13:00",
+  "title_ar": "ملحق 4×6 جاهز قبل رمضان",
+  "space_ar": "ملحق داخلي 4×6",
+  "style_ar": "مراكشي معاصر",
+  "palette_ar": "أبيض جيري، بيج رملي، لمسة وردي قديم",
+  "reel_hook_ar": "باقي 56 يوم على رمضان، ملحقك جاهز؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sandbeige",
+    "code": "1939",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "sand-beige wall band",
+    "sample_color": true,
+    "hex": "#D3C3AB"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Navona Greige",
+    "code": "",
+    "brand": "Navarti",
+    "where_ar": "موزعو البورسلان المحليون",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#BEAD9D"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "ستارة تعتيم بيج",
+    "code": "A8BL03",
+    "brand": "Sedar Global",
+    "where_ar": "معارض سدار",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#B5A082"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND معلّقة راتان",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#7B6046"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten slightly wavy ceiling light lines",
+     "fix inconsistent perspective on the right side niches",
+     "adjust texture on the central rattan pendant lamp for realism",
+     "refine merging of floor tiles and wall base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.54
+    ],
+    "reason": "Horizontal beige wainscoting/wall band behind seating area.",
+    "raw": "https://v3b.fal.media/files/b/0ab63a88/evjsNvsxMu3Bj9VmuCDBo_YXsAf7mS.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-13 10:31"
+ },
+ {
+  "id": "2026-12-14_2130_womens-majlis-4x6-ca",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-14 21:30",
+  "title_ar": "مجلس نساء 4×6: كم ضيفة؟",
+  "space_ar": "مجلس نساء 4×6",
+  "style_ar": "نيوكلاسيك هادئ",
+  "palette_ar": "وردي ترابي، عاجي، لمسة بنفسجي هادئ",
+  "reel_hook_ar": "مجلس نساء 4×6 يكفي كم ضيفة؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Loving Beige",
+    "code": "12293",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#C3A68F"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Royal Beige",
+    "code": "A99GRYAL#OWL.MVX5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#C5B29B"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "كنبة Lucina ثلاثية",
+    "code": "",
+    "brand": "Homebox",
+    "where_ar": "فروع هوم بوكس",
+    "locate_en": "sofa",
+    "sample_color": true,
+    "hex": "#E7DECF"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STOCKHOLM 2025 أباجورة",
+    "code": "905.859.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "table lamp",
+    "sample_color": true,
+    "hex": "#F8F3EA"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the crown molding edges",
+     "fix the asymmetrical chandelier suspension",
+     "correct the warped wall paneling lines",
+     "refine the blurred texture on the floor tiles"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.41
+    ],
+    "reason": "The wall is centrally located featuring decorative molding and serves as the primary vertical structure.",
+    "raw": "https://v3b.fal.media/files/b/0ab63a93/vXoHC-Fo6iA_dxz5bzaa2_cXzOUlHI.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-13 10:32"
  }
 ]

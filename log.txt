@@ -1,11 +1,12 @@
-2026-12-12T19:52:19.210846+03:00
-plan 200 90 rows 2026-12-13 21:30
-skip 2026-12-12 21:30 in 1:41:12.538955 done
+2026-12-13T10:32:57.696663+03:00
+plan 200 92 rows 2026-12-14 21:30
+skip 2026-12-13 13:00 in 2:30:31.720270 done
+skip 2026-12-13 21:30 in 11:00:31.720270 done
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the floor lamp pole", "fix the floating chair leg on the left", "align window frame perspective", "refine the wall art texture"], "inappropriate": false, "item_visible": true, "point": [0.72, 0.24], "reason": "Visible wall section with art and lighting."}
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten slightly wavy ceiling light lines", "fix inconsistent perspective on the right side niches", "adjust texture on the central rattan pendant lamp for realism", "refine merging of floor tiles and wall base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.54], "reason": "Horizontal beige wainscoting/wall band behind seating area."}
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-13_1300_studio-apartment-28s 3 images 
+OK 2026-12-14_1300_indoor-annex-4x6-con 3 images 
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["correct perspective of the mirror reflection to match hallway", "fix wavy door frame edges in the background", "refine lighting transition on the arched wall", "adjust plant pot texture for realism"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.55], "reason": "Central structural element defining the hallway space."}
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the crown molding edges", "fix the asymmetrical chandelier suspension", "correct the warped wall paneling lines", "refine the blurred texture on the floor tiles"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.41], "reason": "The wall is centrally located featuring decorative molding and serves as the primary vertical structure."}
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-13_2130_apartment-entrance-2 3 images 
+OK 2026-12-14_2130_womens-majlis-4x6-ca 3 images 
