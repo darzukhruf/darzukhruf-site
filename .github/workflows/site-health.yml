@@ -46,7 +46,7 @@ jobs:
           # عدّاد زيارات github.io المجهول (assets/wa-src.js). القراءة فقط، بلا أسرار.
           C=https://abacus.jasoncameron.dev/get/darzukhruf
           echo "" >> "$GITHUB_STEP_SUMMARY"; echo "| العدّاد | القيمة |" >> "$GITHUB_STEP_SUMMARY"; echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
-          keys="all-views src-none src-pinterest src-tiktok src-instagram"
+          keys="all-views src-none src-pinterest src-tiktok src-instagram short-shaqa"
           for p in index $(curl -s --max-time 20 https://darzukhruf.github.io/darzukhruf-site/sitemap.xml | grep -o '<loc>[^<]*' | sed 's#.*/##; s#\.html$##'); do keys="$keys pg-$p wa-gh-$p"; done
           echo "HITTEST $(curl -s --max-time 10 https://abacus.jasoncameron.dev/hit/darzukhruf/ci-probe)"; sleep 2
           for k in $keys; do

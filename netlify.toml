@@ -28,9 +28,9 @@
   status = 302
   force = true
 
-# صفحة «شقتك الجديدة» (E-60، T-20261209-05): darzukhruf.netlify.app/shaqa ← shaqa.html (302) — لا تُحذف
+# صفحة «شقتك الجديدة» (E-60، T-20261209-05): darzukhruf.netlify.app/shaqa ← shaqa.html (302) بوسم المصدر shortshaqa (الـ CEO 13-12، T-20261213-06) — لا تُحذف
 [[redirects]]
   from = "/shaqa"
-  to = "/shaqa.html"
+  to = "/shaqa.html?utm_source=tiktok&utm_content=shortshaqa"
   status = 302
   force = true
