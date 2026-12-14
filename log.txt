@@ -1,5 +1,11 @@
-2026-12-14T02:42:41.264406+03:00
-plan 200 36 rows 2026-12-14 21:30
-skip 2026-12-14 13:00 in 10:17:19.341450 done
-skip 2026-12-14 21:30 in 18:47:19.341450 done
-buffer full or no specs
+2026-12-14T16:55:10.804921+03:00
+plan 200 38 rows 2026-12-15 21:30
+skip 2026-12-14 21:30 in 4:38:59.300265 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the bar stool legs", "fix the floating cups on the back shelf", "align the shadow of the pendant lights", "correct the warped perspective on the right side sofa base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Visible wall surfaces throughout center and sides"}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+OK 2026-12-15_1300_specialty-cafe-4x6-c 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical lines on the wooden wardrobe doors", "fix the floating desk lamp base and its distorted neck", "correct the perspective of the wall art panel on the blue wall", "repair the misaligned drawer handles on the round nightstand", "clean up the merged textures where the curtains meet the desk"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.35], "reason": "Blue accent wall featuring minimalist textured art."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+OK 2026-12-15_2130_teen-bedroom-3-5x4-o 3 images 
