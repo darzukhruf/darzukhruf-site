@@ -272,13 +272,40 @@ def build_multi(spec, browser, ident, slot=None):
             "created_riyadh": dt.datetime.now(RIY).strftime("%Y-%m-%d %H:%M")}
 
 HERO_T2I = os.environ.get("HERO_MODEL", "").strip() or "fal-ai/gpt-image-2"  # owner 21-11: model test winner (2/6 failed checks vs 5/6)
-LOCATE = ("Reply ONLY JSON {\"items\":[{\"point\":[x,y],\"hex\":\"#RRGGBB\"},...]} — one item per element below, same order: "
-          "point = normalized (0..1 from top-left) centre of a clean, evenly lit patch of that element (not a shadow, highlight, window or "
+LOCATE = ("Reply ONLY JSON {\"items\":[{\"x\":0.5,\"y\":0.5,\"hex\":\"#RRGGBB\"},...]} — one item per element below, same order: "
+          "x = horizontal and y = vertical position, normalized (0..1 from top-left), of the centre of a clean, evenly lit patch of that element (not a shadow, highlight, window or "
           "another object); hex = the element's true base colour as it appears in the photo (null if not visible). Elements: ")
 
 def _hex(c): return "#%02X%02X%02X" % tuple(int(v) for v in c[:3])
 def _rgb(h):
     h = (h or "").lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4)) if len(h) == 6 else None
+
+def _patch(im, fx, fy):
+    x, y = int(min(max(fx, 0), 1) * (im.width - 1)), int(min(max(fy, 0), 1) * (im.height - 1))
+    px = sorted(im.crop((max(0, x - 30), max(0, y - 30), min(im.width, x + 30), min(im.height, y + 30))).getdata(), key=sum)
+    mid = px[len(px) // 4: 3 * len(px) // 4] or px
+    return tuple(sum(c[i] for c in mid) / len(mid) for i in range(3))
+
+def pick_swatch(im, it, tol=40):
+    """Incident 28 (CEO 15-12): gemini-3 answers "point" as [y, x], so swatches were sampled from the wrong object
+    (green wall -> brown circle, beige floor -> dark brown). x/y are now asked by name; a bare "point" is tried as [y, x]
+    first, then [x, y]. The first sample within tol of the model's own colour reading wins, otherwise the reading itself is used."""
+    vh, cands = _rgb(it.get("hex") if isinstance(it.get("hex"), str) else None), []
+    try:
+        if it.get("x") is not None and it.get("y") is not None: pts = [(float(it["x"]), float(it["y"]))]
+        else:
+            pt = it.get("point") or []
+            pts = [(float(pt[1]), float(pt[0])), (float(pt[0]), float(pt[1]))] if len(pt) == 2 else []
+        for fx, fy in pts:  # 0-1, 0-1000 or pixels
+            if max(fx, fy) > 1.5: fx, fy = (fx / 1000, fy / 1000) if max(fx, fy) <= 1000 else (fx / im.width, fy / im.height)
+            cands.append(_patch(im, fx, fy))
+    except Exception as ex: log("swatch point bad", it, ex)
+    dist = lambda c: sum((a - b) ** 2 for a, b in zip(c, vh)) ** 0.5
+    if vh:
+        out = next((c for c in cands if dist(c) <= tol), vh)
+    else: out = cands[0] if cands else None
+    log("swatch", json.dumps(it, ensure_ascii=False), "->", _hex(out) if out else None)
+    return _hex(out) if out else None
 
 def shoot(page, html, path, w=1080, h=1440):
     page.set_viewport_size({"width": w, "height": h}); page.set_content(html, wait_until="networkidle")
@@ -377,6 +404,29 @@ def accuracy_fix(url, sp, plan_txt, locate):
         if q2 and qa_ok(q2) and c2 and c2.get("ok"): return u2, c2
     return url, chk
 
+def single_reel(page, ident, files, hook):
+    """Stories + reel of a single post from its already rendered images (no generation). Also used to rebuild a flagged reel."""
+    stories, frames = [], []
+    reveal = len(files) == 3 and reel_reveal(ident); hook_i = 2 if reveal else 0
+    for i, f in enumerate(files):
+        b = open(os.path.join(OUT, f), "rb").read()
+        sv = f"gen/{ident}_s{i+1}.jpg"; shoot(page, story_html(b), os.path.join(OUT, sv), 1080, 1920)
+        if i < 2: stories.append(sv)
+        rv = f"gen/{ident}_r{i+1}.jpg"; shoot(page, story_html(b, hook if i == hook_i else None), os.path.join(OUT, rv), 1080, 1920)
+        frames.append(os.path.join(OUT, rv))
+    if reveal and len(frames) == 3: frames = [frames[2], frames[0], frames[1]]  # E-35: plan -> photo -> board
+    try:  # E-22: WhatsApp end card as the last reel frame (never blocks the reel if it fails)
+        ec = os.path.join(OUT, f"gen/{ident}_rend.jpg"); shoot(page, end_card_html(), ec, 1080, 1920); frames.append(ec)
+    except Exception as ex: log("end card failed", ex)
+    reel = f"gen/{ident}_reel.mp4"
+    rsec = reel_sec(ident)
+    try: reel_from(frames, os.path.join(OUT, reel), d=rsec, first_tr=("circleopen" if reveal else "fade"))
+    except Exception as ex: log("reel failed", ex); reel = None
+    for fr in frames:
+        try: os.remove(fr)
+        except Exception: pass
+    return stories, reel, rsec, reveal
+
 def build_single(spec, browser, ident, slot=None):
     """One strong hero photo + material board + (optional) 2D plan; stories and a reel from the same three images.
     Client designs (id client-… / do_not_publish) also get: exact-openings prompt, plan-vs-photo accuracy check,
@@ -404,19 +454,7 @@ def build_single(spec, browser, ident, slot=None):
         im = Image.open(io.BytesIO(photo)).convert("RGB")
         for m, it in zip(mats, items):
             if m.get("hex") or not isinstance(it, dict): continue
-            vh, pt, samp = _rgb(it.get("hex")), it.get("point"), None
-            try:  # point may come as 0-1, 0-1000 (gemini-3) or pixels; normalise + clamp so one bad item never blanks the board
-                if pt and len(pt) == 2 and pt[0] is not None and pt[1] is not None:
-                    fx, fy = float(pt[0]), float(pt[1])
-                    if max(fx, fy) > 1.5: sc = 1000.0 if max(fx, fy) <= 1000 else None; fx, fy = (fx / sc, fy / sc) if sc else (fx / 1080, fy / 1440)
-                    x, y = int(min(max(fx, 0), 1) * 1079), int(min(max(fy, 0), 1) * 1439)
-                    patch = im.crop((max(0, x - 30), max(0, y - 30), min(1080, x + 30), min(1440, y + 30)))
-                    px = sorted(patch.getdata(), key=lambda c: sum(c)); mid = px[len(px) // 4: 3 * len(px) // 4] or px
-                    samp = tuple(sum(c[i] for c in mid) / len(mid) for i in range(3))
-            except Exception as ex: log("swatch point bad", pt, ex); samp = None
-            if samp and vh and sum((a - b) ** 2 for a, b in zip(samp, vh)) ** 0.5 > 70: m["hex"] = _hex(vh)  # sample hit the wrong thing
-            elif samp: m["hex"] = _hex(samp)
-            elif vh: m["hex"] = _hex(vh)
+            m["hex"] = pick_swatch(im, it) or m.get("hex")
     except Exception as ex: log("swatch sampling failed", ex)
     os.makedirs(os.path.join(OUT, "gen"), exist_ok=True)
     page = browser.new_page(); files = []
@@ -446,26 +484,7 @@ def build_single(spec, browser, ident, slot=None):
                 "accuracy_ok": all((x.get("accuracy") or {}).get("ok") for x in [q] + vqa),
                 "images": [raw + f for f in files], "views": [raw + f for f in views], "pdf": (raw + pdf) if pdf else None,
                 "created_riyadh": dt.datetime.now(RIY).strftime("%Y-%m-%d %H:%M")}
-    stories, frames = [], []
-    reveal = bool(with_plan) and reel_reveal(ident); hook_i = 2 if reveal else 0
-    for i, f in enumerate(files):
-        b = open(os.path.join(OUT, f), "rb").read()
-        sv = f"gen/{ident}_s{i+1}.jpg"; shoot(page, story_html(b), os.path.join(OUT, sv), 1080, 1920)
-        if i < 2: stories.append(sv)
-        rv = f"gen/{ident}_r{i+1}.jpg"; shoot(page, story_html(b, spec.get("reel_hook_ar") if i == hook_i else None), os.path.join(OUT, rv), 1080, 1920)
-        frames.append(os.path.join(OUT, rv))
-    if reveal and len(frames) == 3: frames = [frames[2], frames[0], frames[1]]  # E-35: plan -> photo -> board
-    try:  # E-22: WhatsApp end card as the last reel frame (never blocks the reel if it fails)
-        ec = os.path.join(OUT, f"gen/{ident}_rend.jpg"); shoot(page, end_card_html(), ec, 1080, 1920); frames.append(ec)
-    except Exception as ex: log("end card failed", ex)
-    page.close()
-    reel = f"gen/{ident}_reel.mp4"
-    rsec = reel_sec(ident)
-    try: reel_from(frames, os.path.join(OUT, reel), d=rsec, first_tr=("circleopen" if reveal else "fade"))
-    except Exception as ex: log("reel failed", ex); reel = None
-    for fr in frames:
-        try: os.remove(fr)
-        except Exception: pass
+    stories, reel, rsec, reveal = single_reel(page, ident, files, spec.get("reel_hook_ar")); page.close()
     raw = f"https://raw.githubusercontent.com/{REPO}/media/"
     return {"id": ident, "format": "single", "category": spec.get("category", "residential"), "slot": slot or spec.get("slot") or "manual",
             "title_ar": spec.get("title_ar"), "space_ar": spec.get("space_ar"), "style_ar": spec.get("style_ar"),
@@ -548,6 +567,19 @@ def main():
                     log("backfilled vertical", m["id"])
                 except Exception as ex: log("backfill failed", m.get("id"), ex)
     if changed: json.dump(manifest, open(man_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    redo = [m for m in manifest if m.get("rebuild_reel") and m.get("format") == "single" and not m.get("client")]
+    if redo:  # incident 28 (CEO 15-12): re-render the reel of flagged entries from their own images, no fal call
+        with sync_playwright() as p:
+            br = p.chromium.launch()
+            for m in redo:
+                try:
+                    files = [u.split("/media/", 1)[1] for u in m["images"]]; pg = br.new_page()
+                    _, reel, rsec, _ = single_reel(pg, m["id"], files, m.get("reel_hook_ar")); pg.close()
+                    if reel: m["reel"] = f"https://raw.githubusercontent.com/{REPO}/media/" + reel; m["reel_frame_sec"] = rsec; m.pop("rebuild_reel"); m["reel_rebuilt"] = dt.datetime.now(RIY).strftime("%Y-%m-%d %H:%M")
+                    log("reel rebuilt" if reel else "reel rebuild failed", m["id"])
+                except Exception as ex: log("reel rebuild failed", m.get("id"), repr(ex))
+            br.close()
+        json.dump(manifest, open(man_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not jobs:  # buffer: build up to MAX_SETS upcoming slots (next 36h) that have a spec and no design yet
         now = dt.datetime.now(RIY).replace(tzinfo=None); max_sets = int(os.environ.get("MAX_SETS", "3"))
         done_slots = {m.get("slot") for m in manifest if not m.get("plan_only")}

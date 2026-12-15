@@ -186,13 +186,14 @@ def story_html(img_bytes, hook=None):
     band = (f"<div class='hk'><div data-fit='34'>{e(hook)}</div></div>" if hook else "")
     return f"""<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>{FONT_CSS}<style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1920px;overflow:hidden;background:{D};font-family:'Tajawal',sans-serif}}
+.cl{{position:absolute;inset:0;overflow:hidden;contain:strict}} /* incident 28: in rtl the -60px bleed shifted the whole frame 60px right */
 .bg{{position:absolute;inset:-60px;background:url(data:image/jpeg;base64,{b64}) center/cover;filter:blur(40px) brightness(.5)}}
 .fg{{position:absolute;left:0;right:0;top:240px;height:1440px;background:url(data:image/jpeg;base64,{b64}) center/contain no-repeat}}
 .hk{{position:absolute;top:60px;left:60px;right:60px;height:150px;display:flex;align-items:center;justify-content:center;
  background:rgba(20,51,46,.9);border:2px solid {G};border-radius:26px;padding:0 30px}}
 .hk div{{color:{S};font-size:56px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}}
 .br{{position:absolute;bottom:90px;left:0;right:0;text-align:center;color:{G};font-size:34px;font-weight:700}}
-</style></head><body><div class='bg'></div><div class='fg'></div>{band}{FIT_JS}</body></html>"""
+</style></head><body><div class='cl'><div class='bg'></div></div><div class='fg'></div>{band}{FIT_JS}</body></html>"""
 
 
 def hero_html(photo_bytes):
