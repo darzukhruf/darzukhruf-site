@@ -274,7 +274,7 @@ def build_multi(spec, browser, ident, slot=None):
 HERO_T2I = os.environ.get("HERO_MODEL", "").strip() or "fal-ai/gpt-image-2"  # owner 21-11: model test winner (2/6 failed checks vs 5/6)
 LOCATE = ("Reply ONLY JSON {\"items\":[{\"x\":0.5,\"y\":0.5,\"hex\":\"#RRGGBB\"},...]} — one item per element below, same order: "
           "x = horizontal and y = vertical position, normalized (0..1 from top-left), of the centre of a clean, evenly lit patch of that element (not a shadow, highlight, window or "
-          "another object); hex = the element's true base colour as it appears in the photo (null if not visible). Elements: ")
+          "another object); hex = the element's own base colour as a person would name it, with the warm or cool light cast removed (a green wall under warm light stays green); null if not visible. Elements: ")
 
 def _hex(c): return "#%02X%02X%02X" % tuple(int(v) for v in c[:3])
 def _rgb(h):
@@ -302,7 +302,10 @@ def pick_swatch(im, it, tol=40):
     except Exception as ex: log("swatch point bad", it, ex)
     dist = lambda c: sum((a - b) ** 2 for a, b in zip(c, vh)) ** 0.5
     if vh:
-        out = next((c for c in cands if dist(c) <= tol), vh)
+        # 15-12 evening: under warm light the raw pixels of a sage wall are olive-brown (R>G) and the isolated circle reads brown,
+        # so a sample whose dominant channel differs from the model's reading is rejected in favour of the reading
+        top = lambda c: max(range(3), key=lambda i: c[i])
+        out = next((c for c in cands if dist(c) <= tol and top(c) == top(vh)), vh)
     else: out = cands[0] if cands else None
     log("swatch", json.dumps(it, ensure_ascii=False), "->", _hex(out) if out else None)
     return _hex(out) if out else None
