@@ -1,11 +1,11 @@
-2026-12-14T16:55:10.804921+03:00
-plan 200 38 rows 2026-12-15 21:30
-skip 2026-12-14 21:30 in 4:38:59.300265 done
+2026-12-15T14:25:10.086798+03:00
+plan 200 40 rows 2026-12-16 21:30
+skip 2026-12-15 21:30 in 7:08:44.861205 done
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the bar stool legs", "fix the floating cups on the back shelf", "align the shadow of the pendant lights", "correct the warped perspective on the right side sofa base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Visible wall surfaces throughout center and sides"}
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the wall panel texture", "fix the floating small vase on the round coffee table", "correct the distorted geometry of the tray on the left cabinet", "resolve the clipping between the green throw blanket and sofa cushion", "adjust inconsistent shadow directions from the pendant light"], "inappropriate": false, "item_visible": true, "point": [0.51, 0.39], "reason": "central feature wall"}
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-15_1300_specialty-cafe-4x6-c 3 images 
+OK 2026-12-16_1300_mens-majlis-4x5-quie 3 images 
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical lines on the wooden wardrobe doors", "fix the floating desk lamp base and its distorted neck", "correct the perspective of the wall art panel on the blue wall", "repair the misaligned drawer handles on the round nightstand", "clean up the merged textures where the curtains meet the desk"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.35], "reason": "Blue accent wall featuring minimalist textured art."}
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the shelf line behind the pendant lamp", "fix the clipping of the hanging plant through the shelf", "correct the warped perspective on the table's runner", "realign the chair legs with the floor plane"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.45], "reason": "The green painted section shows minor geometric warping and texture inconsistencies."}
 vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-15_2130_teen-bedroom-3-5x4-o 3 images 
+OK 2026-12-16_2130_apartment-dining-noo 3 images 

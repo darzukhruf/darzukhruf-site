@@ -9894,7 +9894,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_1300_newlywed-bedroom-4x4_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-08 10:35"
+  "created_riyadh": "2026-12-08 10:35",
+  "pruned": true
  },
  {
   "id": "2026-12-09_2130_dressing-room-2-5x3-",
@@ -9983,7 +9984,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-09_2130_dressing-room-2-5x3-_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "reveal",
-  "created_riyadh": "2026-12-08 10:37"
+  "created_riyadh": "2026-12-08 10:37",
+  "pruned": true
  },
  {
   "id": "2026-12-10_1300_apartment-living-roo",
@@ -11101,5 +11103,192 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-14 16:55"
+ },
+ {
+  "id": "2026-12-16_1300_mens-majlis-4x5-quie",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-16 13:00",
+  "title_ar": "مجلس رجال 4×5: كم ضيف؟",
+  "space_ar": "مجلس رجال",
+  "style_ar": "فخامة هادئة",
+  "palette_ar": "بني شوكولاتي، كريمي، لمسة زيتوني",
+  "reel_hook_ar": "مجلس 4×5 كم ضيف يكفي؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Brun Jord",
+    "code": "10254",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "back wall",
+    "sample_color": true,
+    "hex": "#381F12"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#62482E"
+   },
+   {
+    "type_ar": "الستائر",
+    "name": "ستارة تعتيم بيج",
+    "code": "A8BL03",
+    "brand": "Sedar Global",
+    "where_ar": "معارض سدر",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#A68A70"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#5A3717"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the wall panel texture",
+     "fix the floating small vase on the round coffee table",
+     "correct the distorted geometry of the tray on the left cabinet",
+     "resolve the clipping between the green throw blanket and sofa cushion",
+     "adjust inconsistent shadow directions from the pendant light"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.51,
+     0.39
+    ],
+    "reason": "central feature wall",
+    "raw": "https://v3b.fal.media/files/b/0ab68377/Dy5C9bAdAYyPQweMN6ZMS_yHgeoWhK.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-15 14:23"
+ },
+ {
+  "id": "2026-12-16_2130_apartment-dining-noo",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-16 21:30",
+  "title_ar": "ركن طعام 3×3: يكفي كم؟",
+  "space_ar": "ركن طعام شقة 3×3",
+  "style_ar": "ياباندي",
+  "palette_ar": "أخضر مريمي فاتح، أبيض، خشب رماد، لمسة طيني",
+  "reel_hook_ar": "ركن طعام 3×3 يكفي كم شخص؟",
+  "room": {
+   "w": 3,
+   "l": 3,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Dusty Green",
+    "code": "7543",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "lower walls",
+    "sample_color": true,
+    "hex": "#806E5C"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Surface Grey",
+    "code": "A12GZSUR-AS0.M0S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#B6B0A8"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#D9CCB9"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "SANDKORN/HAVSDJUP",
+    "code": "596.127.86",
+    "brand": "IKEA",
+    "where_ar": "ايكيا",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#CCA97C"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the shelf line behind the pendant lamp",
+     "fix the clipping of the hanging plant through the shelf",
+     "correct the warped perspective on the table's runner",
+     "realign the chair legs with the floor plane"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.45
+    ],
+    "reason": "The green painted section shows minor geometric warping and texture inconsistencies.",
+    "raw": "https://v3b.fal.media/files/b/0ab68383/SuDiCM5FlFI0E7k4-mxeL_WGithLrV.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-15 14:25"
  }
 ]
