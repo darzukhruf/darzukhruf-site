@@ -1,11 +1,9 @@
-2026-12-15T14:25:10.086798+03:00
+2026-12-15T14:57:07.065137+03:00
+reel rebuilt 2026-12-15_2130_teen-bedroom-3-5x4-o
+reel rebuilt 2026-12-16_1300_mens-majlis-4x5-quie
+reel rebuilt 2026-12-16_2130_apartment-dining-noo
 plan 200 40 rows 2026-12-16 21:30
-skip 2026-12-15 21:30 in 7:08:44.861205 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the wall panel texture", "fix the floating small vase on the round coffee table", "correct the distorted geometry of the tray on the left cabinet", "resolve the clipping between the green throw blanket and sofa cushion", "adjust inconsistent shadow directions from the pendant light"], "inappropriate": false, "item_visible": true, "point": [0.51, 0.39], "reason": "central feature wall"}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-16_1300_mens-majlis-4x5-quie 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the shelf line behind the pendant lamp", "fix the clipping of the hanging plant through the shelf", "correct the warped perspective on the table's runner", "realign the chair legs with the floor plane"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.45], "reason": "The green painted section shows minor geometric warping and texture inconsistencies."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-OK 2026-12-16_2130_apartment-dining-noo 3 images 
+skip 2026-12-15 21:30 in 6:32:53.448864 done
+skip 2026-12-16 13:00 in 22:02:53.448864 done
+skip 2026-12-16 21:30 in 1 day, 6:32:53.448864 done
+buffer full or no specs

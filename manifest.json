@@ -11103,7 +11103,7 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-14 16:55",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-15 14:56"
  },
  {
   "id": "2026-12-16_1300_mens-majlis-4x5-quie",
@@ -11198,7 +11198,7 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-15 14:23",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-15 14:56"
  },
  {
   "id": "2026-12-16_2130_apartment-dining-noo",
@@ -11292,6 +11292,6 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-15 14:25",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-15 14:57"
  }
 ]
