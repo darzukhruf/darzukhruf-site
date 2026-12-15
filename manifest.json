@@ -11102,7 +11102,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-15_2130_teen-bedroom-3-5x4-o_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-14 16:55"
+  "created_riyadh": "2026-12-14 16:55",
+  "rebuild_reel": true
  },
  {
   "id": "2026-12-16_1300_mens-majlis-4x5-quie",
@@ -11138,7 +11139,7 @@
     "where_ar": "معارض راك",
     "locate_en": "floor",
     "sample_color": true,
-    "hex": "#62482E"
+    "hex": "#A78E78"
    },
    {
     "type_ar": "الستائر",
@@ -11158,7 +11159,7 @@
     "where_ar": "هوم سنتر",
     "locate_en": "pendant lamp",
     "sample_color": true,
-    "hex": "#5A3717"
+    "hex": "#E1CEBE"
    }
   ],
   "qa": [
@@ -11196,7 +11197,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_1300_mens-majlis-4x5-quie_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-15 14:23"
+  "created_riyadh": "2026-12-15 14:23",
+  "rebuild_reel": true
  },
  {
   "id": "2026-12-16_2130_apartment-dining-noo",
@@ -11222,7 +11224,7 @@
     "where_ar": "معارض جوتن",
     "locate_en": "lower walls",
     "sample_color": true,
-    "hex": "#806E5C"
+    "hex": "#6D6447"
    },
    {
     "type_ar": "الأرضية",
@@ -11289,6 +11291,7 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-16_2130_apartment-dining-noo_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-15 14:25"
+  "created_riyadh": "2026-12-15 14:25",
+  "rebuild_reel": true
  }
 ]
