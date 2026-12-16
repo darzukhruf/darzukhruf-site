@@ -358,6 +358,27 @@ def reel_from(frames, out, kb=True, d=3.4, first_tr="fade"):
         if not kb: raise
         log("ken burns failed, static reel", ex); reel_from(frames, out, kb=False, d=d)
 
+AUDIO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "audio")
+
+def add_audio(path, ident):
+    """CEO 16-12: every reel until the 2026-12-16 21:30 slot was published with NO audio stream. Adds one of our own beds
+    (scripts/make_audio.py) with a fade in/out. The beds alternate by slot. Any problem -> the silent reel is kept as it was."""
+    tmp = path + ".a.mp4"
+    try:
+        beds = sorted(f for f in os.listdir(AUDIO) if f.endswith(".m4a"))
+        k = int(ident[8:10]) * 2 + (1 if ident[11:13] >= "18" else 0) if ident[8:10].isdigit() else 0
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                                   check=True, capture_output=True, text=True, timeout=60).stdout.strip())
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-stream_loop", "-1", "-i", os.path.join(AUDIO, beds[k % len(beds)]),
+                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-t", f"{dur:.3f}",
+                        "-af", f"afade=t=in:d=0.15,afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2", "-movflags", "+faststart", tmp],
+                       check=True, timeout=120)
+        os.replace(tmp, path); log("audio", ident, beds[k % len(beds)], f"{dur:.1f}s"); return True
+    except Exception as ex:
+        log("audio failed, silent reel kept", ident, ex)
+        if os.path.exists(tmp): os.remove(tmp)
+        return False
+
 def is_client(spec, ident):
     return str(ident).startswith("client-") or bool(spec.get("do_not_publish"))
 
@@ -425,6 +446,7 @@ def single_reel(page, ident, files, hook):
     rsec = reel_sec(ident)
     try: reel_from(frames, os.path.join(OUT, reel), d=rsec, first_tr=("circleopen" if reveal else "fade"))
     except Exception as ex: log("reel failed", ex); reel = None
+    if reel: add_audio(os.path.join(OUT, reel), ident)
     for fr in frames:
         try: os.remove(fr)
         except Exception: pass
