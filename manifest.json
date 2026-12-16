@@ -11385,6 +11385,7 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-16 08:53"
+  "created_riyadh": "2026-12-16 08:53",
+  "rebuild_reel": true
  }
 ]
