@@ -286,6 +286,21 @@ def _patch(im, fx, fy):
     mid = px[len(px) // 4: 3 * len(px) // 4] or px
     return tuple(sum(c[i] for c in mid) / len(mid) for i in range(3))
 
+def _norm(fx, fy, im):
+    """0-1, 0-1000 or pixels -> 0-1. gemini-3 also mixes units in one answer ({"x": 0.46, "y": 956}), so each axis is scaled alone (CEO 16-12)."""
+    if max(fx, fy) > 1000: return (fx / im.width if fx > 1.5 else fx, fy / im.height if fy > 1.5 else fy)
+    return (fx / 1000 if fx > 1.5 else fx, fy / 1000 if fy > 1.5 else fy)
+
+def texture(im, it, r=55, tol=135):
+    """CEO 16-12: floor / counter / cladding circles show a real crop of the element instead of a flat (often blank white) colour.
+    Only large surfaces (located points on sofas and lamps were off in testing), and only when the crop is close to the model's own colour reading; otherwise None = flat colour as before."""
+    vh = _rgb(it.get("hex") if isinstance(it.get("hex"), str) else None)
+    if not vh or it.get("x") is None or it.get("y") is None: return None
+    fx, fy = _norm(float(it["x"]), float(it["y"]), im); c = _patch(im, fx, fy)
+    if sum((a - b) ** 2 for a, b in zip(c, vh)) ** 0.5 > tol: return None
+    x, y = min(max(int(fx * im.width), r), im.width - r), min(max(int(fy * im.height), r), im.height - r)
+    b = io.BytesIO(); im.crop((x - r, y - r, x + r, y + r)).save(b, "JPEG", quality=92); return base64.b64encode(b.getvalue()).decode()
+
 def pick_swatch(im, it, tol=40):
     """Incident 28 (CEO 15-12): gemini-3 answers "point" as [y, x], so swatches were sampled from the wrong object
     (green wall -> brown circle, beige floor -> dark brown). x/y are now asked by name; a bare "point" is tried as [y, x]
@@ -297,7 +312,7 @@ def pick_swatch(im, it, tol=40):
             pt = it.get("point") or []
             pts = [(float(pt[1]), float(pt[0])), (float(pt[0]), float(pt[1]))] if len(pt) == 2 else []
         for fx, fy in pts:  # 0-1, 0-1000 or pixels
-            if max(fx, fy) > 1.5: fx, fy = (fx / 1000, fy / 1000) if max(fx, fy) <= 1000 else (fx / im.width, fy / im.height)
+            fx, fy = _norm(fx, fy, im)
             cands.append(_patch(im, fx, fy))
     except Exception as ex: log("swatch point bad", it, ex)
     dist = lambda c: sum((a - b) ** 2 for a, b in zip(c, vh)) ** 0.5
@@ -473,6 +488,7 @@ def build_single(spec, browser, ident, slot=None):
                 if c2 and c2.get("ok"): url, q, chk = u2, q2, c2
         q["accuracy"] = chk; q["raw"] = url
     photo = to_jpg(fetch(url))
+    tex = {}
     try:  # swatches: median colour of a patch at the located point, cross-checked with the vision model's colour reading
         res, _ = vision(LOCATE + "; ".join(m.get("locate_en", "element") for m in mats), url)
         items = (res or {}).get("items") or []
@@ -480,12 +496,15 @@ def build_single(spec, browser, ident, slot=None):
         for m, it in zip(mats, items):
             if m.get("hex") or not isinstance(it, dict): continue
             m["hex"] = pick_swatch(im, it) or m.get("hex")
+            try:
+                if any(k in str(m.get("type_ar")) for k in ("أرضية", "سطح", "واجهة")): tex[mats.index(m)] = texture(im, it)
+            except Exception as ex: log("texture skipped", ex)
     except Exception as ex: log("swatch sampling failed", ex)
     os.makedirs(os.path.join(OUT, "gen"), exist_ok=True)
     page = browser.new_page(); files = []
     with_plan = spec.get("include_plan", True) and spec.get("room"); total = 3 if with_plan else 2
     f1 = f"gen/{ident}_1.jpg"; shoot(page, hero_html(photo), os.path.join(OUT, f1)); files.append(f1)
-    f2 = f"gen/{ident}_2_board.jpg"; shoot(page, board_html(spec, photo, mats, 2, total), os.path.join(OUT, f2)); files.append(f2)
+    f2 = f"gen/{ident}_2_board.jpg"; shoot(page, board_html(spec, photo, mats, 2, total, tex), os.path.join(OUT, f2)); files.append(f2)
     if with_plan:
         f3 = f"gen/{ident}_3_plan.jpg"; shoot(page, plan_html(spec, 3, 3), os.path.join(OUT, f3)); files.append(f3)
     if client:  # paid-client delivery: extra views + PDF, no stories/reel (never published)

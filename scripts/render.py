@@ -145,13 +145,13 @@ function fit(){document.querySelectorAll('[data-fit]').forEach(function(el){var 
  var min=parseFloat(el.dataset.fit)||16; while((el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1)&&fs>min){fs-=1;el.style.fontSize=fs+'px';}});}
 </script>"""
 
-def board_html(spec, hero_bytes, materials, idx=2, total=3):
+def board_html(spec, hero_bytes, materials, idx=2, total=3, tex=None):
     """Material board slide: brand colours, hero thumbnail, one clean row per material. Text auto-shrinks and is clipped
     per row, so lines can never overlap."""
     b64 = base64.b64encode(hero_bytes).decode(); rows = []
-    for m in materials[:4]:
-        hx = m.get("hex") or ""
-        sw = (f"<div class='sw' style='background:{e(hx)}'></div>" if hx else f"<div class='sw ico'>{STAR.format(s=44, c=G)}</div>")
+    for i, m in enumerate(materials[:4]):
+        hx = m.get("hex") or ""; tx = (tex or {}).get(i)  # tx = real crop of the element (base64 jpeg), else flat colour
+        sw = (f"<div class='sw' style='background:url(data:image/jpeg;base64,{tx}) center/cover'></div>" if tx else f"<div class='sw' style='background:{e(hx)}'></div>" if hx else f"<div class='sw ico'>{STAR.format(s=44, c=G)}</div>")
         code = " · ".join(x for x in [m.get("code"), m.get("brand")] if x)
         rows.append(f"<div class='row'>{sw}<div class='tx'><div class='k' data-fit='18'>{e(m.get('type_ar'))}</div>"
                     f"<div class='n' data-fit='24'>{e(m.get('name'))}</div>"
