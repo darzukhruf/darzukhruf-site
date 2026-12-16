@@ -1,7 +1,13 @@
-2026-12-15T20:32:55.177408+03:00
-reel rebuilt 2026-12-16_2130_apartment-dining-noo
-plan 200 40 rows 2026-12-16 21:30
-skip 2026-12-15 21:30 in 0:57:05.519547 done
-skip 2026-12-16 13:00 in 16:27:05.519547 done
-skip 2026-12-16 21:30 in 1 day, 0:57:05.519547 done
-buffer full or no specs
+2026-12-16T08:53:57.324367+03:00
+plan 200 42 rows 2026-12-17 21:30
+skip 2026-12-16 13:00 in 4:08:01.295100 done
+skip 2026-12-16 21:30 in 12:38:01.295100 done
+skip 2026-12-17 21:30 in 1 day, 12:38:01.295100 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the shelf lines on the left wall", "fix the merging pendant light cables", "correct the warped slats on the reception desk base", "clean up the clipping plant leaves near the right chairs"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Vertical surfaces showing minor geometry and texture warping typical of AI."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 372, "y": 201, "hex": "#F2ECE4"} -> #F2ECE4
+swatch {"x": 458, "y": 836, "hex": "#EAE4DB"} -> #EAE4DB
+swatch {"x": 550, "y": 541, "hex": "#D2B48C"} -> #D2B48C
+swatch {"x": 116, "y": 664, "hex": "#EAE4DB"} -> #EAE4DB
+OK 2026-12-17_1300_dental-reception-4x5 3 images 

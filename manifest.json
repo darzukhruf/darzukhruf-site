@@ -11293,5 +11293,98 @@
   "reel_order": "normal",
   "created_riyadh": "2026-12-15 14:25",
   "reel_rebuilt": "2026-12-15 20:32"
+ },
+ {
+  "id": "2026-12-17_1300_dental-reception-4x5",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-17 13:00",
+  "title_ar": "استقبال عيادة أسنان: كم مراجع؟",
+  "space_ar": "استقبال عيادة أسنان 4×5",
+  "style_ar": "بايوفيليك هادئ",
+  "palette_ar": "رمادي لؤلؤي، بلوط فاتح، إبراز مرجاني مكتوم",
+  "reel_hook_ar": "استقبال 4×5 كم مراجع يكفي؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Skylight",
+    "code": "1624",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F2ECE4"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island White",
+    "code": "A12GRDIL-WHE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#EAE4DB"
+   },
+   {
+    "type_ar": "واجهة الكاونتر",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "counter front",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "كنبة EKHOLMA ثلاثية",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "sofa",
+    "sample_color": true,
+    "hex": "#EAE4DB"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the shelf lines on the left wall",
+     "fix the merging pendant light cables",
+     "correct the warped slats on the reception desk base",
+     "clean up the clipping plant leaves near the right chairs"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Vertical surfaces showing minor geometry and texture warping typical of AI.",
+    "raw": "https://v3b.fal.media/files/b/0ab69d80/oPmsE-Vz6R117l7vLKlv4_4kgA8Hnz.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_1300_dental-reception-4x5_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-16 08:53"
  }
 ]
