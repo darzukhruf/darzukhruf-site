@@ -10078,7 +10078,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_1300_apartment-living-roo_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-09 09:39"
+  "created_riyadh": "2026-12-09 09:39",
+  "pruned": true
  },
  {
   "id": "2026-12-10_2130_womens-salon-4x6-org",
@@ -10171,7 +10172,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-10_2130_womens-salon-4x6-org_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-09 09:43"
+  "created_riyadh": "2026-12-09 09:43",
+  "pruned": true
  },
  {
   "id": "2026-12-11_1300_shared-kids-room-4x4",
@@ -11387,5 +11389,98 @@
   "reel_order": "normal",
   "created_riyadh": "2026-12-16 08:53",
   "reel_rebuilt": "2026-12-16 08:56"
+ },
+ {
+  "id": "2026-12-17_2130_guest-powder-room-1-",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-17 21:30",
+  "title_ar": "حمام ضيوف 1.5×2: وش يوسّعه؟",
+  "space_ar": "دورة مياه ضيوف 1.5×2",
+  "style_ar": "آرت ديكو ناعم",
+  "palette_ar": "رخام أبيض دافئ، فحمي، برونزي مطفي",
+  "reel_hook_ar": "حمام ضيوف 1.5×2 وش يوسّعه؟",
+  "room": {
+   "w": 1.5,
+   "l": 2,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Moonlight",
+    "code": "WH-2107",
+    "brand": "Jazeera Paints",
+    "where_ar": "معارض الجزيرة",
+    "locate_en": "upper walls",
+    "sample_color": true,
+    "hex": "#F5F1E9"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Calacatta Gold White",
+    "code": "A05GCTAG-WHE.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   },
+   {
+    "type_ar": "سطح المغسلة",
+    "name": "Calacatta Imperiale",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "vanity",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID إضاءة جدارية",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "wall lamps",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten slightly wavy molding lines on the left wall",
+     "correct the floating appearance of the faucet handle",
+     "fix the blurred texture on the marble backsplash joints",
+     "adjust inconsistent reflection of the sconce in the mirror"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.46,
+     0.28
+    ],
+    "reason": "Upper back wall centered above the artwork.",
+    "raw": "https://v3b.fal.media/files/b/0ab6a5f9/YUP7JzukLB9bgWE6AY8Zp_ZN1H8VNc.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-17_2130_guest-powder-room-1-_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-16 14:55"
  }
 ]
