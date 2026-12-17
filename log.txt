@@ -1,17 +1,6 @@
-2026-12-17T08:55:21.308110+03:00
-audio 2026-12-18_1300_living-room-4x5-warm bed1.m4a 7.8s
-reel rebuilt 2026-12-18_1300_living-room-4x5-warm
+2026-12-17T15:51:35.486082+03:00
 plan 200 44 rows 2026-12-18 21:30
-skip 2026-12-17 13:00 in 4:06:27.770528 done
-skip 2026-12-17 21:30 in 12:36:27.770528 done
-skip 2026-12-18 13:00 in 1 day, 4:06:27.770528 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix the curtain rod alignment on the left", "correct the warped chair base and wheels", "refine the fused books on the middle shelf", "straighten the desk leg on the left"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.65], "reason": "Lower section of the two-tone wall paint."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 220, "y": 638, "hex": "#B58B4C"} -> #B58B4C
-swatch {"x": 260, "y": 840, "hex": "#5A3E2D"} -> #5A3E2D
-texture rejected: edge inside the crop {'x': 260, 'y': 840, 'hex': '#5A3E2D'}
-swatch {"x": 380, "y": 350, "hex": "#C2B299"} -> #C2B7B3
-swatch {"x": 380, "y": 450, "hex": "#FDFDFD"} -> #FDFDFD
-audio 2026-12-18_2130_apartment-home-offic bed2.m4a 7.8s
-OK 2026-12-18_2130_apartment-home-offic 3 images 
+skip 2026-12-17 21:30 in 5:38:25.293556 done
+skip 2026-12-18 13:00 in 21:08:25.293556 done
+skip 2026-12-18 21:30 in 1 day, 5:38:25.293556 done
+buffer full or no specs
