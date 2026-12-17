@@ -274,7 +274,7 @@ def build_multi(spec, browser, ident, slot=None):
 HERO_T2I = os.environ.get("HERO_MODEL", "").strip() or "fal-ai/gpt-image-2"  # owner 21-11: model test winner (2/6 failed checks vs 5/6)
 LOCATE = ("Reply ONLY JSON {\"items\":[{\"x\":0.5,\"y\":0.5,\"hex\":\"#RRGGBB\"},...]} — one item per element below, same order: "
           "x = horizontal and y = vertical position, normalized (0..1 from top-left), of the centre of a clean, evenly lit patch of that element (not a shadow, highlight, window or "
-          "another object); hex = the element's own base colour as a person would name it, with the warm or cool light cast removed (a green wall under warm light stays green); null if not visible. Elements: ")
+          "another object; for a floor: bare floor well away from any rug or carpet, never the rug); hex = the element's own base colour as a person would name it, with the warm or cool light cast removed (a green wall under warm light stays green); null if not visible. Elements: ")
 
 def _hex(c): return "#%02X%02X%02X" % tuple(int(v) for v in c[:3])
 def _rgb(h):
@@ -291,6 +291,11 @@ def _norm(fx, fy, im):
     if max(fx, fy) > 1000: return (fx / im.width if fx > 1.5 else fx, fy / im.height if fy > 1.5 else fy)
     return (fx / 1000 if fx > 1.5 else fx, fy / 1000 if fy > 1.5 else fy)
 
+def _edge(c, band=10):
+    """CEO 17-12: a crop that straddles two materials (rug edge on a wood floor) has a sharp jump between neighbouring bands."""
+    g = c.convert("L"); rows = [v for v in g.resize((1, g.height // band), Image.BOX).getdata()]; cols = [v for v in g.resize((g.width // band, 1), Image.BOX).getdata()]
+    return max(abs(a - b) for l in (rows, cols) for a, b in zip(l, l[1:]))
+
 def texture(im, it, r=55, tol=135):
     """CEO 16-12: floor / counter / cladding circles show a real crop of the element instead of a flat (often blank white) colour.
     Only large surfaces (located points on sofas and lamps were off in testing), and only when the crop is close to the model's own colour reading; otherwise None = flat colour as before."""
@@ -299,6 +304,7 @@ def texture(im, it, r=55, tol=135):
     fx, fy = _norm(float(it["x"]), float(it["y"]), im); c = _patch(im, fx, fy)
     if sum((a - b) ** 2 for a, b in zip(c, vh)) ** 0.5 > tol: return None
     x, y = min(max(int(fx * im.width), r), im.width - r), min(max(int(fy * im.height), r), im.height - r)
+    if _edge(im.crop((x - r, y - r, x + r, y + r))) > 22: log("texture rejected: edge inside the crop", it); return None
     b = io.BytesIO(); im.crop((x - r, y - r, x + r, y + r)).save(b, "JPEG", quality=92); return base64.b64encode(b.getvalue()).decode()
 
 def pick_swatch(im, it, tol=40):
@@ -624,7 +630,7 @@ def main():
                 except Exception as ex: log("reel rebuild failed", m.get("id"), repr(ex))
             br.close()
         json.dump(manifest, open(man_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    if not jobs:  # buffer: build up to MAX_SETS upcoming slots (next 36h) that have a spec and no design yet
+    if not jobs:  # buffer: build up to MAX_SETS upcoming slots (next 40h) that have a spec and no design yet
         now = dt.datetime.now(RIY).replace(tzinfo=None); max_sets = int(os.environ.get("MAX_SETS", "3"))
         done_slots = {m.get("slot") for m in manifest if not m.get("plan_only")}
         try:
@@ -640,7 +646,7 @@ def main():
         for key in sorted(plan):  # flexible publishing times chosen by the design/market agents
             try: slot = dt.datetime.strptime(key, "%Y-%m-%d %H:%M")
             except ValueError: log("bad slot", key); continue
-            if not (dt.timedelta(minutes=20) <= slot - now <= dt.timedelta(hours=36)) or key in done_slots:
+            if not (dt.timedelta(minutes=20) <= slot - now <= dt.timedelta(hours=40)) or key in done_slots:
                 if slot > now: log("skip", key, "in", slot - now, "done" if key in done_slots else "")
                 continue
             try: sp = json.loads(plan[key]["spec_json"])
