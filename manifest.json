@@ -11483,5 +11483,98 @@
   "reel_order": "normal",
   "created_riyadh": "2026-12-16 14:55",
   "reel_rebuilt": "2026-12-16 15:00"
+ },
+ {
+  "id": "2026-12-18_1300_living-room-4x5-warm",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-18 13:00",
+  "title_ar": "صالة 4×5: تكفي كم شخص؟",
+  "space_ar": "صالة معيشة 4×5",
+  "style_ar": "مينيمال دافئ",
+  "palette_ar": "خزامى مغبر، بيج رمادي، خشب طبيعي، لمسة عسلية",
+  "reel_hook_ar": "صالتك 4×5 تكفي كم شخص؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Tender Greige",
+    "code": "12306",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#EAE4D3"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#CFC1A7"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "كنبة LINANÄS بامتداد",
+    "code": "305.122.35",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "sofa",
+    "sample_color": true,
+    "hex": "#E4DED1"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STRANDAD أباجورة أرضية",
+    "code": "705.948.37",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "floor lamp",
+    "sample_color": true,
+    "hex": "#FAF7E9"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the door frame",
+     "correct the distorted geometry of the tray on the coffee table",
+     "fix the clipping on the floor lamp base near the sofa",
+     "sharpen the texture on the distant wall art"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.25
+    ],
+    "reason": "Slightly soft textures and minor structural warping in vertical lines.",
+    "raw": "https://v3b.fal.media/files/b/0ab6bef1/ZJZKGR4qx9sOvDv79A6jX_ObTzdp2o.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-17 08:40"
  }
 ]

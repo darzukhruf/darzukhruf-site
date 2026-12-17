@@ -1,5 +1,14 @@
-2026-12-17T02:57:26.412430+03:00
-plan 200 42 rows 2026-12-17 21:30
-skip 2026-12-17 13:00 in 10:02:34.692989 done
-skip 2026-12-17 21:30 in 18:32:34.692989 done
-buffer full or no specs
+2026-12-17T08:40:50.802806+03:00
+plan 200 44 rows 2026-12-18 21:30
+skip 2026-12-17 13:00 in 4:21:04.010971 done
+skip 2026-12-17 21:30 in 12:51:04.010971 done
+skip 2026-12-18 21:30 in 1 day, 12:51:04.010971 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the door frame", "correct the distorted geometry of the tray on the coffee table", "fix the clipping on the floor lamp base near the sofa", "sharpen the texture on the distant wall art"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.25], "reason": "Slightly soft textures and minor structural warping in vertical lines."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 179, "y": 239, "hex": "#EAE4D3"} -> #EAE4D3
+swatch {"x": 738, "y": 955, "hex": "#CFC1A7"} -> #CFC1A7
+swatch {"x": 213, "y": 559, "hex": "#E4DED1"} -> #E4DED1
+swatch {"x": 291, "y": 335, "hex": "#FAF7E9"} -> #FAF7E9
+audio 2026-12-18_1300_living-room-4x5-warm bed1.m4a 7.8s
+OK 2026-12-18_1300_living-room-4x5-warm 3 images 
