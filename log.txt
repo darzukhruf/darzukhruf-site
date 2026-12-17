@@ -1,14 +1,17 @@
-2026-12-17T08:40:50.802806+03:00
-plan 200 44 rows 2026-12-18 21:30
-skip 2026-12-17 13:00 in 4:21:04.010971 done
-skip 2026-12-17 21:30 in 12:51:04.010971 done
-skip 2026-12-18 21:30 in 1 day, 12:51:04.010971 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the door frame", "correct the distorted geometry of the tray on the coffee table", "fix the clipping on the floor lamp base near the sofa", "sharpen the texture on the distant wall art"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.25], "reason": "Slightly soft textures and minor structural warping in vertical lines."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 179, "y": 239, "hex": "#EAE4D3"} -> #EAE4D3
-swatch {"x": 738, "y": 955, "hex": "#CFC1A7"} -> #CFC1A7
-swatch {"x": 213, "y": 559, "hex": "#E4DED1"} -> #E4DED1
-swatch {"x": 291, "y": 335, "hex": "#FAF7E9"} -> #FAF7E9
+2026-12-17T08:55:21.308110+03:00
 audio 2026-12-18_1300_living-room-4x5-warm bed1.m4a 7.8s
-OK 2026-12-18_1300_living-room-4x5-warm 3 images 
+reel rebuilt 2026-12-18_1300_living-room-4x5-warm
+plan 200 44 rows 2026-12-18 21:30
+skip 2026-12-17 13:00 in 4:06:27.770528 done
+skip 2026-12-17 21:30 in 12:36:27.770528 done
+skip 2026-12-18 13:00 in 1 day, 4:06:27.770528 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix the curtain rod alignment on the left", "correct the warped chair base and wheels", "refine the fused books on the middle shelf", "straighten the desk leg on the left"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.65], "reason": "Lower section of the two-tone wall paint."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 220, "y": 638, "hex": "#B58B4C"} -> #B58B4C
+swatch {"x": 260, "y": 840, "hex": "#5A3E2D"} -> #5A3E2D
+texture rejected: edge inside the crop {'x': 260, 'y': 840, 'hex': '#5A3E2D'}
+swatch {"x": 380, "y": 350, "hex": "#C2B299"} -> #C2B7B3
+swatch {"x": 380, "y": 450, "hex": "#FDFDFD"} -> #FDFDFD
+audio 2026-12-18_2130_apartment-home-offic bed2.m4a 7.8s
+OK 2026-12-18_2130_apartment-home-offic 3 images 

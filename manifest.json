@@ -11576,6 +11576,99 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-17 08:40",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-17 08:53"
+ },
+ {
+  "id": "2026-12-18_2130_apartment-home-offic",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-18 21:30",
+  "title_ar": "مكتب 2.5×3: يكفي للدوام؟",
+  "space_ar": "مكتب منزلي في الشقة 2.5×3",
+  "style_ar": "ميد سنشري",
+  "palette_ar": "خردلي ترابي، جوز، كريمي، لمسة كاكاو",
+  "reel_hook_ar": "غرفة 2.5×3 تكفي دوامك من البيت؟",
+  "room": {
+   "w": 2.5,
+   "l": 3,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Cashew",
+    "code": "1931",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "lower walls",
+    "sample_color": true,
+    "hex": "#B58B4C"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#5A3E2D"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "ستارة SILVERLÖNN",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "curtains",
+    "sample_color": true,
+    "hex": "#C2B7B3"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STOCKHOLM 2025 أباجورة",
+    "code": "905.859.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "table lamp",
+    "sample_color": true,
+    "hex": "#FDFDFD"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "fix the curtain rod alignment on the left",
+     "correct the warped chair base and wheels",
+     "refine the fused books on the middle shelf",
+     "straighten the desk leg on the left"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.65
+    ],
+    "reason": "Lower section of the two-tone wall paint.",
+    "raw": "https://v3b.fal.media/files/b/0ab6bf49/k2DJQradvsi3cQ35BQ_VI_OjJ0Cpzf.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-17 08:55"
  }
 ]
