@@ -11575,6 +11575,7 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_1300_living-room-4x5-warm_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-17 08:40"
+  "created_riyadh": "2026-12-17 08:40",
+  "rebuild_reel": true
  }
 ]
