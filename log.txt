@@ -1,23 +1,6 @@
-2026-12-18T08:05:53.873866+03:00
+2026-12-18T15:29:47.522648+03:00
 plan 200 46 rows 2026-12-19 21:30
-skip 2026-12-18 13:00 in 4:57:43.391909 done
-skip 2026-12-18 21:30 in 13:27:43.391909 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped wall molding above the curtain", "fix the floating hanger hook on the left rail", "correct the perspective of the right-side wall frames", "resolve the clipping between the shelf and the wall on the left"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.35], "reason": "Minor structural warping and alignment errors."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 320, "y": 340, "hex": "#F2EFE8"} -> #F2EFE8
-swatch {"x": 320, "y": 950, "hex": "#E0D5C1"} -> #E0D5C1
-swatch {"x": 680, "y": 420, "hex": "#4D0B16"} -> #4D0B16
-swatch {"x": 496, "y": 200, "hex": "#F8F3E6"} -> #F8F3E6
-audio 2026-12-19_1300_abaya-showroom-4x6-s bed3.m4a 11.8s
-OK 2026-12-19_1300_abaya-showroom-4x6-s 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the wall-mounted bookshelf", "fix the clipping on the rug texture under the armchair", "correct the warped perspective of the drawer knobs on the far right wardrobe", "adjust the unnatural light glow on the wall lamp base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Visible architectural surfaces show minor line distortions and AI lighting artifacts."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 700, "y": 350, "hex": "#B0C4DE"} -> #C5D0D9
-swatch {"x": 380, "y": 950, "hex": "#C1A172"} -> #C1A172
-texture rejected: edge inside the crop {'x': 380, 'y': 950, 'hex': '#C1A172'}
-swatch {"x": 450, "y": 830, "hex": "#E1987D"} -> #E1987D
-swatch {"x": 423, "y": 57, "hex": "#C29F6E"} -> #C7956E
-audio 2026-12-19_2130_apartment-kids-room- bed1.m4a 11.8s
-OK 2026-12-19_2130_apartment-kids-room- 3 images 
+skip 2026-12-18 21:30 in 6:00:13.431462 done
+skip 2026-12-19 13:00 in 21:30:13.431462 done
+skip 2026-12-19 21:30 in 1 day, 6:00:13.431462 done
+buffer full or no specs
