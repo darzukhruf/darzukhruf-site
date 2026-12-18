@@ -10266,7 +10266,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_1300_shared-kids-room-4x4_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-10 17:18"
+  "created_riyadh": "2026-12-10 17:18",
+  "pruned": true
  },
  {
   "id": "2026-12-11_2130_company-reception-5x",
@@ -10359,7 +10360,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-11_2130_company-reception-5x_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-10 17:19"
+  "created_riyadh": "2026-12-10 17:19",
+  "pruned": true
  },
  {
   "id": "2026-12-12_1300_living-room-4x5-wabi",
@@ -11670,5 +11672,191 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-17 08:55"
+ },
+ {
+  "id": "2026-12-19_1300_abaya-showroom-4x6-s",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-19 13:00",
+  "title_ar": "معرض عبايات 4×6: كم عباية يعرض؟",
+  "space_ar": "معرض عبايات 4×6",
+  "style_ar": "كلاسيك باريسي ناعم",
+  "palette_ar": "كريمي، خمري، أسود ناعم، لمسة نحاسية خافتة",
+  "reel_hook_ar": "معرض عبايات 4×6 يكفي كم عباية؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3.2
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Washed Linen",
+    "code": "10679",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F2EFE8"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#E0D5C1"
+   },
+   {
+    "type_ar": "القماش · أقرب درجة",
+    "name": "ستارة Brown pinch pleat",
+    "code": "CBL702-12-C",
+    "brand": "Sedar Global",
+    "where_ar": "سدر جلوبال",
+    "locate_en": "fitting room curtain",
+    "sample_color": true,
+    "hex": "#4D0B16"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#F8F3E6"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped wall molding above the curtain",
+     "fix the floating hanger hook on the left rail",
+     "correct the perspective of the right-side wall frames",
+     "resolve the clipping between the shelf and the wall on the left"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.15,
+     0.35
+    ],
+    "reason": "Minor structural warping and alignment errors.",
+    "raw": "https://v3b.fal.media/files/b/0ab6dfd6/7WLot4JkAkB0Dc2W_7tmZ_AcjwD8Xq.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-18 08:04"
+ },
+ {
+  "id": "2026-12-19_2130_apartment-kids-room-",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-19 21:30",
+  "title_ar": "غرفة أطفال 3×4: تكفي لكم؟",
+  "space_ar": "غرفة أطفال في الشقة 3×4",
+  "style_ar": "متوسطي حديث",
+  "palette_ar": "أزرق سماوي باهت، أبيض ناصع، خشب فاتح، لمسة خوخي",
+  "reel_hook_ar": "غرفة طفلك 3×4 تكفي سرير وركن لعب؟",
+  "room": {
+   "w": 3,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Skylight",
+    "code": "1624",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#C5D0D9"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#C1A172"
+   },
+   {
+    "type_ar": "السجادة",
+    "name": "STOENSE سجادة قصيرة",
+    "code": "806.076.84",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "play rug",
+    "sample_color": true,
+    "hex": "#E1987D"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV ثريا راتان",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#C7956E"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the wall-mounted bookshelf",
+     "fix the clipping on the rug texture under the armchair",
+     "correct the warped perspective of the drawer knobs on the far right wardrobe",
+     "adjust the unnatural light glow on the wall lamp base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Visible architectural surfaces show minor line distortions and AI lighting artifacts.",
+    "raw": "https://v3b.fal.media/files/b/0ab6dfe1/JZeE2l9IhSVS9TWn7ME_2_1yIM7TXF.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-18 08:05"
  }
 ]
