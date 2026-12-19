@@ -10454,7 +10454,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_1300_living-room-4x5-wabi_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-11 11:03"
+  "created_riyadh": "2026-12-11 11:03",
+  "pruned": true
  },
  {
   "id": "2026-12-12_2130_apartment-master-bed",
@@ -10547,7 +10548,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-12_2130_apartment-master-bed_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-11 11:05"
+  "created_riyadh": "2026-12-11 11:05",
+  "pruned": true
  },
  {
   "id": "2026-12-13_1300_studio-apartment-28s",
@@ -11858,5 +11860,191 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-18 08:05"
+ },
+ {
+  "id": "2026-12-20_1300_dining-room-3-5x4-sc",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-20 13:00",
+  "title_ar": "غرفة طعام 3.5×4: تكفي كم؟",
+  "space_ar": "غرفة طعام 3.5×4",
+  "style_ar": "سكندنافي",
+  "palette_ar": "مشمشي باهت، بلوط فاتح، أبيض دافئ، لمسة زيتوني",
+  "reel_hook_ar": "غرفة طعامك 3.5×4 تكفي كم شخص؟",
+  "room": {
+   "w": 3.5,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Cashew",
+    "code": "1931",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#D2C4B1"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#D7C8B4"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND ثريا راتان",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#B67435"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "DYTÅG غطاء وسادة",
+    "code": "705.541.29",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "chair seat cushions",
+    "sample_color": true,
+    "hex": "#545F44"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy ceiling cove line",
+     "correct the perspective of the table runner edge",
+     "fix the merging chair leg near the rug border",
+     "align the wall sconce light source with the fixture"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.15,
+     0.35
+    ],
+    "reason": "Slight structural warping and minor furniture merging.",
+    "raw": "https://v3b.fal.media/files/b/0ab7016b/7pSLAHoGS3gFQlyQevi7p_hEG1DqyK.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-19 07:56"
+ },
+ {
+  "id": "2026-12-20_2130_master-bedroom-4x4-w",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-20 21:30",
+  "title_ar": "غرفة نوم رئيسية 4×4 وابي سابي",
+  "space_ar": "غرفة نوم رئيسية 4×4",
+  "style_ar": "وابي سابي",
+  "palette_ar": "طيني ترابي دافئ، رملي، كتان، لمسة أسود مطفي",
+  "reel_hook_ar": "غرفة نومك 4×4 تصير هادئة كذا؟",
+  "room": {
+   "w": 4,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Rustic Terracotta",
+    "code": "2771",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#A67C52"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#CBBCA4"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN ستائر شفافة",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "sheer curtains",
+    "sample_color": true,
+    "hex": "#B5A68B"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STRANDAD مصباح أرضي",
+    "code": "705.948.37",
+    "brand": "IKEA",
+    "where_ar": "ايكيا السعودية",
+    "locate_en": "floor lamp",
+    "sample_color": true,
+    "hex": "#FFF9E1"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy vertical lines on the left wardrobe panels",
+     "fix the blurred texture on the circular rug edges",
+     "correct the inconsistent shadow direction under the bed bench",
+     "refine the plant branch clipping near the right window"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Textured plaster walls are centrally visible with minor line warping.",
+    "raw": "https://v3b.fal.media/files/b/0ab70175/ntdaaK9fTh3tBYXBSvhxZ_SqkzeCyl.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-19 07:58"
  }
 ]

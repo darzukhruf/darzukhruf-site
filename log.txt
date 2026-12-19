@@ -1,5 +1,22 @@
-2026-12-19T02:33:23.498137+03:00
-plan 200 46 rows 2026-12-19 21:30
-skip 2026-12-19 13:00 in 10:26:37.145017 done
-skip 2026-12-19 21:30 in 18:56:37.145017 done
-buffer full or no specs
+2026-12-19T07:58:32.774666+03:00
+plan 200 48 rows 2026-12-20 21:30
+skip 2026-12-19 13:00 in 5:04:45.182222 done
+skip 2026-12-19 21:30 in 13:34:45.182222 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy ceiling cove line", "correct the perspective of the table runner edge", "fix the merging chair leg near the rug border", "align the wall sconce light source with the fixture"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.35], "reason": "Slight structural warping and minor furniture merging."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 173, "y": 204, "hex": "#D2C4B1"} -> #D2C4B1
+swatch {"x": 858, "y": 834, "hex": "#D7C8B4"} -> #D7C8B4
+swatch {"x": 410, "y": 200, "hex": "#BD8B4D"} -> #B67435
+swatch {"x": 467, "y": 775, "hex": "#545F44"} -> #545F44
+audio 2026-12-20_1300_dining-room-3-5x4-sc bed2.m4a 7.8s
+OK 2026-12-20_1300_dining-room-3-5x4-sc 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical lines on the left wardrobe panels", "fix the blurred texture on the circular rug edges", "correct the inconsistent shadow direction under the bed bench", "refine the plant branch clipping near the right window"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Textured plaster walls are centrally visible with minor line warping."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 350, "y": 300, "hex": "#A67C52"} -> #A67C52
+swatch {"x": 150, "y": 900, "hex": "#CBBCA4"} -> #CBBCA4
+swatch {"x": 830, "y": 300, "hex": "#B5A68B"} -> #B5A68B
+swatch {"x": 965, "y": 550, "hex": "#FFF9E1"} -> #FFF9E1
+audio 2026-12-20_2130_master-bedroom-4x4-w bed3.m4a 7.8s
+OK 2026-12-20_2130_master-bedroom-4x4-w 3 images 
