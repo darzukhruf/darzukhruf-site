@@ -10642,7 +10642,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_1300_studio-apartment-28s_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-12 19:50"
+  "created_riyadh": "2026-12-12 19:50",
+  "pruned": true
  },
  {
   "id": "2026-12-13_2130_apartment-entrance-2",
@@ -10735,7 +10736,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-13_2130_apartment-entrance-2_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-12 19:52"
+  "created_riyadh": "2026-12-12 19:52",
+  "pruned": true
  },
  {
   "id": "2026-12-14_1300_indoor-annex-4x6-con",
@@ -10828,7 +10830,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_1300_indoor-annex-4x6-con_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-13 10:31"
+  "created_riyadh": "2026-12-13 10:31",
+  "pruned": true
  },
  {
   "id": "2026-12-14_2130_womens-majlis-4x6-ca",
@@ -10921,7 +10924,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-14_2130_womens-majlis-4x6-ca_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-13 10:32"
+  "created_riyadh": "2026-12-13 10:32",
+  "pruned": true
  },
  {
   "id": "2026-12-15_1300_specialty-cafe-4x6-c",
@@ -12046,5 +12050,192 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-19 07:58"
+ },
+ {
+  "id": "2026-12-21_1300_family-cafe-4x5-cont",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-21 13:00",
+  "title_ar": "كافيه شتوي 4×5 بدفء الجوز",
+  "space_ar": "كافيه عائلي صغير",
+  "style_ar": "كلاسيك معاصر",
+  "palette_ar": "أخضر عميق مغبّر، كريمي حجري، جوز، لمسة برتقالي محروق",
+  "reel_hook_ar": "أول أيام الشتاء؟ كافيه 4×5 يكفي كم؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Evening Green",
+    "code": "6352",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "painted north and west walls",
+    "sample_color": true,
+    "hex": "#3E5242"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown wood-look plank",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#3E5242"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV rattan pendant",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "pendant lamps over the tables",
+    "sample_color": false,
+    "hex": "#A58564"
+   },
+   {
+    "type_ar": "سطح الكاونتر",
+    "name": "Travertine Osso Light Beige",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "counter top",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "fix wavy ceiling line above green wall",
+     "correct garbled text on espresso machine",
+     "straighten distorted window muntins",
+     "resolve perspective misalignment on floating shelves",
+     "fix merged textures on coffee cups and table surfaces"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.28
+    ],
+    "reason": "Central green wall junction",
+    "raw": "https://v3b.fal.media/files/b/0ab72762/Iz4KxpU_XT3KzUwfQU8i3_hl3XFneH.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-20 10:56"
+ },
+ {
+  "id": "2026-12-21_2130_living-room-4x5-mode",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-21 21:30",
+  "title_ar": "صالة 4×5 نجدية بلمسة عصرية",
+  "space_ar": "صالة جلوس",
+  "style_ar": "نجدي عصري",
+  "palette_ar": "غريج حجري دافئ، عاجي، جوز داكن، لمسة نيلي",
+  "reel_hook_ar": "صالة 4×5 نجدية، تكفي كم ضيف؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Silky Greige",
+    "code": "12307",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#B9ADA0"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige tile",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#967A5D"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA 3-seat sofa beige",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "sofa",
+    "sample_color": false,
+    "hex": "#E5D9C9"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant Lamp",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "pendant lamp",
+    "sample_color": false,
+    "hex": "#DCD2C0"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the slightly wavy right ceiling edge",
+     "fix the floating vase in the furthest wall niche",
+     "correct the perspective of the wall art panel",
+     "adjust the irregular shadows on the left door frame"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.4
+    ],
+    "reason": "Main vertical and horizontal structural surfaces defining the room.",
+    "raw": "https://v3b.fal.media/files/b/0ab7276d/zlyIE3ie-nREGPB2106Nk_7ZHj5nWS.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_2130_living-room-4x5-mode_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-20 10:58"
  }
 ]

@@ -1,5 +1,24 @@
-2026-12-20T03:45:32.154681+03:00
-plan 200 48 rows 2026-12-20 21:30
-skip 2026-12-20 13:00 in 9:14:28.476848 done
-skip 2026-12-20 21:30 in 17:44:28.476848 done
-buffer full or no specs
+2026-12-20T10:58:34.205662+03:00
+plan 200 50 rows 2026-12-21 21:30
+skip 2026-12-20 13:00 in 2:05:00.536985 done
+skip 2026-12-20 21:30 in 10:35:00.536985 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix wavy ceiling line above green wall", "correct garbled text on espresso machine", "straighten distorted window muntins", "resolve perspective misalignment on floating shelves", "fix merged textures on coffee cups and table surfaces"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.28], "reason": "Central green wall junction"}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 0.472, "y": 183, "hex": "#3E5242"} -> #3E5242
+swatch {"x": 0.165, "y": 0.134, "hex": "#3E5242"} -> #3E5242
+swatch {"x": 0.5, "y": 0.933, "hex": "#A58564"} -> #A58564
+swatch {"x": 0.474, "y": 0.298, "hex": "#D2B48C"} -> #D2B48C
+texture rejected: edge inside the crop {'x': 0.474, 'y': 0.298, 'hex': '#D2B48C'}
+audio 2026-12-21_1300_family-cafe-4x5-cont bed1.m4a 11.8s
+OK 2026-12-21_1300_family-cafe-4x5-cont 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the slightly wavy right ceiling edge", "fix the floating vase in the furthest wall niche", "correct the perspective of the wall art panel", "adjust the irregular shadows on the left door frame"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.4], "reason": "Main vertical and horizontal structural surfaces defining the room."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 222, "y": 239, "hex": "#B9ADA0"} -> #B9ADA0
+swatch {"x": 572, "y": 956, "hex": "#948171"} -> #967A5D
+texture rejected: edge inside the crop {'x': 572, 'y': 956, 'hex': '#948171'}
+swatch {"x": 380, "y": 652, "hex": "#E5D9C9"} -> #E5D9C9
+swatch {"x": 537, "y": 279, "hex": "#DCD2C0"} -> #DCD2C0
+audio 2026-12-21_2130_living-room-4x5-mode bed2.m4a 11.8s
+OK 2026-12-21_2130_living-room-4x5-mode 3 images 
