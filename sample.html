@@ -88,5 +88,7 @@ fetch(gh?'https://darzukhruf.netlify.app/':'/',{method:'POST',mode:gh?'no-cors':
 <script>try{if((new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()==='pinterest')document.getElementById('pin-bar').hidden=false}catch(e){}</script>
 <script>/* زيارات /149 على netlify.app: نفس العدّاد المجهول المستخدم في github.io (بلا كوكيز ولا بيانات شخصية) */
 try{if(/netlify\.app$/.test(location.hostname)&&new URLSearchParams(location.search).get('utm_content')==='short149'&&!sessionStorage.getItem('dz_149')){sessionStorage.setItem('dz_149','1');['pg-sample','src-tiktok','all-views'].forEach(function(k){fetch('https://abacus.jasoncameron.dev/hit/darzukhruf/'+k,{mode:'no-cors',keepalive:true})})}}catch(e){}</script>
+<script>/* عدّاد بايو انستقرام (T-20261219-04): Netlify يصنّف هذه الزيارات «وكيل آلي»، فنعدّ كل تحميل بـ utm_source=ig بمفتاح igbio على نفس العدّاد المجهول (بلا كوكيز ولا بيانات شخصية) */
+try{if(/netlify\.app$/.test(location.hostname)&&(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase()==='ig'&&!sessionStorage.getItem('dz_igbio')){sessionStorage.setItem('dz_igbio','1');fetch('https://abacus.jasoncameron.dev/hit/darzukhruf/igbio',{mode:'no-cors',keepalive:true})}}catch(e){}</script>
 <script src="assets/wa-src.js" defer></script>
 </body></html>
