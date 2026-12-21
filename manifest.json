@@ -12298,6 +12298,7 @@
   ],
   "qa": [
    {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
     "photoreal": 7,
     "artifacts": true,
     "major_artifacts": false,
@@ -12392,6 +12393,7 @@
   ],
   "qa": [
    {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
     "photoreal": 7,
     "artifacts": true,
     "major_artifacts": false,
