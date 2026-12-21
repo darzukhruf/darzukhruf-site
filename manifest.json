@@ -12237,5 +12237,191 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-20 10:58"
+ },
+ {
+  "id": "2026-12-22_1300_dates-sweets-shop-3x",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-22 13:00",
+  "title_ar": "محل تمور وحلويات جاهز لرمضان",
+  "space_ar": "محل تمور وحلويات",
+  "style_ar": "آرت ديكو ناعم",
+  "palette_ar": "بيج وردي بودرة، كريمي، ذهبي مطفي",
+  "reel_hook_ar": "محلك جاهز قبل رمضان؟",
+  "room": {
+   "w": 3,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Loving Beige",
+    "code": "12293",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#D2B4A1"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Calacatta Gold White",
+    "code": "A05GCTAG-WHE.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "راك سيراميكس السعودية",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#F5F5DC"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID wall lamp",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "brass wall lamps beside the back shelf",
+    "sample_color": true,
+    "hex": "#B38A6F"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "Pebble Capiz Shell Vase",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "vase on the glass counter",
+    "sample_color": true,
+    "hex": "#E0E0E0"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy horizontal shelf lines above the counter",
+     "fix the distorted jar shapes on the middle left shelves",
+     "correct the perspective of the floor tile veins near the table base",
+     "refine the blurred details of items inside the glass display case"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.51,
+     0.35
+    ],
+    "reason": "The rear wall is central and features a framed artwork and shelving.",
+    "raw": "https://v3b.fal.media/files/b/0ab74568/ut5c_HCVVr6vno8n_YMym_yoI51R0J.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-21 08:17"
+ },
+ {
+  "id": "2026-12-22_2130_walk-in-closet-2-5x3",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-22 21:30",
+  "title_ar": "غرفة ملابس هادئة بإضاءة مخفية",
+  "space_ar": "غرفة ملابس",
+  "style_ar": "فخامة هادئة",
+  "palette_ar": "رمادي لؤلؤي دافئ، أبيض، شمبانيا مطفي",
+  "reel_hook_ar": "غرفة ملابس بمترين ونص… تكفي ملابسك؟",
+  "room": {
+   "w": 2.5,
+   "l": 3.5,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Silky Greige",
+    "code": "12307",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls and fluted wardrobe doors",
+    "sample_color": true,
+    "hex": "#D2CEC4"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "راك سيراميكس السعودية",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#DCD2C3"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "Dexter Linen Pendant Lamp",
+    "code": "",
+    "brand": "Home Centre",
+    "where_ar": "هوم سنتر",
+    "locate_en": "pendant lamp",
+    "sample_color": true,
+    "hex": "#E6D7C3"
+   },
+   {
+    "type_ar": "السجاد",
+    "name": "BRÖNDEN rug beige",
+    "code": "705.329.72",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "runner rug along the aisle",
+    "sample_color": true,
+    "hex": "#BFA07E"
+   }
+  ],
+  "qa": [
+   {
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "fix wavy lines on left fluted wardrobe door",
+     "correct lighting inconsistency in mirror reflection",
+     "sharpen texture of clothing on the left",
+     "align the top shelf on the right with the wall frame"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.15,
+     0.5
+    ],
+    "reason": "Minor geometric distortions in fluted paneling and slight reflection errors.",
+    "raw": "https://v3b.fal.media/files/b/0ab74574/lxJd9ZnhW1x6rl34xeR1X_HG2bpcV0.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-21 08:19"
  }
 ]
