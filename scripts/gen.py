@@ -97,6 +97,13 @@ def qa_ok(q):
     major = q.get("major_artifacts", q.get("artifacts"))  # minor nitpicks are retouched but do not block publishing
     return q.get("photoreal", 0) >= QA_MIN and not major and not q.get("inappropriate") and q.get("item_visible", True)
 
+def with_gate(q):
+    """Incidents 31/36/38 (CEO 21-12): the publisher held slots that pass the CEO gate (T-20261218-06), so the verdict is written
+    next to the untouched scores. Same rule as qa_ok minus item_visible (the publishing rule does not use it)."""
+    ok = q.get("photoreal", 0) >= QA_MIN and not q.get("major_artifacts", q.get("artifacts")) and not q.get("inappropriate")
+    why = f"photoreal={q.get('photoreal')} (min {QA_MIN}), major_artifacts={q.get('major_artifacts')}, inappropriate={q.get('inappropriate')}"
+    return {"publish_gate": ("PASS" if ok else "HOLD") + " - CEO rule T-20261218-06 - " + why, **{k: v for k, v in q.items() if k != "publish_gate"}}
+
 def to_jpg(raw, size=(1080, 1440)):
     im = Image.open(io.BytesIO(raw)).convert("RGB"); w, h = im.size; t = size[0] / size[1]
     if w / h > t: nw = int(h * t); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
@@ -543,7 +550,7 @@ def build_single(spec, browser, ident, slot=None):
     return {"id": ident, "format": "single", "category": spec.get("category", "residential"), "slot": slot or spec.get("slot") or "manual",
             "title_ar": spec.get("title_ar"), "space_ar": spec.get("space_ar"), "style_ar": spec.get("style_ar"),
             "palette_ar": spec.get("palette_ar"), "reel_hook_ar": spec.get("reel_hook_ar"), "room": spec.get("room"),
-            "materials": mats, "qa": [q], "notes": spec.get("notes_ar", ""), "images": [raw + f for f in files],
+            "materials": mats, "qa": [with_gate(q)], "notes": spec.get("notes_ar", ""), "images": [raw + f for f in files],
             "stories": [raw + f for f in stories], "reel": (raw + reel) if reel else None, "reel_frame_sec": rsec, "reel_order": ("reveal" if reveal else "normal"),
             "created_riyadh": dt.datetime.now(RIY).strftime("%Y-%m-%d %H:%M")}
 
