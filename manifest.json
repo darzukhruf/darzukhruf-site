@@ -12330,7 +12330,7 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-21 08:17",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-21 08:53"
  },
  {
   "id": "2026-12-22_2130_walk-in-closet-2-5x3",
@@ -12424,6 +12424,6 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-21 08:19",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-21 08:53"
  }
 ]

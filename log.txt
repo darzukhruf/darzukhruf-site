@@ -1,22 +1,11 @@
-2026-12-21T08:19:44.443325+03:00
-plan 200 52 rows 2026-12-22 21:30
-skip 2026-12-21 13:00 in 4:43:55.067954 done
-skip 2026-12-21 21:30 in 13:13:55.067954 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy horizontal shelf lines above the counter", "fix the distorted jar shapes on the middle left shelves", "correct the perspective of the floor tile veins near the table base", "refine the blurred details of items inside the glass display case"], "inappropriate": false, "item_visible": true, "point": [0.51, 0.35], "reason": "The rear wall is central and features a framed artwork and shelving."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 530, "y": 70, "hex": "#D2B4A1"} -> #D2B4A1
-swatch {"x": 380, "y": 830, "hex": "#F5F5DC"} -> #F5F5DC
-swatch {"x": 663, "y": 163, "hex": "#C5A059"} -> #B38A6F
-swatch {"x": 693, "y": 408, "hex": "#E0E0E0"} -> #E0E0E0
+2026-12-21T08:53:56.965629+03:00
 audio 2026-12-22_1300_dates-sweets-shop-3x bed3.m4a 7.8s
-OK 2026-12-22_1300_dates-sweets-shop-3x 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix wavy lines on left fluted wardrobe door", "correct lighting inconsistency in mirror reflection", "sharpen texture of clothing on the left", "align the top shelf on the right with the wall frame"], "inappropriate": false, "item_visible": true, "point": [0.15, 0.5], "reason": "Minor geometric distortions in fluted paneling and slight reflection errors."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 318, "y": 461, "hex": "#D2CEC4"} -> #D2CEC4
-swatch {"x": 372, "y": 855, "hex": "#DCD2C3"} -> #DCD2C3
-swatch {"x": 500, "y": 107, "hex": "#E6D7C3"} -> #E6D7C3
-swatch {"x": 499, "y": 900, "hex": "#BEA78F"} -> #BFA07E
+reel rebuilt 2026-12-22_1300_dates-sweets-shop-3x
 audio 2026-12-22_2130_walk-in-closet-2-5x3 bed1.m4a 7.8s
-OK 2026-12-22_2130_walk-in-closet-2-5x3 3 images 
+reel rebuilt 2026-12-22_2130_walk-in-closet-2-5x3
+plan 200 52 rows 2026-12-22 21:30
+skip 2026-12-21 13:00 in 4:06:03.560051 done
+skip 2026-12-21 21:30 in 12:36:03.560051 done
+skip 2026-12-22 13:00 in 1 day, 4:06:03.560051 done
+skip 2026-12-22 21:30 in 1 day, 12:36:03.560051 done
+buffer full or no specs
