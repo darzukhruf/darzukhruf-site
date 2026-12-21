@@ -1,11 +1,10 @@
-2026-12-21T08:53:56.965629+03:00
-audio 2026-12-22_1300_dates-sweets-shop-3x bed3.m4a 7.8s
-reel rebuilt 2026-12-22_1300_dates-sweets-shop-3x
+2026-12-21T14:52:53.611144+03:00
+audio 2026-12-21_2130_living-room-4x5-mode bed2.m4a 11.8s
+reel rebuilt 2026-12-21_2130_living-room-4x5-mode
 audio 2026-12-22_2130_walk-in-closet-2-5x3 bed1.m4a 7.8s
 reel rebuilt 2026-12-22_2130_walk-in-closet-2-5x3
 plan 200 52 rows 2026-12-22 21:30
-skip 2026-12-21 13:00 in 4:06:03.560051 done
-skip 2026-12-21 21:30 in 12:36:03.560051 done
-skip 2026-12-22 13:00 in 1 day, 4:06:03.560051 done
-skip 2026-12-22 21:30 in 1 day, 12:36:03.560051 done
+skip 2026-12-21 21:30 in 6:37:07.210249 done
+skip 2026-12-22 13:00 in 22:07:07.210249 done
+skip 2026-12-22 21:30 in 1 day, 6:37:07.210249 done
 buffer full or no specs
