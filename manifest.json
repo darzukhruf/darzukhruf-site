@@ -12282,7 +12282,7 @@
     "where_ar": "ايكيا الرياض وجدة",
     "locate_en": "brass wall lamps beside the back shelf",
     "sample_color": true,
-    "hex": "#B38A6F"
+    "hex": "#C5A059"
    },
    {
     "type_ar": "قطعة مختارة",
@@ -12329,7 +12329,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_1300_dates-sweets-shop-3x_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-21 08:17"
+  "created_riyadh": "2026-12-21 08:17",
+  "rebuild_reel": true
  },
  {
   "id": "2026-12-22_2130_walk-in-closet-2-5x3",
@@ -12422,6 +12423,7 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-22_2130_walk-in-closet-2-5x3_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-21 08:19"
+  "created_riyadh": "2026-12-21 08:19",
+  "rebuild_reel": true
  }
 ]
