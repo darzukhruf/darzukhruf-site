@@ -206,14 +206,18 @@ def hero_html(photo_bytes):
 <div class='br'>{STAR.format(s=28, c=S)}<span>دار زخرف</span></div></body></html>"""
 
 
-def end_card_html():
+def end_card_html(ask_size=False):
     """Last reel frame (E-22): one call to action = the short link /149 (same as the caption, measurable; CEO 08-12) — TikTok viewers rarely read captions."""
+    # E-63 (CEO 21-12): the video itself asks for the comment the caption asks for (one call to action)
+    mid = ("""<div class='q'>كم مقاس غرفتك؟</div><div class='s'>اكتبه في التعليقات، مثل:</div><div class='n'>4×5</div>
+<div class='s'>وأكثر مقاس يتكرر نصمّمه لكم الأسبوع الجاي</div>""" if ask_size else
+           """<div class='q'>تبي تصميم مثل هذا لمساحتك؟</div>
+<div class='s'>ابدأ بـ 149 ريال — اكتب في المتصفح:</div><div class='n' style='font-size:58px;padding:30px 48px;letter-spacing:0'>darzukhruf.netlify.app/149</div>""")
     return f"""<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>{FONT_CSS}<style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1920px;overflow:hidden;background:{D};font-family:'Tajawal',sans-serif}}
 .w{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center;padding:0 80px}}
 .q{{color:{S};font-size:84px;font-weight:700;line-height:1.3}} .s{{color:{S};opacity:.85;font-size:46px;font-weight:500;line-height:1.5}}
 .n{{color:{D};background:{G};font-size:92px;font-weight:700;padding:28px 64px;border-radius:40px;direction:ltr;letter-spacing:2px}}
 .b{{display:flex;align-items:center;gap:16px;color:{G};font-size:44px;font-weight:700}}
-</style></head><body><div class='w'><div class='q'>تبي تصميم مثل هذا لمساحتك؟</div>
-<div class='s'>ابدأ بـ 149 ريال — اكتب في المتصفح:</div><div class='n' style='font-size:58px;padding:30px 48px;letter-spacing:0'>darzukhruf.netlify.app/149</div>
+</style></head><body><div class='w'>{mid}
 <div class='b'>{STAR.format(s=44, c=G)}<span>دار زخرف · تصميم مقترح</span></div></div></body></html>"""
