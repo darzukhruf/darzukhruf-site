@@ -11018,7 +11018,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-15_1300_specialty-cafe-4x6-c_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-14 16:53"
+  "created_riyadh": "2026-12-14 16:53",
+  "pruned": true
  },
  {
   "id": "2026-12-15_2130_teen-bedroom-3-5x4-o",
@@ -11113,7 +11114,8 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-14 16:55",
-  "reel_rebuilt": "2026-12-15 14:56"
+  "reel_rebuilt": "2026-12-15 14:56",
+  "pruned": true
  },
  {
   "id": "2026-12-16_1300_mens-majlis-4x5-quie",
@@ -12428,5 +12430,194 @@
   "reel_order": "normal",
   "created_riyadh": "2026-12-21 08:19",
   "reel_rebuilt": "2026-12-21 14:52"
+ },
+ {
+  "id": "2026-12-23_1300_apartment-entrance-f",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-23 13:00",
+  "title_ar": "مدخل شقة ضيق بلمسة دافئة",
+  "space_ar": "مدخل شقة 2.2×3.6 م",
+  "style_ar": "عضوي عصري",
+  "palette_ar": "بيج مريمي، بلوط فاتح، كتان، لمسة طيني",
+  "reel_hook_ar": "مدخلك 2 متر؟ وش يكفيه؟",
+  "room": {
+   "w": 2.2,
+   "l": 3.6,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sage Beige",
+    "code": "8584",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#BFC4B2"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#DCD3C1"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV rattan pendant",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": false,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "DVÄRGSYREN mirror oak",
+    "code": "305.915.91",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "oak mirror above the console",
+    "sample_color": false,
+    "hex": "#9F7D5F"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the slightly curved cabinet edge",
+     "fix the mismatched reflection of the plant in the mirror",
+     "correct the perspective of the wall-mounted art frame",
+     "refine the floor tile alignment near the bench base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.45,
+     0.4
+    ],
+    "reason": "Visible architectural surfaces show minor perspective and line deviations.",
+    "raw": "https://v3b.fal.media/files/b/0ab76802/Ij10AjPkoxPBSOECKw_ax_ar1X6cbU.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-22 08:54"
+ },
+ {
+  "id": "2026-12-23_2130_annex-family-sitting",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-23 21:30",
+  "title_ar": "ملحق عائلي بروح حجازية",
+  "space_ar": "ملحق جلسة عائلية 3.6×4.6 م",
+  "style_ar": "حجازي عصري",
+  "palette_ar": "بيج أنتويرب، جوز، كريمي، لمسة نحاسي",
+  "reel_hook_ar": "ملحقك 3 في 4.6 يكفي كم ضيف؟",
+  "room": {
+   "w": 3.6,
+   "l": 4.6,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Antwerp Beige",
+    "code": "12290",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F5F5DC"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Amalfi Ravello Naturale",
+    "code": "",
+    "brand": "Baldocer",
+    "where_ar": "أرض الفخامة",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "VIMLE 3-seat sofa beige",
+    "code": "694.013.35",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "sofa",
+    "sample_color": false,
+    "hex": "#F5F5DC"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "SANDKORN pendant rattan",
+    "code": "596.127.86",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": false,
+    "hex": "#D2B48C"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy vertical lines on the left door frame",
+     "correct the distorted wicker pattern on the pendant lamp",
+     "fix the floating tea kettle handle",
+     "refine the inconsistent floor tile alignment under the sofa",
+     "smooth out the clipping fabric on the sofa's left armrest"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.3,
+     0.3
+    ],
+    "reason": "Vertical structural lines on the left side show minor AI distortion.",
+    "raw": "https://v3b.fal.media/files/b/0ab7680d/XiAz_ImhMh4d2au7v96CV_4mSGl5jg.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-22 08:56"
  }
 ]
