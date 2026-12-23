@@ -11210,7 +11210,8 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-15 14:23",
-  "reel_rebuilt": "2026-12-15 14:56"
+  "reel_rebuilt": "2026-12-15 14:56",
+  "pruned": true
  },
  {
   "id": "2026-12-16_2130_apartment-dining-noo",
@@ -11304,7 +11305,8 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-15 14:25",
-  "reel_rebuilt": "2026-12-15 20:32"
+  "reel_rebuilt": "2026-12-15 20:32",
+  "pruned": true
  },
  {
   "id": "2026-12-17_1300_dental-reception-4x5",
@@ -11398,7 +11400,8 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-16 08:53",
-  "reel_rebuilt": "2026-12-16 08:56"
+  "reel_rebuilt": "2026-12-16 08:56",
+  "pruned": true
  },
  {
   "id": "2026-12-17_2130_guest-powder-room-1-",
@@ -12619,5 +12622,194 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-22 08:56"
+ },
+ {
+  "id": "2026-12-24_1300_womens-salon-4x5-mod",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-24 13:00",
+  "title_ar": "صالون نسائي 4×5: كم كرسي يكفي؟",
+  "space_ar": "صالون نسائي 4×5 م",
+  "style_ar": "مودرن منحوت",
+  "palette_ar": "كراميل ذهبي دافئ، كريمي، لمسة نحاسي مطفي",
+  "reel_hook_ar": "صالونك 4×5 يكفي كم كرسي؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Latte",
+    "code": "1393",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#CEB49B"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "STOCKHOLM mirror oak 80",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "round oak mirrors",
+    "sample_color": false,
+    "hex": "#A0522D"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID wall lamp brass",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "wall sconces",
+    "sample_color": false,
+    "hex": "#FFFFFF"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "fix wavy ceiling light cove lines",
+     "correct mirror reflections to match room",
+     "align floor tile joints with perspective",
+     "fix clipping on salon chair base",
+     "correct lighting inconsistencies on right wall lamps"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.45
+    ],
+    "reason": "Visible architectural surfaces with minor geometry and lighting deviations.",
+    "raw": "https://v3b.fal.media/files/b/0ab78dc1/y1jO3thTGq9I_Kn9Tu4kD_VpHubIxK.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-23 11:44"
+ },
+ {
+  "id": "2026-12-24_2130_mens-majlis-4x6-soft",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-24 21:30",
+  "title_ar": "مجلس رجال 4×6: يكفي كم ضيف؟",
+  "space_ar": "مجلس رجال 4×6 م",
+  "style_ar": "إندستريال ناعم",
+  "palette_ar": "فحمي دافئ، بيج رملي، جوز، لمسة كونياك",
+  "reel_hook_ar": "مجلسك 4×6 يكفي كم ضيف؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Deep Soil",
+    "code": "2300",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#5D544C"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Neutra Concrete Grey",
+    "code": "A12GNTRC-LIG.A6X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#BBA891"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA 3-seat sofa beige",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "sofas",
+    "sample_color": false,
+    "hex": "#D2C4AE"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND pendant black/rattan",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "pendant lamp",
+    "sample_color": false,
+    "hex": "#A68B6A"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy window frame on the left",
+     "fix the floating legs on the coffee table",
+     "align the hanging lamp cable with the ceiling mount",
+     "rectify the light logic on the floor lamp base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Visible architectural and furniture geometry errors.",
+    "raw": "https://v3b.fal.media/files/b/0ab78dcd/nbT5_BBJ_FBj18aAntv21_d8DweJSF.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-23 11:46"
  }
 ]
