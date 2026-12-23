@@ -1,23 +1,6 @@
-2026-12-23T11:46:48.659158+03:00
+2026-12-23T20:11:17.891772+03:00
 plan 200 56 rows 2026-12-24 21:30
-skip 2026-12-23 13:00 in 1:17:04.259596 done
-skip 2026-12-23 21:30 in 9:47:04.259596 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["fix wavy ceiling light cove lines", "correct mirror reflections to match room", "align floor tile joints with perspective", "fix clipping on salon chair base", "correct lighting inconsistencies on right wall lamps"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.45], "reason": "Visible architectural surfaces with minor geometry and lighting deviations."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 0.203, "y": 30.0, "hex": "#D2B48C"} -> #CEB49B
-swatch {"x": 44.0, "y": 77.0, "hex": "#D2B48C"} -> #D2B48C
-swatch {"x": 0.884, "y": 33.0, "hex": "#A0522D"} -> #A0522D
-swatch {"x": 0.771, "y": 29.0, "hex": "#FFFFFF"} -> #FFFFFF
-audio 2026-12-24_1300_womens-salon-4x5-mod bed1.m4a 7.8s
-OK 2026-12-24_1300_womens-salon-4x5-mod 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy window frame on the left", "fix the floating legs on the coffee table", "align the hanging lamp cable with the ceiling mount", "rectify the light logic on the floor lamp base"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Visible architectural and furniture geometry errors."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 780, "y": 347, "hex": "#5D544C"} -> #5D544C
-swatch {"x": 891, "y": 936, "hex": "#BBA891"} -> #BBA891
-texture rejected: edge inside the crop {'x': 891, 'y': 936, 'hex': '#BBA891'}
-swatch {"x": 528, "y": 559, "hex": "#D2C4AE"} -> #D2C4AE
-swatch {"x": 508, "y": 206, "hex": "#A68B6A"} -> #A68B6A
-audio 2026-12-24_2130_mens-majlis-4x6-soft bed2.m4a 7.8s
-OK 2026-12-24_2130_mens-majlis-4x6-soft 3 images 
+skip 2026-12-23 21:30 in 1:18:42.664760 done
+skip 2026-12-24 13:00 in 16:48:42.664760 done
+skip 2026-12-24 21:30 in 1 day, 1:18:42.664760 done
+buffer full or no specs
