@@ -1,23 +1,6 @@
-2026-12-24T08:56:14.273437+03:00
+2026-12-24T16:41:10.457918+03:00
 plan 200 58 rows 2026-12-25 21:30
-skip 2026-12-24 13:00 in 4:07:29.456957 done
-skip 2026-12-24 21:30 in 12:37:29.456957 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the leaning shelf unit on the right", "fix the floor lamp pole connecting to the wall sofa area", "correct the warped perspective on the wooden console cabinet doors", "refine the merging plant leaves on the shelving unit"], "inappropriate": false, "item_visible": true, "point": [0.45, 0.35], "reason": "The walls are visible and provide the primary structural backdrop for the interior scene."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 800, "y": 300, "hex": "#F2F0E6"} -> #F2F0E6
-swatch {"x": 900, "y": 950, "hex": "#E5DED0"} -> #E5DED0
-swatch {"x": 250, "y": 650, "hex": "#E3DAC9"} -> #E3DAC9
-swatch {"x": 450, "y": 850, "hex": "#B5A68E"} -> #B5A68E
-audio 2026-12-25_1300_rental-apartment-liv bed3.m4a 11.8s
-OK 2026-12-25_1300_rental-apartment-liv 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the vertical molding lines on the headboard wall", "fix the distorted drawer handles on the left dresser", "adjust the clipping where the curtain meets the floor", "refine the uneven shadows under the nightstands"], "inappropriate": false, "item_visible": true, "point": [0.52, 0.35], "reason": "The central decorative relief panel and the surrounding wall are clearly visible behind the bed headboard."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 320, "y": 335, "hex": "#F2F0E6"} -> #F2F0E6
-swatch {"x": 650, "y": 955, "hex": "#C9B38D"} -> #C9B38D
-texture rejected: edge inside the crop {'x': 650, 'y': 955, 'hex': '#C9B38D'}
-swatch {"x": 790, "y": 355, "hex": "#D2C4AF"} -> #D2C4AF
-swatch {"x": 700, "y": 475, "hex": "#FFFFFF"} -> #FFFFFF
-audio 2026-12-25_2130_bridal-bedroom-4x4-r bed1.m4a 11.8s
-OK 2026-12-25_2130_bridal-bedroom-4x4-r 3 images 
+skip 2026-12-24 21:30 in 4:48:50.281297 done
+skip 2026-12-25 13:00 in 20:18:50.281297 done
+skip 2026-12-25 21:30 in 1 day, 4:48:50.281297 done
+buffer full or no specs
