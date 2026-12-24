@@ -11495,7 +11495,8 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-16 14:55",
-  "reel_rebuilt": "2026-12-16 15:00"
+  "reel_rebuilt": "2026-12-16 15:00",
+  "pruned": true
  },
  {
   "id": "2026-12-18_1300_living-room-4x5-warm",
@@ -11589,7 +11590,8 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-17 08:40",
-  "reel_rebuilt": "2026-12-17 08:53"
+  "reel_rebuilt": "2026-12-17 08:53",
+  "pruned": true
  },
  {
   "id": "2026-12-18_2130_apartment-home-offic",
@@ -11682,7 +11684,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-18_2130_apartment-home-offic_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-17 08:55"
+  "created_riyadh": "2026-12-17 08:55",
+  "pruned": true
  },
  {
   "id": "2026-12-19_1300_abaya-showroom-4x6-s",
@@ -12811,5 +12814,193 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-23 11:46"
+ },
+ {
+  "id": "2026-12-25_1300_rental-apartment-liv",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-25 13:00",
+  "title_ar": "شقة إيجار تتغير بلا تكسير",
+  "space_ar": "صالة شقة إيجار 4×5",
+  "style_ar": "ياباندي دافئ",
+  "palette_ar": "أوف وايت، خشب فاتح، لمسة أخضر زيتوني مكتوم",
+  "reel_hook_ar": "شقة إيجار 4×5: كيف تغيّرها بلا تكسير؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Natural White",
+    "code": "12303",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F2F0E6"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "floor planks",
+    "sample_color": true,
+    "hex": "#E5DED0"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA 3-seat sofa",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "beige sofa",
+    "sample_color": true,
+    "hex": "#E3DAC9"
+   },
+   {
+    "type_ar": "السجاد",
+    "name": "TVERSTED rug beige",
+    "code": "405.608.05",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rug under the seating",
+    "sample_color": true,
+    "hex": "#B5A68E"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the leaning shelf unit on the right",
+     "fix the floor lamp pole connecting to the wall sofa area",
+     "correct the warped perspective on the wooden console cabinet doors",
+     "refine the merging plant leaves on the shelving unit"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.45,
+     0.35
+    ],
+    "reason": "The walls are visible and provide the primary structural backdrop for the interior scene.",
+    "raw": "https://v3b.fal.media/files/b/0ab7ab8b/TlHOklfJbpC2b-Wm8GQTO_4d0ce0bffd904d8894c081b32eb28312.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-24 08:54"
+ },
+ {
+  "id": "2026-12-25_2130_bridal-bedroom-4x4-r",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-25 21:30",
+  "title_ar": "غرفة عروسين برقوقي بلمسة جص",
+  "space_ar": "غرفة عروسين 4×4",
+  "style_ar": "رومانتيك مينيمال",
+  "palette_ar": "برقوقي مكتوم، عاجي، برونزي باهت",
+  "reel_hook_ar": "غرفة عروسين 4×4: تكفي سرير 180 وتسريحة؟",
+  "room": {
+   "w": 4,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Egg White",
+    "code": "1001",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls and relief panel behind the bed",
+    "sample_color": true,
+    "hex": "#F2F0E6"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "floor planks",
+    "sample_color": true,
+    "hex": "#C9B38D"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "Blackout curtain pinch pleat Beige",
+    "code": "A8BL03",
+    "brand": "Sedar Global",
+    "where_ar": "سيدار جلوبال",
+    "locate_en": "window curtains",
+    "sample_color": true,
+    "hex": "#D2C4AF"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STOCKHOLM 2025 table lamp",
+    "code": "905.859.31",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "bedside table lamps",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the vertical molding lines on the headboard wall",
+     "fix the distorted drawer handles on the left dresser",
+     "adjust the clipping where the curtain meets the floor",
+     "refine the uneven shadows under the nightstands"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.52,
+     0.35
+    ],
+    "reason": "The central decorative relief panel and the surrounding wall are clearly visible behind the bed headboard.",
+    "raw": "https://v3b.fal.media/files/b/0ab7ab96/83bqrLbBlNUcAgbvVlnkt_11af621fb8e84e4b960c4f8d90d8bf79.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-24 08:56"
  }
 ]
