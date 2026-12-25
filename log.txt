@@ -1,25 +1,6 @@
-2026-12-25T08:49:07.303784+03:00
+2026-12-25T16:31:58.438570+03:00
 plan 200 60 rows 2026-12-26 21:30
-skip 2026-12-25 13:00 in 4:14:54.471952 done
-skip 2026-12-25 21:30 in 12:44:54.471952 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 6, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy crown molding", "fix the warped curtain rod line", "correct the perspective of the wall art frame", "blend the sofa arm on the right into the wall naturally"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.45], "reason": "Visible architectural waviness and minor perspective alignment errors."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-REPAIR 1 straighten the wavy crown molding; fix the warped curtain rod line; correct the perspective of the wall art frame; blend the sofa arm on the right into the wall naturally -> {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped wall edge inside the blue niche", "correct the floating legs of the side table by the window", "fix the clipping fabric on the right sofa armrest", "align the wavy ceiling molding pattern"], "inappropriate": false, "item_visible": true, "point": [0.45, 0.35], "reason": "General room geometry and primary structural surfaces"}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 515, "y": 331, "hex": "#F2EBE1"} -> #F2EBE1
-swatch {"x": 260, "y": 422, "hex": "#62809A"} -> #62809A
-swatch {"x": 572, "y": 799, "hex": "#DCD0BC"} -> #DCD0BC
-swatch {"x": 383, "y": 522, "hex": "#E4DED1"} -> #E4DED1
-audio 2026-12-26_1300_womens-majlis-4x5-mo bed2.m4a 7.8s
-OK 2026-12-26_1300_womens-majlis-4x5-mo 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped wall edge near the mirror", "fix the slight perspective tilt of the window frame", "resolve the clipping of the sofa base into the floor", "adjust inconsistent shadow directions from the bedside lamps"], "inappropriate": false, "item_visible": true, "point": [0.85, 0.35], "reason": "Textured plaster wall with decorative lighting and mirror"}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 783, "y": 206, "hex": "#8B867E"} -> #8B867E
-swatch {"x": 380, "y": 834, "hex": "#5D4037"} -> #5D4037
-texture rejected: edge inside the crop {'x': 380, 'y': 834, 'hex': '#5D4037'}
-swatch {"x": 577, "y": 302, "hex": "#6D4C41"} -> #6D4C41
-swatch {"x": 546, "y": 122, "hex": "#000000"} -> #000000
-audio 2026-12-26_2130_studio-apartment-5x6 bed3.m4a 7.8s
-OK 2026-12-26_2130_studio-apartment-5x6 3 images 
+skip 2026-12-25 21:30 in 4:58:02.485790 done
+skip 2026-12-26 13:00 in 20:28:02.485790 done
+skip 2026-12-26 21:30 in 1 day, 4:58:02.485790 done
+buffer full or no specs
