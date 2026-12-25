@@ -11778,7 +11778,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_1300_abaya-showroom-4x6-s_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-18 08:04"
+  "created_riyadh": "2026-12-18 08:04",
+  "pruned": true
  },
  {
   "id": "2026-12-19_2130_apartment-kids-room-",
@@ -11871,7 +11872,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-19_2130_apartment-kids-room-_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-18 08:05"
+  "created_riyadh": "2026-12-18 08:05",
+  "pruned": true
  },
  {
   "id": "2026-12-20_1300_dining-room-3-5x4-sc",
@@ -13002,5 +13004,193 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-24 08:56"
+ },
+ {
+  "id": "2026-12-26_1300_womens-majlis-4x5-mo",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-26 13:00",
+  "title_ar": "مجلس نساء 4×5: كم ضيفة تكفي؟",
+  "space_ar": "مجلس نساء 4×5",
+  "style_ar": "نجدي عصري",
+  "palette_ar": "عاجي دافئ، أزرق مغبر، خشب أثل",
+  "reel_hook_ar": "مجلسك 4×5 يكفي كم ضيفة؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية",
+    "name": "White Comfort",
+    "code": "8395",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "main walls",
+    "sample_color": true,
+    "hex": "#F2EBE1"
+   },
+   {
+    "type_ar": "لون الإبراز",
+    "name": "Deco Blue",
+    "code": "4477",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "recessed niche panel on the west wall",
+    "sample_color": true,
+    "hex": "#62809A"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#DCD0BC"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "VIMLE كنبة 3 مقاعد بيج",
+    "code": "694.013.35",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "beige sofas",
+    "sample_color": true,
+    "hex": "#E4DED1"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped wall edge inside the blue niche",
+     "correct the floating legs of the side table by the window",
+     "fix the clipping fabric on the right sofa armrest",
+     "align the wavy ceiling molding pattern"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.45,
+     0.35
+    ],
+    "reason": "General room geometry and primary structural surfaces",
+    "raw": "https://v3b.fal.media/files/b/0ab7cd21/osscTQ0Chp-YQ54bpPWTa_176e26290bfe4948894bde7eb3a9e969.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-25 08:47"
+ },
+ {
+  "id": "2026-12-26_2130_studio-apartment-5x6",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-26 21:30",
+  "title_ar": "استوديو 30 م²: تنام وتستقبل؟",
+  "space_ar": "استوديو 30 م²",
+  "style_ar": "مودرن ميديفال مخفّف",
+  "palette_ar": "رمادي حجري دافئ، جوز داكن، لمسة خردلي ترابي",
+  "reel_hook_ar": "استوديو 30 متر… تنام فيه وتستقبل؟",
+  "room": {
+   "w": 5,
+   "l": 6,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية",
+    "name": "Pebblestone",
+    "code": "1877",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#8B867E"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Kyoto Brown",
+    "code": "A45RKYOT-BRN.M0X0R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#5D4037"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "ستارة بليسيه بنية",
+    "code": "CBL702-12-C",
+    "brand": "Sedar Global",
+    "where_ar": "سدر جلوبال",
+    "locate_en": "window curtains",
+    "sample_color": true,
+    "hex": "#6D4C41"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "KAPPELAND/HAVSDJUP أسود/روطان",
+    "code": "496.040.51",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "pendant lamp over the coffee table",
+    "sample_color": false,
+    "hex": "#000000"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped wall edge near the mirror",
+     "fix the slight perspective tilt of the window frame",
+     "resolve the clipping of the sofa base into the floor",
+     "adjust inconsistent shadow directions from the bedside lamps"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.85,
+     0.35
+    ],
+    "reason": "Textured plaster wall with decorative lighting and mirror",
+    "raw": "https://v3b.fal.media/files/b/0ab7cd2c/BGz-j43-tCadbSWjJoOkw_24c3df9bcb374a439ecfb212a375b18b.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-25 08:49"
  }
 ]
