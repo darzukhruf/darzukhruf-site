@@ -11966,7 +11966,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_1300_dining-room-3-5x4-sc_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-19 07:56"
+  "created_riyadh": "2026-12-19 07:56",
+  "pruned": true
  },
  {
   "id": "2026-12-20_2130_master-bedroom-4x4-w",
@@ -12059,7 +12060,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-20_2130_master-bedroom-4x4-w_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-19 07:58"
+  "created_riyadh": "2026-12-19 07:58",
+  "pruned": true
  },
  {
   "id": "2026-12-21_1300_family-cafe-4x5-cont",
@@ -13192,5 +13194,193 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-25 08:49"
+ },
+ {
+  "id": "2026-12-27_1300_guest-bathroom-1-8x2",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-27 13:00",
+  "title_ar": "دورة ضيوف صغيرة بترافرتين",
+  "space_ar": "دورة مياه ضيوف 1.8×2.4",
+  "style_ar": "مودرن ناعم بترافرتين",
+  "palette_ar": "ترافرتين رملي، عاجي، لمسة جوز",
+  "reel_hook_ar": "نزل الراتب؟ وش يوسّع دورة ضيوفك؟",
+  "room": {
+   "w": 1.8,
+   "l": 2.4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Sandbeige",
+    "code": "1939",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن الرياض",
+    "locate_en": "upper walls",
+    "sample_color": true,
+    "hex": "#B5A48F"
+   },
+   {
+    "type_ar": "الجدران والأرضية",
+    "name": "Travertine Crosscut Osso Light Beige",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "travertine stone walls and floor",
+    "sample_color": true,
+    "hex": "#D2C4B2"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "DVÄRGSYREN mirror oak veneer",
+    "code": "305.915.91",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "oak framed mirror above the vanity",
+    "sample_color": false,
+    "hex": "#8E7457"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID wall lamp",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "wall lamp beside the mirror",
+    "sample_color": false,
+    "hex": "#F2EBDC"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "correct the warped perspective of the window frame",
+     "fix the faucet reflection in the mirror which does not align with the object",
+     "smooth the inconsistent texture on the floating toilet basin",
+     "adjust the shadow direction of the wooden stool"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.2
+    ],
+    "reason": "minor perspective and reflection errors",
+    "raw": "https://v3b.fal.media/files/b/0ab7eeb9/CH1pSoV3tfEwvJ3tzgUHO_491a64efc5ab472bb2aebd658e8f0fb4.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-26 08:40"
+ },
+ {
+  "id": "2026-12-27_2130_winter-annex-4x5-con",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-27 21:30",
+  "title_ar": "ملحق شتوي بروح مراكشية",
+  "space_ar": "ملحق/حوش مغطى 4×5",
+  "style_ar": "مراكشي معاصر",
+  "palette_ar": "طيني مكتوم، أبيض جيري، لمسة نيلي",
+  "reel_hook_ar": "ملحقك 4×5 يكفي كم ضيف بالشتاء؟",
+  "room": {
+   "w": 4,
+   "l": 5,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Rustic Terracotta",
+    "code": "2771",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن الرياض",
+    "locate_en": "fireplace feature wall",
+    "sample_color": true,
+    "hex": "#B55D3F"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Rhode Island Beige",
+    "code": "A12GRDIL-BEE.M0X5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#D2C4B3"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "EKHOLMA 3-seat sofa beige",
+    "code": "795.355.94",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "beige sofas",
+    "sample_color": false,
+    "hex": "#E5DCD0"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV rattan pendant",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": false,
+    "hex": "#D2B48C"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the terracotta fireplace feature",
+     "fix the floating lantern on the right side of the hearth",
+     "correct the perspective of the books on the coffee table",
+     "refine the warped texture on the wicker armchair base"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.26,
+     0.28
+    ],
+    "reason": "Terracotta fireplace wall with arched niches and integrated hearth.",
+    "raw": "https://v3b.fal.media/files/b/0ab7eec4/-KMmQCahxOfi-kVwZqLSv_7669e413d4264a6589357995e1142734.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-26 08:42"
  }
 ]
