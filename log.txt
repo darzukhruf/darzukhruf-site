@@ -1,22 +1,6 @@
-2026-12-26T08:42:28.345209+03:00
+2026-12-26T15:50:02.227477+03:00
 plan 200 62 rows 2026-12-27 21:30
-skip 2026-12-26 13:00 in 4:20:55.911427 done
-skip 2026-12-26 21:30 in 12:50:55.911427 done
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["correct the warped perspective of the window frame", "fix the faucet reflection in the mirror which does not align with the object", "smooth the inconsistent texture on the floating toilet basin", "adjust the shadow direction of the wooden stool"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.2], "reason": "minor perspective and reflection errors"}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 0.46, "y": 200, "hex": "#B5A48F"} -> #B5A48F
-swatch {"x": 0.58, "y": 580, "hex": "#D2C4B2"} -> #D2C4B2
-swatch {"x": 0.19, "y": 240, "hex": "#94653D"} -> #8E7457
-swatch {"x": 0.25, "y": 140, "hex": "#F2EBDC"} -> #F2EBDC
-audio 2026-12-27_1300_guest-bathroom-1-8x2 bed1.m4a 11.8s
-OK 2026-12-27_1300_guest-bathroom-1-8x2 3 images 
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the terracotta fireplace feature", "fix the floating lantern on the right side of the hearth", "correct the perspective of the books on the coffee table", "refine the warped texture on the wicker armchair base"], "inappropriate": false, "item_visible": true, "point": [0.26, 0.28], "reason": "Terracotta fireplace wall with arched niches and integrated hearth."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 262, "y": 238, "hex": "#B55D3F"} -> #B55D3F
-swatch {"x": 895, "y": 956, "hex": "#D2C4B3"} -> #D2C4B3
-swatch {"x": 630, "y": 570, "hex": "#E5DCD0"} -> #E5DCD0
-swatch {"x": 457, "y": 160, "hex": "#D2B48C"} -> #D2B48C
-audio 2026-12-27_2130_winter-annex-4x5-con bed2.m4a 11.8s
-OK 2026-12-27_2130_winter-annex-4x5-con 3 images 
+skip 2026-12-26 21:30 in 5:39:58.516637 done
+skip 2026-12-27 13:00 in 21:09:58.516637 done
+skip 2026-12-27 21:30 in 1 day, 5:39:58.516637 done
+buffer full or no specs
