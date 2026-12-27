@@ -206,11 +206,14 @@ def hero_html(photo_bytes):
 <div class='br'>{STAR.format(s=28, c=S)}<span>دار زخرف</span></div></body></html>"""
 
 
-def end_card_html(ask_size=False):
+def end_card_html(ask_size=False, ask_ref=False):
     """Last reel frame (E-22): one call to action = the short link /149 (same as the caption, measurable; CEO 08-12) — TikTok viewers rarely read captions."""
     # E-63 (CEO 21-12): the video itself asks for the comment the caption asks for (one call to action)
     mid = ("""<div class='q'>كم مقاس غرفتك؟</div><div class='s'>اكتبه في التعليقات، مثل:</div><div class='n'>4×5</div>
 <div class='s'>وأكثر مقاس يتكرر نصمّمه لكم الأسبوع الجاي</div>""" if ask_size else
+           # cref (CEO 27-12, T-20261227-02): TikTok has no clickable link, so the last frame asks for the same DM the caption asks for
+           """<div class='q'>شفت تصميم عاجبك؟</div><div class='s'>أرسل لنا صورته ومقاس غرفتك</div><div class='n' style='font-size:76px;letter-spacing:0;direction:rtl'>هنا بالخاص</div>
+<div class='s'>ونصمم لك بنفس الروح على مقاسك</div>""" if ask_ref else
            """<div class='q'>تبي تصميم مثل هذا لمساحتك؟</div>
 <div class='s'>ابدأ بـ 149 ريال — اكتب في المتصفح:</div><div class='n' style='font-size:58px;padding:30px 48px;letter-spacing:0'>darzukhruf.netlify.app/149</div>""")
     return f"""<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>{FONT_CSS}<style>

@@ -352,6 +352,10 @@ def asks_size(ident):
     """E-63 (CEO 21-12): 21:30 TikTok slots 21-27 Dec 2026 end on "write your room size in the comments"; every other reel keeps /149."""
     return "2026-12-21" <= str(ident)[:10] <= "2026-12-27" and str(ident)[10:15] == "_2130"
 
+def asks_ref(ident):
+    """cref (CEO 27-12, T-20261227-02): from the 2026-12-28 slots every reel ends on "send us the design you liked + your room size in DM" (same CTA as the caption)."""
+    return str(ident)[:10] >= "2026-12-28"
+
 def reel_reveal(ident):
     """E-35 (CEO 16-11): from slots dated 2026-11-23 (after E-29 ends) the reel opens on the 2D plan with the hook,
     then reveals the photo (circle-open transition), then board and end card. Earlier slots keep the old order.
@@ -472,7 +476,7 @@ def single_reel(page, ident, files, hook):
         frames.append(os.path.join(OUT, rv))
     if reveal and len(frames) == 3: frames = [frames[2], frames[0], frames[1]]  # E-35: plan -> photo -> board
     try:  # E-22: WhatsApp end card as the last reel frame (never blocks the reel if it fails)
-        ec = os.path.join(OUT, f"gen/{ident}_rend.jpg"); shoot(page, end_card_html(asks_size(ident)), ec, 1080, 1920); frames.append(ec)
+        ec = os.path.join(OUT, f"gen/{ident}_rend.jpg"); shoot(page, end_card_html(asks_size(ident), asks_ref(ident)), ec, 1080, 1920); frames.append(ec)
     except Exception as ex: log("end card failed", ex)
     reel = f"gen/{ident}_reel.mp4"
     rsec = reel_sec(ident)
