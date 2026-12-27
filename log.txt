@@ -1,11 +1,6 @@
-2026-12-27T08:53:21.559985+03:00
-audio 2026-12-28_1300_perfume-incense-shop bed3.m4a 7.8s
-reel rebuilt 2026-12-28_1300_perfume-incense-shop
-audio 2026-12-28_2130_kids-room-3x4-organi bed1.m4a 7.8s
-reel rebuilt 2026-12-28_2130_kids-room-3x4-organi
+2026-12-27T16:00:25.274324+03:00
 plan 200 64 rows 2026-12-28 21:30
-skip 2026-12-27 13:00 in 4:06:38.961841 done
-skip 2026-12-27 21:30 in 12:36:38.961841 done
-skip 2026-12-28 13:00 in 1 day, 4:06:38.961841 done
-skip 2026-12-28 21:30 in 1 day, 12:36:38.961841 done
+skip 2026-12-27 21:30 in 5:29:35.345185 done
+skip 2026-12-28 13:00 in 20:59:35.345185 done
+skip 2026-12-28 21:30 in 1 day, 5:29:35.345185 done
 buffer full or no specs
