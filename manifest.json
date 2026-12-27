@@ -13382,5 +13382,193 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-26 08:42"
+ },
+ {
+  "id": "2026-12-28_1300_perfume-incense-shop",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2026-12-28 13:00",
+  "title_ar": "معرض عطور وبخور بدفء زمردي",
+  "space_ar": "معرض عطور وبخور 3×4",
+  "style_ar": "نيوكلاسيك هادئ",
+  "palette_ar": "زمردي مغبّر، عاجي، ذهبي باهت",
+  "reel_hook_ar": "محلك 3×4؟ شوف كيف يكفي عطورك",
+  "room": {
+   "w": 3,
+   "l": 4,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Antique Green",
+    "code": "7629",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#5A725D"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Royal Beige",
+    "code": "A99GRYAL#OWL.MVX5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "floor tiles",
+    "sample_color": true,
+    "hex": "#CFC9BD"
+   },
+   {
+    "type_ar": "سطح الكاونتر",
+    "name": "Calacatta Imperiale",
+    "code": "",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "cashier counter top",
+    "sample_color": true,
+    "hex": "#E0E0E0"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID wall lamp",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "wall lamps",
+    "sample_color": true,
+    "hex": "#F5F5F0"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the warped wall moldings",
+     "fix the floating smoke effect above the table",
+     "correct the distorted perfume bottle shapes on the back shelves",
+     "resolve the merging objects on the left display unit"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "Green painted walls with decorative molding and integrated shelving.",
+    "raw": "https://v3b.fal.media/files/b/0ab81041/VB46CLLKVVIjHHhw_bPGA_9776efdaef9749a78bde4abdf14fc321.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-27 08:31"
+ },
+ {
+  "id": "2026-12-28_2130_kids-room-3x4-organi",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-28 21:30",
+  "title_ar": "غرفة أطفال 3×4 تكفي لكم؟",
+  "space_ar": "غرفة أطفال 3×4",
+  "style_ar": "عضوي لعبي هادئ",
+  "palette_ar": "خوخي باهت، أخضر نعناعي رمادي، خشب فاتح",
+  "reel_hook_ar": "غرفة أطفال 3×4... تكفي لكم؟",
+  "room": {
+   "w": 3,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Loving Beige",
+    "code": "12293",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوها",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F5E6DA"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "متجر راك سيراميكس",
+    "locate_en": "wood floor",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "DYTÅG cushion cover",
+    "code": "705.541.29",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "bed cushion and bedding",
+    "sample_color": true,
+    "hex": "#8F9779"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV pendant lamp",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "rattan pendant lamp",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten slightly wavy lines on the bookshelf frame",
+     "fix illogical shadow direction under the desk chair",
+     "correct texture smearing on the far wall corner",
+     "refine merging of the blanket and bed frame"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.5,
+     0.3
+    ],
+    "reason": "General evaluation of the room's perimeter walls and vertical alignment.",
+    "raw": "https://v3b.fal.media/files/b/0ab8104b/zmPBBADm8KsER8YNbAjpS_e5d775006caa412b804fe15a989249fd.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-27 08:33"
  }
 ]

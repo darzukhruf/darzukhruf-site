@@ -1,5 +1,22 @@
-2026-12-27T02:33:12.492943+03:00
-plan 200 62 rows 2026-12-27 21:30
-skip 2026-12-27 13:00 in 10:26:48.055535 done
-skip 2026-12-27 21:30 in 18:56:48.055535 done
-buffer full or no specs
+2026-12-27T08:33:00.082867+03:00
+plan 200 64 rows 2026-12-28 21:30
+skip 2026-12-27 13:00 in 4:30:27.077755 done
+skip 2026-12-27 21:30 in 13:00:27.077755 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the warped wall moldings", "fix the floating smoke effect above the table", "correct the distorted perfume bottle shapes on the back shelves", "resolve the merging objects on the left display unit"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "Green painted walls with decorative molding and integrated shelving."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 500, "y": 50, "hex": "#5A725D"} -> #5A725D
+swatch {"x": 350, "y": 850, "hex": "#CFC9BD"} -> #CFC9BD
+swatch {"x": 850, "y": 680, "hex": "#E0E0E0"} -> #E0E0E0
+swatch {"x": 165, "y": 200, "hex": "#F5F5F0"} -> #F5F5F0
+audio 2026-12-28_1300_perfume-incense-shop bed3.m4a 7.8s
+OK 2026-12-28_1300_perfume-incense-shop 3 images 
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten slightly wavy lines on the bookshelf frame", "fix illogical shadow direction under the desk chair", "correct texture smearing on the far wall corner", "refine merging of the blanket and bed frame"], "inappropriate": false, "item_visible": true, "point": [0.5, 0.3], "reason": "General evaluation of the room's perimeter walls and vertical alignment."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 220, "y": 450, "hex": "#F5E6DA"} -> #F5E6DA
+swatch {"x": 850, "y": 950, "hex": "#D2B48C"} -> #D2B48C
+swatch {"x": 250, "y": 630, "hex": "#8F9779"} -> #8F9779
+swatch {"x": 480, "y": 120, "hex": "#D2B48C"} -> #D2B48C
+audio 2026-12-28_2130_kids-room-3x4-organi bed1.m4a 7.8s
+OK 2026-12-28_2130_kids-room-3x4-organi 3 images 
