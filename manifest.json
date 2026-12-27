@@ -13476,7 +13476,7 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-27 08:31",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-27 08:53"
  },
  {
   "id": "2026-12-28_2130_kids-room-3x4-organi",
@@ -13571,6 +13571,6 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-27 08:33",
-  "rebuild_reel": true
+  "reel_rebuilt": "2026-12-27 08:53"
  }
 ]
