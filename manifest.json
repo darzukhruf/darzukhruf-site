@@ -13475,7 +13475,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_1300_perfume-incense-shop_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-27 08:31"
+  "created_riyadh": "2026-12-27 08:31",
+  "rebuild_reel": true
  },
  {
   "id": "2026-12-28_2130_kids-room-3x4-organi",
@@ -13569,6 +13570,7 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-28_2130_kids-room-3x4-organi_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-27 08:33"
+  "created_riyadh": "2026-12-27 08:33",
+  "rebuild_reel": true
  }
 ]
