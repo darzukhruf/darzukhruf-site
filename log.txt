@@ -1,5 +1,13 @@
-2026-12-28T02:41:54.598040+03:00
-plan 200 64 rows 2026-12-28 21:30
-skip 2026-12-28 13:00 in 10:18:06.381930 done
-skip 2026-12-28 21:30 in 18:48:06.381930 done
-buffer full or no specs
+2026-12-28T09:00:16.496523+03:00
+plan 200 65 rows 2026-12-29 21:30
+skip 2026-12-28 13:00 in 4:01:27.515788 done
+skip 2026-12-28 21:30 in 12:31:27.515788 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the slightly wavy vertical line of the closet doors", "fix the blurred texture on the artwork frame", "correct the perspective of the bedside lamp on the right", "blend the base of the plant pot more naturally into the floor shadow"], "inappropriate": false, "item_visible": true, "point": [0.35, 0.22], "reason": "Visible wall surface behind the bed headboard and artwork."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 374, "y": 204, "hex": "#b8a48b"} -> #B8A48B
+swatch {"x": 831, "y": 700, "hex": "#9d8161"} -> #9D8161
+swatch {"x": 572, "y": 341, "hex": "#e5ddd0"} -> #E5DDD0
+swatch {"x": 52, "y": 297, "hex": "#dfd1bb"} -> #DFD1BB
+audio 2026-12-29_2130_master-bedroom-4x4-b bed3.m4a 11.8s
+OK 2026-12-29_2130_master-bedroom-4x4-b 3 images 

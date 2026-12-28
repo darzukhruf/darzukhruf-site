@@ -12155,7 +12155,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-21_1300_family-cafe-4x5-cont_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-20 10:56"
+  "created_riyadh": "2026-12-20 10:56",
+  "pruned": true
  },
  {
   "id": "2026-12-21_2130_living-room-4x5-mode",
@@ -12249,7 +12250,8 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-20 10:58",
-  "reel_rebuilt": "2026-12-21 14:52"
+  "reel_rebuilt": "2026-12-21 14:52",
+  "pruned": true
  },
  {
   "id": "2026-12-22_1300_dates-sweets-shop-3x",
@@ -12344,7 +12346,8 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-21 08:17",
-  "reel_rebuilt": "2026-12-21 08:53"
+  "reel_rebuilt": "2026-12-21 08:53",
+  "pruned": true
  },
  {
   "id": "2026-12-22_2130_walk-in-closet-2-5x3",
@@ -12439,7 +12442,8 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-21 08:19",
-  "reel_rebuilt": "2026-12-21 14:52"
+  "reel_rebuilt": "2026-12-21 14:52",
+  "pruned": true
  },
  {
   "id": "2026-12-23_1300_apartment-entrance-f",
@@ -13572,5 +13576,99 @@
   "reel_order": "normal",
   "created_riyadh": "2026-12-27 08:33",
   "reel_rebuilt": "2026-12-27 08:53"
+ },
+ {
+  "id": "2026-12-29_2130_master-bedroom-4x4-b",
+  "format": "single",
+  "category": "residential",
+  "slot": "2026-12-29 21:30",
+  "title_ar": "غرفة نوم رئيسية بروح فندقية",
+  "space_ar": "غرفة نوم رئيسية 4×4",
+  "style_ar": "بوتيك فندقي دافئ",
+  "palette_ar": "موكا دافئ، كريمي، بلوط داكن، كتان عاجي",
+  "reel_hook_ar": "غرفة نوم 4×4: تكفي سرير 200 وخزانة؟",
+  "room": {
+   "w": 4,
+   "l": 4,
+   "h": 2.8
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Latte",
+    "code": "1393",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن وموزعوه",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#B8A48B"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "floor planks",
+    "sample_color": true,
+    "hex": "#9D8161"
+   },
+   {
+    "type_ar": "الستارة",
+    "name": "SILVERLÖNN sheer beige",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "sheer curtains on the window",
+    "sample_color": true,
+    "hex": "#E5DDD0"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "ÅRSTID wall lamp",
+    "code": "203.303.25",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "wall sconces beside the bed",
+    "sample_color": false,
+    "hex": "#DFD1BB"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the slightly wavy vertical line of the closet doors",
+     "fix the blurred texture on the artwork frame",
+     "correct the perspective of the bedside lamp on the right",
+     "blend the base of the plant pot more naturally into the floor shadow"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.35,
+     0.22
+    ],
+    "reason": "Visible wall surface behind the bed headboard and artwork.",
+    "raw": "https://v3b.fal.media/files/b/0ab832af/V-wtO67W5gzyqHLu4qaE__22dcfe614889476ca97e877a3ae20ae3.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-29_2130_master-bedroom-4x4-b_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-28 09:00"
  }
 ]
