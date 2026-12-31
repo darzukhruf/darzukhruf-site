@@ -41,11 +41,10 @@ main{padding-bottom:70px}footer{padding:0 0 32px;font-size:13px;color:var(--mute
 <section><h2>ليش ملف مو صورة؟</h2><p>الصورة الحلوة سهلة. اللي يخلّي المقاول ينفّذ بدون اجتهاد: مخطط بالمقاسات، كميات، قائمة مشتريات بمصادر محلية، وملاحظات للمقاول — وهذا اللي تستلمه.</p></section>
 <div class="price"><h2 style="margin-top:0">جاهز لمساحتك؟</h2><p>ابدأ بخطوة صغيرة: «البداية السريعة» <b>149 ريال</b> (لوحة ألوان + توزيع 2D خلال 48 ساعة، وتنخصم كاملة من أي باقة خلال 14 يوم)، أو شوف <a href="packages.html">الباقات الكاملة</a> و<a href="how.html">كيف نشتغل</a>.</p><p><b>ملفك خلال 5 أيام عمل من استلام الاستبيان + تعديلين.</b></p><a class="btn" href="https://wa.me/966578771717?text=%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D9%84%20%D9%88%D8%A3%D8%A8%D9%8A%20%D9%85%D9%84%D9%81%20%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%AA%D9%8A">أرسل مقاساتك على واتساب</a></div>
 <nav class="more"><a href="how.html">كيف نشتغل</a><a href="packages.html">الباقات</a><a href="majlis.html">تصميم مجلس</a><a href="white-friday.html">قبل لا تشتري أثاث</a></nav>
-<p id="dec-offer" hidden style="background:#14332E;color:#fff;border-radius:12px;padding:12px 14px;margin:24px 0 0;line-height:1.7"><b>عرض ديسمبر:</b> غرفتك كاملة 790 بدل 990، والمجلس مع الصالة 1,990 بدل 2,490 — لأي طلب قبل 31 ديسمبر (<span id="dec-left"></span>). وتبدأ بـ 149 وتنخصم كاملة خلال 14 يوم.</p>
-<script>(function(){try{var e=new Date("2026-12-31T23:59:00+03:00").getTime(),n=Date.now();if(n>e)return;var d=Math.ceil((e-n)/864e5);document.getElementById("dec-left").textContent=d>1?"باقي "+d+" يوم":"باقي يوم واحد";document.getElementById("dec-offer").hidden=false}catch(x){}})();</script>
 <section id="start149" style="background:#FCF9F3;border:1px solid #E6DFD2;border-radius:14px;padding:18px 16px;margin:24px 0">
 <h2 style="margin-top:0">ابدأ بـ 149 ريال: اترك رقمك ونتواصل معك</h2>
 <p>البداية السريعة 149: لوحة ألوان بأكوادها + توزيع 2D بالمقاسات خلال 48 ساعة، وتنخصم كاملة من أي باقة خلال 14 يوم. <b>وإذا ما ناسبتك اللوحة، نرجّع لك الـ149 كاملة.</b></p>
+<p><b>اطلب قبل 25/01 وملفك يوصلك قبل رمضان.</b></p>
 <style>.cmp149{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:14px;line-height:1.5;background:#FCF9F3}
 .cmp149 th,.cmp149 td{border:1px solid #E3D8C6;padding:6px 8px;text-align:center}
 .cmp149 th{background:#ECE3D4;color:#14332E}.cmp149 tbody th{background:none;text-align:right;font-weight:400}
@@ -76,7 +75,7 @@ main{padding-bottom:70px}footer{padding:0 0 32px;font-size:13px;color:var(--mute
 </section>
 <script>
 (function(){var f=document.getElementById('q149');if(!f)return;var s=document.getElementById('q149-src'),e=document.getElementById('q149-err'),b=document.getElementById('q149-btn');
-try{var q=new URLSearchParams(location.search),u=q.get('utm_source')||'';if(u)s.value=(s.value+'/'+u+(q.get('utm_content')?'/'+q.get('utm_content'):'')).slice(0,60);var l=u.toLowerCase();if(l==='ig'||l==='instagram'||q.get('utm_content')==='link_in_bio')s.value='149-ig';}catch(x){}
+try{var q=new URLSearchParams(location.search),u=q.get('utm_source')||'';if(u)s.value=(s.value+'/'+u+(q.get('utm_content')?'/'+q.get('utm_content'):'')+(q.get('utm_campaign')?'/'+q.get('utm_campaign'):'')).slice(0,60);var l=u.toLowerCase();if(l==='ig'||l==='instagram'||q.get('utm_content')==='link_in_bio')s.value='149-ig';}catch(x){}
 f.addEventListener('submit',function(ev){ev.preventDefault();e.hidden=true;if(!f.checkValidity()){var bad=f.querySelector(':invalid');e.textContent=bad&&bad.name==='consent'?'فعّل الموافقة على التواصل عبر واتساب عشان نقدر نرد عليك.':'كمّل الاسم ورقم الجوال ونوع المساحة.';e.hidden=false;if(bad)bad.focus();return;}
 b.disabled=true;b.textContent='جارٍ الإرسال…';var fd=new FormData(f),done=function(){var m='السلام عليكم، طلبت البداية السريعة 149 من موقع دار زخرف:\nالاسم: '+(fd.get('name')||'')+'\nالمساحة: '+(fd.get('space')||'')+(fd.get('notes')?'\nالمقاس/ملاحظة: '+fd.get('notes'):'');document.getElementById('q149-wa').href='https://wa.me/966578771717?text='+encodeURIComponent(m);f.hidden=true;var d=document.getElementById('q149-done');d.hidden=false;d.focus();};
 var gh=/\.github\.io$/.test(location.hostname),live=gh||/netlify\.app$|darzukhruf\.com$/.test(location.hostname);if(!live){done();return;}
