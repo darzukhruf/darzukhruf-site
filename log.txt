@@ -1,12 +1,4 @@
-2026-12-31T08:53:35.793932+03:00
+2026-12-31T15:08:48.011591+03:00
 plan 200 66 rows 2027-01-01 21:30
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy lines on the recessed ceiling light cove", "fix the clipping where the floor lamp base meets the back sofa", "correct the perspective of the window frame on the right", "align the texture on the side of the console unit"], "inappropriate": false, "item_visible": true, "point": [0.25, 0.3], "reason": "The walls are visible and serve as the backdrop for the primary artwork."}
-vision ok openrouter/router/vision google/gemini-3-flash-preview
-swatch {"x": 0.8, "y": 0.4, "hex": "#F5F5DC"} -> #F5F5DC
-swatch {"x": 0.5, "y": 0.95, "hex": "#C2B280"} -> #C2B280
-texture rejected: edge inside the crop {'x': 0.5, 'y': 0.95, 'hex': '#C2B280'}
-swatch {"x": 0.3, "y": 0.7, "hex": "#D2B48C"} -> #D2B48C
-swatch {"x": 0.59, "y": 0.71, "hex": "#2F4F4F"} -> #2F4F4F
-audio 2027-01-01_2130_mens-majlis-4x6-warm bed1.m4a 11.8s
-OK 2027-01-01_2130_mens-majlis-4x6-warm 3 images 
+skip 2027-01-01 21:30 in 1 day, 6:21:12.677177 done
+buffer full or no specs
