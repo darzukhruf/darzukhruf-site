@@ -12537,7 +12537,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_1300_apartment-entrance-f_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-22 08:54"
+  "created_riyadh": "2026-12-22 08:54",
+  "pruned": true
  },
  {
   "id": "2026-12-23_2130_annex-family-sitting",
@@ -12632,7 +12633,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-23_2130_annex-family-sitting_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-22 08:56"
+  "created_riyadh": "2026-12-22 08:56",
+  "pruned": true
  },
  {
   "id": "2026-12-24_1300_womens-salon-4x5-mod",
@@ -12727,7 +12729,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_1300_womens-salon-4x5-mod_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-23 11:44"
+  "created_riyadh": "2026-12-23 11:44",
+  "pruned": true
  },
  {
   "id": "2026-12-24_2130_mens-majlis-4x6-soft",
@@ -12821,7 +12824,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-24_2130_mens-majlis-4x6-soft_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-23 11:46"
+  "created_riyadh": "2026-12-23 11:46",
+  "pruned": true
  },
  {
   "id": "2026-12-25_1300_rental-apartment-liv",
@@ -13670,5 +13674,99 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-28 09:00"
+ },
+ {
+  "id": "2027-01-01_2130_mens-majlis-4x6-warm",
+  "format": "single",
+  "category": "residential",
+  "slot": "2027-01-01 21:30",
+  "title_ar": "مجلس رجال 4×6 يكفي كم؟",
+  "space_ar": "مجلس رجال 4×6",
+  "style_ar": "ياباندي دافئ",
+  "palette_ar": "عاجي، بلوط رمادي فاتح، أنثراسايت مطفي",
+  "reel_hook_ar": "مجلسك 4×6 يكفي كم ضيف؟",
+  "room": {
+   "w": 4,
+   "l": 6,
+   "h": 3
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Natural White",
+    "code": "12303",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن في الرياض وجدة",
+    "locate_en": "walls",
+    "sample_color": true,
+    "hex": "#F5F5DC"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Hard Wood Ivory",
+    "code": "A99GZHRD#IV0.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "floor planks",
+    "sample_color": true,
+    "hex": "#C2B280"
+   },
+   {
+    "type_ar": "الكنب",
+    "name": "VIMLE 3-seat sofa beige",
+    "code": "694.013.35",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "beige sofa on the west wall",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "قطعة مختارة",
+    "name": "FRÖTORP coffee table",
+    "code": "",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "round anthracite coffee table",
+    "sample_color": true,
+    "hex": "#2F4F4F"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy lines on the recessed ceiling light cove",
+     "fix the clipping where the floor lamp base meets the back sofa",
+     "correct the perspective of the window frame on the right",
+     "align the texture on the side of the console unit"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.25,
+     0.3
+    ],
+    "reason": "The walls are visible and serve as the backdrop for the primary artwork.",
+    "raw": "https://v3b.fal.media/files/b/0ab897c6/qI7t1yPZTwl2UkKzsckb7_d811b8b8dd554438884e3efbe5ca7581.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-01_2130_mens-majlis-4x6-warm_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2026-12-31 08:53"
  }
 ]
