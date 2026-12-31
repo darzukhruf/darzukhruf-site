@@ -76,10 +76,11 @@ button{font:inherit;font-weight:600;background:var(--gold);color:var(--on-gold);
     <p class="hint">لو أكثر من مساحة، اكتب مقاسات كل وحدة في الملاحظات.</p>
     <div class="fields">
       <div class="field full"><label for="b-space">نوع المساحة</label>
-        <select id="b-space" name="space" required><option value="">اختر</option><option>مجلس رجال</option><option>مجلس نساء</option><option>صالة معيشة</option><option>غرفة نوم رئيسية</option><option>غرفة أطفال أو مراهقين</option><option>مطبخ</option><option>غرفة طعام</option><option>مدخل</option><option>ملحق أو حوش</option><option>دورة مياه ضيوف</option><option>غرفة ملابس</option><option>مكتب منزلي</option><option>شقة كاملة</option><option>فيلا كاملة</option><option>كافيه</option><option>صالون نسائي</option><option>عيادة</option><option>مكتب أو شركة</option><option>محل أو معرض</option><option>أخرى</option></select></div>
+        <select id="b-space" name="space" required><option value="">اختر</option><option>مجلس رجال</option><option>مجلس نساء</option><option>صالة معيشة</option><option>غرفة نوم رئيسية</option><option>غرفة أطفال أو مراهقين</option><option>مطبخ</option><option>غرفة طعام</option><option>مدخل</option><option>ملحق أو حوش</option><option>غرفة ألعاب أو جيمنج</option><option>دورة مياه ضيوف</option><option>غرفة ملابس</option><option>مكتب منزلي</option><option>شقة كاملة</option><option>فيلا كاملة</option><option>كافيه</option><option>صالون نسائي</option><option>عيادة</option><option>مكتب أو شركة</option><option>محل أو معرض</option><option>أخرى</option></select></div>
       <div class="field"><label for="b-w">العرض (متر)</label><input id="b-w" name="width_m" type="number" step="0.01" min="0.5" max="100" dir="ltr" inputmode="decimal" placeholder="4.20" required></div>
       <div class="field"><label for="b-l">الطول (متر)</label><input id="b-l" name="length_m" type="number" step="0.01" min="0.5" max="100" dir="ltr" inputmode="decimal" placeholder="6.00" required></div>
-      <div class="field"><label for="b-h">ارتفاع السقف (متر) <span class="opt">(اختياري)</span></label><input id="b-h" name="height_m" type="number" step="0.01" min="2" max="12" dir="ltr" inputmode="decimal" placeholder="3.00"></div>
+      <div class="field"><label for="b-h">ارتفاع السقف (متر) — لو مائل: أعلى نقطة <span class="opt">(اختياري)</span></label><input id="b-h" name="height_m" type="number" step="0.01" min="2" max="12" dir="ltr" inputmode="decimal" placeholder="3.00"></div>
+      <div class="field"><label for="b-h2">لو السقف مائل: ارتفاع أوطى نقطة (متر) <span class="opt">(اختياري)</span></label><input id="b-h2" name="height_low_m" type="number" step="0.01" min="1" max="12" dir="ltr" inputmode="decimal" placeholder="2.40"></div>
       <div class="field"><label for="b-north">أي جدار جهة الشمال تقريباً؟</label>
         <select id="b-north" name="north"><option>ما أدري</option><option>جدار الباب</option><option>الجدار المقابل للباب</option><option>الجدار اليمين من الباب</option><option>الجدار اليسار من الباب</option></select></div>
       <div class="field full"><label for="b-openings">الأبواب والشبابيك ومكانها</label><textarea id="b-openings" name="openings" required placeholder="مثال: الباب في منتصف الجدار القصير عرضه 1 م. شباك عرضه 2 م في الجدار الطويل المقابل للتلفزيون. مكيف سبليت فوق الباب."></textarea></div>
@@ -111,11 +112,16 @@ button{font:inherit;font-weight:600;background:var(--gold);color:var(--on-gold);
       <label><input type="checkbox" name="styles" value="ريترو معاصر">ريترو معاصر</label>
       <label><input type="checkbox" name="styles" value="نجدي عصري">نجدي عصري</label>
       <label><input type="checkbox" name="styles" value="مودرن دافئ">مودرن دافئ</label>
+      <label><input type="checkbox" name="styles" value="جيمنج لاونج (إضاءة خافتة وLED)">جيمنج لاونج (إضاءة خافتة وLED)</label>
       <label><input type="checkbox" name="styles" value="ما أدري - اقترحوا علي">ما أدري، اقترحوا علي</label>
     </div>
     <div class="fields" style="margin-top:14px">
       <div class="field"><label for="b-like">ألوان تحبها</label><input id="b-like" name="colors_like" placeholder="بيج، أخضر زيتي، خشبي"></div>
       <div class="field"><label for="b-dislike">ألوان ما تبيها</label><input id="b-dislike" name="colors_dislike" placeholder="رمادي بارد، أسود"></div>
+      <div class="field"><label for="b-light">الإضاءة اللي تحبها</label>
+        <select id="b-light" name="lighting"><option>ما أدري، اقترحوا علي</option><option>دافية وهادية</option><option>خافتة مع LED مخفي</option><option>ألوان RGB (جو جيمنج)</option><option>بيضاء قوية للشغل والقراية</option><option>مزيج: خافتة للجلسة وقوية للمكتب</option></select></div>
+      <div class="field"><label for="b-light-now">الإضاءة الموجودة الحين <span class="opt">(اختياري)</span></label><input id="b-light-now" name="lighting_now" placeholder="سبوتات على تراك، ثريا، مخفية…"></div>
+      <div class="field full"><label for="b-devices">أجهزة وقطع لازم يكون لها مكان <span class="opt">(اختياري)</span></label><textarea id="b-devices" name="devices" placeholder="مثال: PC وشاشتين، بلايستيشن، تلفزيون 65، مكينة قهوة، مجسمات كولكشن، جيتار"></textarea></div>
       <div class="field full"><label for="b-keep">قطع موجودة تبي تحتفظ فيها <span class="opt">(اختياري)</span></label><textarea id="b-keep" name="keep_items" placeholder="مثال: كنب رمادي 3 مقاعد، سجادة إيرانية حمراء"></textarea></div>
       <div class="field full"><label for="b-insp">صور أو حسابات تلهمك <span class="opt">(اختياري)</span></label><textarea id="b-insp" name="inspiration" dir="auto" placeholder="روابط إنستقرام أو بنترست"></textarea></div>
     </div>
