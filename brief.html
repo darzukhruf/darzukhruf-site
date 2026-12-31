@@ -41,6 +41,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;background:var(--bg);font-weight:400}
 .chips input{width:auto;accent-color:#14332E}
+.chips label:has(.sw){display:flex;align-items:flex-start;border-radius:14px;padding:10px 14px;flex:1 1 100%}
+.chips .sw{display:flex;flex-direction:column;gap:2px}.chips .sw b{font-weight:600}.chips .sw small{color:var(--muted);font-size:13px;line-height:1.6}
+.chips label:has(.sw) input{margin-top:5px}
 .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}.check input{width:auto;margin-top:6px;accent-color:#14332E}
 .hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
 button{font:inherit;font-weight:600;background:var(--gold);color:var(--on-gold);border:0;border-radius:12px;padding:14px 22px;width:100%;font-size:18px;cursor:pointer}
@@ -102,17 +105,17 @@ button{font:inherit;font-weight:600;background:var(--gold);color:var(--on-gold);
   </fieldset>
 
   <fieldset><legend>ذوقك</legend>
-    <p class="hint">اختر لين 3 أنماط تحبها.</p>
+    <p class="hint">اختر لين 3 أنماط تحبها. تحت كل نمط وصف قصير لو ما تعرفه.</p>
     <div class="chips" role="group" aria-label="الأنماط">
-      <label><input type="checkbox" name="styles" value="وابي سابي / ياباندي دافئ">وابي سابي / ياباندي دافئ</label>
-      <label><input type="checkbox" name="styles" value="متوسطي حديث">متوسطي حديث</label>
-      <label><input type="checkbox" name="styles" value="فخامة هادئة">فخامة هادئة</label>
-      <label><input type="checkbox" name="styles" value="بيوفيليك مودرن">بيوفيليك مودرن</label>
-      <label><input type="checkbox" name="styles" value="إيطالي معاصر">إيطالي معاصر</label>
-      <label><input type="checkbox" name="styles" value="ريترو معاصر">ريترو معاصر</label>
-      <label><input type="checkbox" name="styles" value="نجدي عصري">نجدي عصري</label>
-      <label><input type="checkbox" name="styles" value="مودرن دافئ">مودرن دافئ</label>
-      <label><input type="checkbox" name="styles" value="جيمنج لاونج (إضاءة خافتة وLED)">جيمنج لاونج (إضاءة خافتة وLED)</label>
+      <label><input type="checkbox" name="styles" value="وابي سابي / ياباندي دافئ"><span class="sw"><b>وابي سابي / ياباندي دافئ</b><small>بساطة يابانية مع دفء إسكندنافي: خشب فاتح، كتان وقطن، ألوان ترابية هادية، قطع قليلة وفراغ مريح.</small></span></label>
+      <label><input type="checkbox" name="styles" value="متوسطي حديث"><span class="sw"><b>متوسطي حديث</b><small>روح بيوت البحر: جدران بيضاء أو جيرية، أقواس، خشب طبيعي، لمسات أزرق وتيراكوتا، وإضاءة شمسية.</small></span></label>
+      <label><input type="checkbox" name="styles" value="فخامة هادئة"><span class="sw"><b>فخامة هادئة</b><small>فخامة بلا بهرجة: رخام أو ترافرتين، أقمشة ناعمة، بيج وكريمي ورمادي دافئ، تفاصيل ذهبية خفيفة.</small></span></label>
+      <label><input type="checkbox" name="styles" value="بيوفيليك مودرن"><span class="sw"><b>بيوفيليك مودرن</b><small>الطبيعة داخل البيت: نباتات كثيرة، خشب وحجر، أخضر وبيج، إضاءة طبيعية وخطوط عصرية بسيطة.</small></span></label>
+      <label><input type="checkbox" name="styles" value="إيطالي معاصر"><span class="sw"><b>إيطالي معاصر</b><small>تصميم أوروبي أنيق: كنب منخفض بخطوط نظيفة، خشب غامق ولمسات جلد ومعدن، وألوان راقية محايدة.</small></span></label>
+      <label><input type="checkbox" name="styles" value="ريترو معاصر"><span class="sw"><b>ريترو معاصر</b><small>روح السبعينات بلمسة اليوم: أشكال دائرية، ألوان دافية مثل الخردلي والبرتقالي والبني، وقطع مميزة.</small></span></label>
+      <label><input type="checkbox" name="styles" value="نجدي عصري"><span class="sw"><b>نجدي عصري</b><small>هوية نجدية بأسلوب حديث: ألوان طينية، نقوش وزخارف نجدية، خشب وأبواب تراثية، وجلسات أرضية أو منخفضة.</small></span></label>
+      <label><input type="checkbox" name="styles" value="مودرن دافئ"><span class="sw"><b>مودرن دافئ</b><small>عصري ومريح: خطوط بسيطة مع خشب وأقمشة دافية، بيج وبني وأوف وايت، وإضاءة صفراء هادية.</small></span></label>
+      <label><input type="checkbox" name="styles" value="جيمنج لاونج (إضاءة خافتة وLED)"><span class="sw"><b>جيمنج لاونج (إضاءة خافتة وLED)</b><small>غرفة ألعاب وضيافة بنفس الوقت: إضاءة خافتة وLED مخفي أو ملوّن، ألوان غامقة، مكتب PC مرتب بأسلاك مخفية، كنب مريح للضيوف، ورفوف عرض للكولكشن.</small></span></label>
       <label><input type="checkbox" name="styles" value="ما أدري - اقترحوا علي">ما أدري، اقترحوا علي</label>
     </div>
     <div class="fields" style="margin-top:14px">
