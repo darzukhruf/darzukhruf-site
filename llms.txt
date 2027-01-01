@@ -34,3 +34,6 @@
 - كيف نشتغل: https://darzukhruf.netlify.app/how.html
 - نموذج الملف الذي تستلمه: https://darzukhruf.netlify.app/sample.html
 - سياسة الخصوصية: https://darzukhruf.netlify.app/privacy.html
+- مجلس رجال 4×6: كم ضيف وكم تكلفة التصميم: https://darzukhruf.netlify.app/majlis-4x6-design.html
+- تصميم الصالة قبل رمضان: كم ياخذ وكم يكلف: https://darzukhruf.netlify.app/salon-before-ramadan.html
+- تصميم محل قبل رمضان: وش تحتاج ترسل: https://darzukhruf.netlify.app/shop-design-before-ramadan.html
