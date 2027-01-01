@@ -12919,7 +12919,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_1300_rental-apartment-liv_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-24 08:54"
+  "created_riyadh": "2026-12-24 08:54",
+  "pruned": true
  },
  {
   "id": "2026-12-25_2130_bridal-bedroom-4x4-r",
@@ -13013,7 +13014,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-25_2130_bridal-bedroom-4x4-r_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-24 08:56"
+  "created_riyadh": "2026-12-24 08:56",
+  "pruned": true
  },
  {
   "id": "2026-12-26_1300_womens-majlis-4x5-mo",
@@ -13107,7 +13109,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_1300_womens-majlis-4x5-mo_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-25 08:47"
+  "created_riyadh": "2026-12-25 08:47",
+  "pruned": true
  },
  {
   "id": "2026-12-26_2130_studio-apartment-5x6",
@@ -13201,7 +13204,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-26_2130_studio-apartment-5x6_reel.mp4",
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-25 08:49"
+  "created_riyadh": "2026-12-25 08:49",
+  "pruned": true
  },
  {
   "id": "2026-12-27_1300_guest-bathroom-1-8x2",
@@ -13768,5 +13772,99 @@
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
   "created_riyadh": "2026-12-31 08:53"
+ },
+ {
+  "id": "2027-01-02_2130_dining-room-3-5x4-qu",
+  "format": "single",
+  "category": "residential",
+  "slot": "2027-01-02 21:30",
+  "title_ar": "غرفة طعام قبل رمضان: تكفي كم؟",
+  "space_ar": "غرفة طعام 3.5×4",
+  "style_ar": "كلاسيك باريسي مخفف",
+  "palette_ar": "عاجي كتاني، رمادي بيجي دافئ، جوز فاتح، لمسة خزامى مغبّر",
+  "reel_hook_ar": "غرفة طعامك تكفي ضيوف رمضان؟",
+  "room": {
+   "w": 3.5,
+   "l": 4.0,
+   "h": 3.0
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Washed Linen",
+    "code": "10679",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن المعتمدة",
+    "locate_en": "walls and wall mouldings",
+    "sample_color": true,
+    "hex": "#D2C9B6"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Amalfi Ravello Naturale",
+    "code": "",
+    "brand": "Baldocer",
+    "where_ar": "أرض الفخامة - جدة",
+    "locate_en": "floor",
+    "sample_color": true,
+    "hex": "#BFB5A2"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "SILVERLÖNN بيج شيفون",
+    "code": "104.939.78",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "window sheer curtains",
+    "sample_color": true,
+    "hex": "#AD9070"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "NARRKOLV راتان",
+    "code": "005.943.41",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة والدمام",
+    "locate_en": "rattan pendant lamp above the table",
+    "sample_color": false,
+    "hex": "#B18E64"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy vertical moulding on the far left wall",
+     "fix the clipping of the tabletop through the runner edge",
+     "correct the distorted base of the white table lamp",
+     "adjust the floating chair leg on the bottom left chair"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.81,
+     0.45
+    ],
+    "reason": "Moulding is visible across the right wall and door area.",
+    "raw": "https://v3b.fal.media/files/b/0ab8c2f1/41zNJiOe0rg2oB47qtw86_cb6009c0184a4625a5d0ad6663460f73.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-02_2130_dining-room-3-5x4-qu_reel.mp4",
+  "reel_frame_sec": 2.4,
+  "reel_order": "normal",
+  "created_riyadh": "2027-01-01 15:35"
  }
 ]

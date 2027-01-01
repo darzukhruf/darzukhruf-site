@@ -1,4 +1,12 @@
-2027-01-01T05:37:30.075770+03:00
-plan 200 66 rows 2027-01-01 21:30
-skip 2027-01-01 21:30 in 15:52:30.554300 done
-buffer full or no specs
+2027-01-01T15:35:16.539750+03:00
+plan 200 67 rows 2027-01-02 21:30
+skip 2027-01-01 21:30 in 5:56:18.991659 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy vertical moulding on the far left wall", "fix the clipping of the tabletop through the runner edge", "correct the distorted base of the white table lamp", "adjust the floating chair leg on the bottom left chair"], "inappropriate": false, "item_visible": true, "point": [0.81, 0.45], "reason": "Moulding is visible across the right wall and door area."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 0.801, "y": 0.443, "hex": "#D2C9B6"} -> #D2C9B6
+swatch {"x": 0.165, "y": 0.781, "hex": "#BFB5A2"} -> #BFB5A2
+swatch {"x": 0.228, "y": 0.311, "hex": "#BFA889"} -> #AD9070
+swatch {"x": 0.463, "y": 0.161, "hex": "#B18E64"} -> #B18E64
+audio 2027-01-02_2130_dining-room-3-5x4-qu bed3.m4a 7.8s
+OK 2027-01-02_2130_dining-room-3-5x4-qu 3 images 
