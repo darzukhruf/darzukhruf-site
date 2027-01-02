@@ -1,4 +1,12 @@
-2027-01-02T05:36:23.059174+03:00
-plan 200 67 rows 2027-01-02 21:30
-skip 2027-01-02 21:30 in 15:53:37.511127 done
-buffer full or no specs
+2027-01-02T14:18:56.462592+03:00
+plan 200 68 rows 2027-01-03 21:30
+skip 2027-01-02 21:30 in 7:12:39.570740 done
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+QA {"photoreal": 7, "artifacts": true, "major_artifacts": false, "issues": ["straighten the wavy ceiling light line", "fix the distorted perspective of the desk legs", "correct the floating laptop base", "refine the blurred plant texture on the desk"], "inappropriate": false, "item_visible": true, "point": [0.21, 0.32], "reason": "The green accent wall is prominent on the left side of the frame."}
+vision ok openrouter/router/vision google/gemini-3-flash-preview
+swatch {"x": 250, "y": 300, "hex": "#556B2F"} -> #556B2F
+swatch {"x": 750, "y": 950, "hex": "#D2B48C"} -> #D2B48C
+swatch {"x": 190, "y": 575, "hex": "#8F9779"} -> #8F9779
+swatch {"x": 58, "y": 620, "hex": "#FFFFFF"} -> #FFFFFF
+audio 2027-01-03_2130_consulting-office-3x bed2.m4a 11.8s
+OK 2027-01-03_2130_consulting-office-3x 3 images 

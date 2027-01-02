@@ -13299,7 +13299,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_1300_guest-bathroom-1-8x2_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-26 08:40"
+  "created_riyadh": "2026-12-26 08:40",
+  "pruned": true
  },
  {
   "id": "2026-12-27_2130_winter-annex-4x5-con",
@@ -13393,7 +13394,8 @@
   "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2026-12-27_2130_winter-annex-4x5-con_reel.mp4",
   "reel_frame_sec": 3.4,
   "reel_order": "normal",
-  "created_riyadh": "2026-12-26 08:42"
+  "created_riyadh": "2026-12-26 08:42",
+  "pruned": true
  },
  {
   "id": "2026-12-28_1300_perfume-incense-shop",
@@ -13866,5 +13868,99 @@
   "reel_frame_sec": 2.4,
   "reel_order": "normal",
   "created_riyadh": "2027-01-01 15:35"
+ },
+ {
+  "id": "2027-01-03_2130_consulting-office-3x",
+  "format": "single",
+  "category": "commercial",
+  "slot": "2027-01-03 21:30",
+  "title_ar": "مكتب استشارات 3×4: كم عميل يكفي؟",
+  "space_ar": "مكتب استشارات صغير 3×4",
+  "style_ar": "مودرن كلاسيك",
+  "palette_ar": "أخضر زيتوني داكن، بلوط فاتح، أبيض دافئ، لمسة طيني",
+  "reel_hook_ar": "مكتبك 3×4 يكفي كم عميل؟",
+  "room": {
+   "w": 3,
+   "l": 4,
+   "h": 2.9
+  },
+  "materials": [
+   {
+    "type_ar": "البوية · أقرب درجة",
+    "name": "Antique Green",
+    "code": "7629",
+    "brand": "Jotun",
+    "where_ar": "معارض جوتن في الرياض وجدة",
+    "locate_en": "olive green walls",
+    "sample_color": true,
+    "hex": "#556B2F"
+   },
+   {
+    "type_ar": "الأرضية",
+    "name": "Line Wood Beige",
+    "code": "A99GZLNW#DBE.W2S5R",
+    "brand": "RAK Ceramics",
+    "where_ar": "معارض راك سيراميكس",
+    "locate_en": "light wood plank floor",
+    "sample_color": true,
+    "hex": "#D2B48C"
+   },
+   {
+    "type_ar": "القماش",
+    "name": "DYTÅG cushion cover grey-green",
+    "code": "705.541.29",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "grey-green cushions on visitor chairs",
+    "sample_color": true,
+    "hex": "#8F9779"
+   },
+   {
+    "type_ar": "الإضاءة",
+    "name": "STRANDAD floor lamp",
+    "code": "705.948.37",
+    "brand": "IKEA",
+    "where_ar": "ايكيا الرياض وجدة",
+    "locate_en": "white rice-paper floor lamp in the corner",
+    "sample_color": true,
+    "hex": "#FFFFFF"
+   }
+  ],
+  "qa": [
+   {
+    "publish_gate": "PASS - CEO rule T-20261218-06 - photoreal=7 (min 7), major_artifacts=False, inappropriate=False",
+    "photoreal": 7,
+    "artifacts": true,
+    "major_artifacts": false,
+    "issues": [
+     "straighten the wavy ceiling light line",
+     "fix the distorted perspective of the desk legs",
+     "correct the floating laptop base",
+     "refine the blurred plant texture on the desk"
+    ],
+    "inappropriate": false,
+    "item_visible": true,
+    "point": [
+     0.21,
+     0.32
+    ],
+    "reason": "The green accent wall is prominent on the left side of the frame.",
+    "raw": "https://v3b.fal.media/files/b/0ab8e2e7/zCmEEXtTO9XPllKGGRtmJ_3cde9228781447e2a21b919ebc4decc4.jpg"
+   }
+  ],
+  "notes": "",
+  "images": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_2_board.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_3_plan.jpg"
+  ],
+  "stories": [
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_s1.jpg",
+   "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_s2.jpg"
+  ],
+  "reel": "https://raw.githubusercontent.com/darzukhruf/darzukhruf-site/media/gen/2027-01-03_2130_consulting-office-3x_reel.mp4",
+  "reel_frame_sec": 3.4,
+  "reel_order": "normal",
+  "created_riyadh": "2027-01-02 14:18"
  }
 ]
